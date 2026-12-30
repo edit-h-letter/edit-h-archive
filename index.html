@@ -1,0 +1,1606 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EDIT H | 현직 마케터가 고르는 아침 소식 10가지</title>
+<meta name="description" content="현직 퍼포먼스 마케터가 경제, 소비 트렌드, 마케팅, 테크 소식 중 꼭 알아야 할 10가지를 골라 아침 8시에 보내는 무료 뉴스레터 EDIT H. 지난 호를 모두 볼 수 있어요.">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:title" content="EDIT H | 바쁜 아침, 꼭 알아야 할 것만">
+<meta property="og:description" content="현직 퍼포먼스 마케터가 아침 8시, 소식 10가지를 골라 보내는 무료 뉴스레터.">
+<meta property="og:image" content="https://edit-h-letter.github.io/edit-h-archive/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EDIT H">
+<meta property="og:url" content="https://edit-h-letter.github.io/edit-h-archive/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://edit-h-letter.github.io/edit-h-archive/og_image.png">
+<link rel="canonical" href="https://edit-h-letter.github.io/edit-h-archive/">
+<link rel="alternate" type="application/rss+xml" title="EDIT H" href="feed.xml">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<meta name="visit-counter" content="">
+<style>
+  :root {
+    --bg: #FFFFFF; --band: #F6F4EF; --ink: #111111; --sub: #57534C; --mute: #8A857C; --line: #E9E5DD;
+    --brand: #FF5233; --brand-ink: #C2410C; --peach: #FFEDE5; --focus: #2563EB;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: 76px; }
+  body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.6; letter-spacing: -0.01em;
+    font-family: 'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',-apple-system,sans-serif;
+    word-break: keep-all; overflow-wrap: anywhere; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: #fff; padding: 8px 12px; z-index: 50; }
+  .skip:focus { left: 8px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  .narrow { max-width: 760px; }
+
+  /* 머리 */
+  .top { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.9); border-bottom: 1px solid var(--line);
+    backdrop-filter: saturate(1.6) blur(10px); -webkit-backdrop-filter: saturate(1.6) blur(10px); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .brandmark { display: flex; align-items: center; gap: 9px; text-decoration: none; }
+  .brandmark img { width: 32px; height: 32px; border-radius: 50%; display: block; }
+  .wordmark { font-size: 19px; font-weight: 800; letter-spacing: -0.04em; }
+  .wordmark .h, .h { color: var(--brand); }
+  .top-nav { display: flex; align-items: center; gap: 18px; font-size: 14px; font-weight: 600; }
+  .top-nav a { text-decoration: none; color: var(--sub); }
+  .top-nav a:hover { color: var(--ink); }
+  .top-nav .top-cta { color: #fff; background: var(--ink); padding: 8px 15px; border-radius: 999px; }
+  .top-nav .top-cta:hover { background: #333; color: #fff; }
+  @media (max-width: 420px) { .top-nav .hide-sm { display: none; } }
+
+  /* 첫 화면 — 구독 */
+  .hero .wrap { display: grid; grid-template-columns: 1fr; gap: 40px; padding-top: 44px; padding-bottom: 48px; }
+  .kicker { display: inline-flex; align-items: center; gap: 8px; margin: 0; font-size: 13px; font-weight: 700; color: var(--brand-ink);
+    background: var(--peach); padding: 6px 12px; border-radius: 999px; }
+  .kicker .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--brand); }
+  .hero h1 { margin: 18px 0 16px; font-size: clamp(36px, 9vw, 60px); line-height: 1.12; font-weight: 800; letter-spacing: -0.045em; }
+  .hl { color: var(--brand); }
+  .lead { margin: 0 0 26px; font-size: 17px; line-height: 1.65; color: var(--sub); max-width: 30em; }
+  .sub-form { max-width: 500px; }
+  .field { display: flex; gap: 8px; padding: 6px; background: #fff; border: 1.5px solid var(--ink); border-radius: 14px; }
+  .field:focus-within { box-shadow: 0 0 0 4px rgba(255,82,51,.18); }
+  .field input[type=email] { flex: 1; min-width: 0; height: 48px; padding: 0 12px; font: inherit; font-size: 16px; color: var(--ink);
+    background: transparent; border: 0; outline: none; }
+  .field button { flex: none; height: 48px; padding: 0 20px; font: inherit; font-size: 15.5px; font-weight: 700; color: #fff;
+    background: var(--ink); border: 0; border-radius: 10px; cursor: pointer; transition: background .15s; }
+  .field button:hover { background: #333; }
+  .field button:disabled { background: #8A857C; cursor: progress; }
+  @media (max-width: 420px) {
+    .field { flex-direction: column; padding: 0; border: 0; gap: 8px; }
+    .field input[type=email] { flex: none; width: 100%; height: 52px; padding: 0 16px; border: 1.5px solid var(--ink); border-radius: 12px; background: #fff; }
+    .field button { flex: none; height: 52px; border-radius: 12px; width: 100%; }
+    .field:focus-within { box-shadow: none; }
+    .field input[type=email]:focus { box-shadow: 0 0 0 4px rgba(255,82,51,.18); }
+  }
+  .consent { display: flex; gap: 9px; align-items: flex-start; margin-top: 12px; font-size: 13px; color: var(--sub); line-height: 1.55; cursor: pointer; }
+  .consent input { width: 17px; height: 17px; margin: 1px 0 0; accent-color: var(--ink); flex: none; }
+  .consent a { color: var(--ink); font-weight: 600; }
+  .assure { margin: 14px 0 0; font-size: 13px; color: var(--mute); }
+  .gift { display: flex; gap: 10px; align-items: baseline; margin-top: 22px; max-width: 500px; font-size: 14px; line-height: 1.55; color: var(--sub); }
+  .gift .tag { flex: none; font-size: 12px; font-weight: 700; color: var(--brand-ink); background: var(--peach); padding: 3px 8px; border-radius: 6px; }
+  .gift[hidden] { display: none; }
+  .gift b { color: var(--ink); font-weight: 700; }
+  .success { max-width: 500px; padding: 16px 18px; font-size: 15px; line-height: 1.65; color: #14532D; background: #ECFDF3; border: 1px solid #BBF7D0; border-radius: 14px; }
+  .success:focus { outline: none; }
+  .success p { margin: 0; }
+  .success p + p { margin-top: 10px; }
+  .success .next { display: flex; flex-wrap: wrap; gap: 8px; }
+  .success .next a { flex: 1 1 200px; padding: 11px 14px; text-align: center; text-decoration: none; font-weight: 700; color: var(--ink); background: #fff; border: 1.5px solid var(--ink); border-radius: 10px; }
+  .success .next .main { color: #fff; background: var(--ink); }
+  .error { margin: 12px 0 0; padding: 12px 14px; font-size: 13.5px; color: #7F1D1D; background: #FEF2F2; border: 1px solid #FECACA; border-radius: 12px; }
+  .error a { color: #7F1D1D; font-weight: 700; }
+
+  /* 최근 호 미리보기(휴대폰 모양) — 실제로 보낸 메일을 그대로 */
+  .preview { position: relative; justify-self: center; text-align: center; }
+  .phone { --pw: 268px; --ph: 540px; --scale: .41; position: relative; width: var(--pw); height: var(--ph); margin: 0 auto; padding: 9px;
+    border-radius: 42px; background: #121212; box-shadow: 0 30px 60px -28px rgba(0,0,0,.45), inset 0 0 0 1.5px #3A3A3A; }
+  .phone::before { content: ""; position: absolute; top: 18px; left: 50%; width: 76px; height: 22px; margin-left: -38px; border-radius: 12px; background: #121212; z-index: 2; }
+  .screen { position: relative; width: 100%; height: 100%; overflow: hidden; border-radius: 33px; background: #fff; }
+  .screen iframe { position: absolute; top: 0; left: 0; width: calc((var(--pw) - 18px) / var(--scale)); height: calc((var(--ph) - 18px) / var(--scale));
+    border: 0; transform: scale(var(--scale)); transform-origin: 0 0; pointer-events: none; background: #fff; }
+  .screen .ph { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--mute); font-size: 13px; }
+  .preview .peek { position: absolute; left: -54px; bottom: 34px; width: 118px; height: 118px; }
+  .preview-cap { display: inline-block; margin-top: 16px; font-size: 13.5px; font-weight: 600; color: var(--sub); text-decoration: none; }
+  .preview-cap:hover { color: var(--ink); }
+  @media (min-width: 920px) {
+    .hero .wrap { grid-template-columns: minmax(0, 1fr) 380px; align-items: center; gap: 56px; padding-top: 72px; padding-bottom: 80px; }
+    .phone { --pw: 300px; --ph: 610px; --scale: .47; }
+  }
+  @media (max-width: 919px) { .preview .peek { left: -38px; width: 92px; height: 92px; } }
+
+  /* 한눈에 */
+  .facts { background: var(--band); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .facts .wrap { display: grid; grid-template-columns: repeat(3, 1fr); padding-top: 22px; padding-bottom: 22px; }
+  .fact { text-align: center; padding: 0 8px; }
+  .fact + .fact { border-left: 1px solid var(--line); }
+  .fact b { display: block; font-size: 26px; font-weight: 800; letter-spacing: -0.04em; }
+  .fact small { display: block; margin-top: 2px; font-size: 13px; color: var(--sub); line-height: 1.45; }
+
+  section.block { padding: 64px 0 0; }
+  .eyebrow { margin: 0 0 8px; font-size: 13px; font-weight: 700; color: var(--brand-ink); letter-spacing: .02em; }
+  .sec { margin: 0 0 22px; font-size: clamp(24px, 5vw, 32px); line-height: 1.25; font-weight: 800; letter-spacing: -0.04em; }
+
+  /* 메일 한 통에 */
+  .feats { display: grid; grid-template-columns: 1fr; gap: 24px; }
+  @media (min-width: 720px) { .feats { grid-template-columns: repeat(3, 1fr); gap: 32px; } }
+  .feat b { display: block; margin: 0 0 6px; font-size: 18px; letter-spacing: -0.03em; }
+  .feat p { margin: 0; font-size: 14.5px; color: var(--sub); line-height: 1.6; }
+  .also { margin: 28px 0 0; font-size: 14px; color: var(--sub); }
+  .also a { color: var(--ink); font-weight: 600; }
+
+  /* 최근 호 카드(생성) */
+  .latest { display: block; text-decoration: none; padding: 24px; border-radius: 20px; background: var(--band); border: 1px solid var(--line); transition: border-color .15s; }
+  .latest:hover { border-color: var(--ink); }
+  .latest-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; color: var(--sub); }
+  .pill { font-size: 12px; font-weight: 700; color: #fff; background: var(--ink); padding: 3px 9px; border-radius: 999px; }
+  .latest-title { margin-top: 12px; font-size: 22px; line-height: 1.35; font-weight: 800; letter-spacing: -0.035em; }
+  .latest-sub { margin-top: 6px; font-size: 14.5px; color: var(--sub); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+  .chips span { font-size: 13px; font-weight: 600; color: var(--brand-ink); background: var(--peach); padding: 4px 10px; border-radius: 999px; }
+  .latest-go { margin-top: 16px; font-size: 14.5px; font-weight: 700; }
+
+  /* 지난 호 */
+  .archive-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 4px; }
+  .archive-head .sec { margin: 0; }
+  .search { position: relative; flex: 1 1 240px; max-width: 320px; }
+  .search svg { position: absolute; left: 13px; top: 50%; width: 16px; height: 16px; margin-top: -8px; color: var(--mute); }
+  #q { width: 100%; height: 44px; padding: 0 14px 0 38px; font: inherit; font-size: 15px; color: var(--ink); border: 1px solid var(--line);
+    border-radius: 12px; background: #fff; outline: none; }
+  #q:focus { border-color: var(--ink); }
+  .month { margin: 30px 0 4px; padding-bottom: 8px; font-size: 13px; font-weight: 700; color: var(--mute); border-bottom: 1px solid var(--ink); }
+  .item { display: block; padding: 16px 0; border-bottom: 1px solid var(--line); text-decoration: none; color: inherit; }
+  .item:hover .title { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 12.5px; color: var(--mute); margin-bottom: 3px; }
+  .meta .vol { color: var(--ink); font-weight: 700; }
+  .badge { font-size: 11.5px; font-weight: 600; color: var(--sub); background: var(--band); padding: 1px 8px; border-radius: 999px; }
+  .title { font-size: 17px; font-weight: 700; line-height: 1.45; letter-spacing: -0.03em; }
+  .subtitle { margin-top: 3px; font-size: 14px; color: var(--sub); line-height: 1.6;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .ico { font-size: 16px; }
+  .noresult { margin: 18px 0 0; padding: 18px; background: var(--band); border-radius: 14px; color: var(--sub); text-align: center; }
+
+  /* 마지막 권유 */
+  /* 11/01 운영자 "하단이 전부 주황색이라 눈에 안 띈다"(주황 바탕에 주황 마스코트·검은 글씨) → 검은 띠 위에 주황 마스코트·주황 버튼 */
+  .closing { margin-top: 80px; background: var(--ink); color: #fff; }
+  .closing .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; padding-top: 56px; padding-bottom: 56px; }
+  .closing h2 { margin: 0 0 8px; font-size: clamp(26px, 6vw, 38px); line-height: 1.2; letter-spacing: -0.045em; font-weight: 800; }
+  .closing h2 .hl { color: var(--brand); }
+  .closing p { margin: 0; font-size: 15px; font-weight: 500; color: #BDB6AA; }
+  .closing .act { display: flex; align-items: center; gap: 18px; }
+  .closing img { width: 112px; height: 112px; padding: 8px; border-radius: 50%; background: var(--band); }  /* 검은 띠에서 마스코트 다리·컵이 묻히지 않게 */
+  .closing .btn { color: var(--ink); background: var(--brand); }
+  .closing .btn:hover { background: #FF7356; }
+  .btn { display: inline-block; text-decoration: none; font-weight: 700; font-size: 16px; color: #fff; background: var(--ink); padding: 15px 26px; border-radius: 12px; }
+  .btn:hover { background: #333; }
+  .footer { padding: 32px 0 104px; font-size: 13px; color: var(--mute); }
+  .footer .wrap { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 12px 24px; }
+  .foot-brand { font-weight: 800; color: var(--ink); font-size: 15px; letter-spacing: -0.03em; }
+  .foot-links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  .foot-links a { color: var(--sub); text-decoration: none; }
+  .foot-links a:hover { color: var(--ink); }
+  .footer details { flex-basis: 100%; max-width: 620px; }
+  .footer summary { cursor: pointer; font-weight: 600; color: var(--sub); }
+  .footer details p { margin: 8px 0 0; line-height: 1.7; }
+
+  /* 휴대폰 아래 고정 띠 — 구독 칸이 화면 밖일 때만 */
+  .sticky { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 30; max-width: 520px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 10px 10px 16px;
+    background: #fff; border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 12px 32px -12px rgba(0,0,0,.28);
+    font-size: 14px; font-weight: 600; color: var(--ink); }
+  .sticky a { flex: none; text-decoration: none; font-weight: 700; color: #fff; background: var(--ink); padding: 10px 16px; border-radius: 10px; }
+  [hidden] { display: none !important; }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+  .byline { margin: 6px 0 0; font-size: 14px; color: var(--sub); }
+.hero-photo{display:block;width:100%;height:auto;aspect-ratio:2.1;object-fit:cover;object-position:center 22%;border-radius:14px;margin:0 0 22px}
+</style>
+</head>
+<body>
+<a class="skip" href="#subscribe">구독 신청 칸으로 건너뛰기</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brandmark" href="./" aria-label="EDIT H 첫 화면">
+      <img src="assets/mascot/avatar-96.png" width="32" height="32" alt="">
+      <span class="wordmark">EDIT<span class="h"> H</span></span>
+    </a>
+    <nav class="top-nav" aria-label="바로 가기">
+      <a href="#archive">지난 호</a>
+      <a class="hide-sm" href="https://www.instagram.com/edit.h.kr/" target="_blank" rel="noopener">인스타그램</a>
+      <a class="top-cta" href="#subscribe" data-jump>구독하기</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="subscribe" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div class="hero-copy">
+      <img class="hero-photo" src="assets/photos/brand-morning-paper-m.jpg" width="1080" height="670" alt="아침에 신문을 받아 들고 웃는 사람">
+      <p class="kicker"><span class="dot" aria-hidden="true"></span>아침 8:00 · 무료 뉴스레터</p>
+      <h1 id="hero-title">바쁜 아침,<br><span class="hl">꼭 알아야 할</span> 것만</h1>
+      <p class="lead">현직 퍼포먼스 마케터가 경제, 소비 트렌드, 마케팅, 테크 소식 중 오늘 알아야 할 10가지를 골라요. 8분 안팎이면 다 읽도록 쉬운 말로 쓰고, 숫자는 서로 다른 두 곳에서 확인해요.</p>
+
+      <form class="sub-form" id="subscribeForm" action="https://formspree.io/f/xwvznwyw" method="POST">
+        <div class="field">
+          <label for="email" class="sr-only">이메일 주소</label>
+          <input type="email" id="email" name="email" placeholder="이메일 주소를 적어 주세요" autocomplete="email" inputmode="email" required>
+          <button type="submit" id="submitBtn">무료로 구독하기</button>
+        </div>
+        <input type="hidden" name="_subject" value="[EDIT H] 신규 구독 신청">
+        <input type="hidden" name="_format" value="plain">
+        <input type="hidden" name="subscribed_at" id="subscribed_at">
+        <input type="hidden" name="message" id="message" value="EDIT H 뉴스레터를 받아 볼게요. 이 주소로 보내 주세요.">
+        <input type="hidden" name="ref" id="ref" value="web-home">
+        <label class="consent">
+          <input type="checkbox" name="consent_marketing" value="yes" required>
+          <span>(필수) EDIT H 뉴스레터 수신에 동의합니다. <a href="#privacy" data-privacy>개인정보 처리방침</a></span>
+        </label>
+        <p class="error" id="errorMsg" role="alert" hidden>신청 처리 중 오류가 났어요. 잠시 뒤 다시 시도하거나 <a href="subscribe.html?ref=web">구독 페이지</a>에서 신청해 주세요.</p>
+      </form>
+      <div class="success" id="successMsg" role="status" tabindex="-1" hidden>
+        <p><b>구독 신청을 받았어요.</b></p>
+        <p>환영 메일은 보통 몇 시간 안에 가요. 기다리는 동안 아래부터 보세요.</p>
+        <p class="next"><a class="main" id="okGift" href="#archive" hidden>구독 선물 열기</a><a id="okLatest" href="#archive">가장 최근 호 읽기</a></p>
+        <p>새 호는 아침 8시에 보내드려요. 메일이 안 보이면 스팸함과 프로모션 탭을 확인해 주세요. 다음 날 아침에도 없으면 한 번 더 신청하거나 <a href="contact.html">문의해 주세요.</a></p>
+      </div>
+      <p class="assure">주말에도 보내요. 광고는 넣지 않고, 해지는 메일 맨 아래 링크로 언제든 할 수 있어요.</p>
+      <p class="byline">보내는 사람: EDIT H 에디터(현직 퍼포먼스 마케터)</p>
+
+      <div class="gift" data-from="2026-11-23" data-until="2026-12-31" data-url="gift/2026-yearend.html" data-name="연말정산 카드 계산기"><span class="tag">구독 선물</span><span>구독하면 <b>연말정산 카드 계산기</b>를 바로 열어 드려요. 연봉과 카드 사용액만 넣으면 남은 12월에 체크카드와 신용카드 중 무엇을 써야 세금을 얼마 더 돌려받는지 1분 만에 나와요. 안 찾은 실손보험금처럼 12월 31일 전에 챙길 것도 함께 담았어요.</span></div>
+      <div class="gift" data-from="2027-01-01" data-until="2027-03-31" data-url="gift/2027-marketer.html" data-name="광고비 손익 계산기" hidden><span class="tag">구독 선물</span><span>구독하면 <b>광고비 손익 계산기</b>를 바로 열어 드려요. 판매가와 원가를 넣으면 광고비를 얼마까지 써도 남는지 1분 만에 나와요. 2027년 연휴와 마케팅 날짜를 모은 달력도 함께 담았어요.</span></div>
+    </div>
+
+    <div class="preview">
+      <div class="phone" aria-hidden="true">
+        <div class="screen">
+          <div class="ph">최근 호 불러오는 중…</div>
+          <iframe id="previewFrame" title="최근 호 미리보기" tabindex="-1" loading="lazy" scrolling="no"></iframe>
+        </div>
+      </div>
+      <a class="preview-cap" id="previewLink" href="#archive">최근에 보낸 메일 그대로 보기 →</a>
+    </div>
+  </div>
+</section>
+
+<section class="facts" aria-label="EDIT H 한눈에">
+  <div class="wrap">
+    <div class="fact"><b><span data-issue-count>187</span>호</b><small>지금까지 낸<br>뉴스레터</small></div>
+    <div class="fact"><b>2곳</b><small>숫자는 서로 다른<br>두 곳에서 확인</small></div>
+    <div class="fact"><b>8분</b><small>아침에<br>다 읽는 분량</small></div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="feat-title">
+  <div class="wrap">
+    <p class="eyebrow">메일 한 통에</p>
+    <h2 id="feat-title" class="sec">이렇게 담아요</h2>
+    <div class="feats">
+      <div class="feat"><b>오늘의 10가지</b><p>맨 위에 10가지 목록부터. 1번은 길게 풀고, 나머지는 짧게 써요.</p></div>
+      <div class="feat"><b>할 일은 한 줄 더</b><p>신청, 마감, 확인할 곳이 있는 소식엔 누가 어디서 무엇을 하면 되는지 따로 적어요.</p></div>
+      <div class="feat"><b>출처는 두 곳씩</b><p>소식마다 출처를 두 곳씩 달고, 숫자는 서로 맞춰 본 뒤에 보내요.</p></div>
+    </div>
+    <p class="also">같은 날 인스타그램 <a href="https://www.instagram.com/edit.h.kr/" target="_blank" rel="noopener">@edit.h.kr</a>에도 카드뉴스 9장으로 올려요.</p>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="latest-title">
+  <div class="wrap narrow">
+    <p class="eyebrow">미리 보기</p>
+    <h2 id="latest-title" class="sec">구독 전에, 최근 호 먼저 보기</h2>
+<!-- LATEST:START -->
+    <a class="latest" href="2026-12-31.html">
+      <div class="latest-top"><span class="pill">최근 호</span><span>VOL.187 · 2026-12-31 (목)</span></div>
+      <div class="latest-title">💍 네이버랑 업비트, 결혼을 왜 막았을까?</div>
+      <div class="latest-sub">외국인이 서울 빵집에 쓴 474억원, 무신사 일본 팝업 23만명, 안 닫히는 광고 시정명령, 오늘 마감하는 연금계좌</div>
+      <div class="chips"><span>네이버 두나무</span><span>외국인 관광 소비</span><span>무신사 일본</span><span>카카오뱅크 AI</span><span>연금계좌</span></div>
+      <div class="latest-go">이 호 읽어 보기 →</div>
+    </a>
+<!-- LATEST:END -->
+  </div>
+</section>
+
+<section class="block" id="archive" aria-labelledby="archive-title">
+  <div class="wrap narrow">
+    <div class="archive-head">
+      <div><p class="eyebrow">아카이브</p><h2 id="archive-title" class="sec">지난 뉴스레터</h2></div>
+      <div class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <label for="q" class="sr-only">지난 호 검색</label>
+        <input type="search" id="q" placeholder="지난 호 검색 (예: 금리, 브랜드, AI)" autocomplete="off">
+      </div>
+    </div>
+    <p class="noresult" id="noresult" hidden>찾는 말이 들어간 호가 없어요. 다른 말로 찾아보세요.</p>
+<!-- ISSUES:START -->
+  <h3 class="month">2026년 12월</h3>
+
+  <a href="2026-12-31.html" class="item">
+    <div class="meta"><span class="vol">VOL.187</span><span>2026-12-31 (목)</span></div>
+    <div class="title"><span class="ico">💍</span> 네이버랑 업비트, 결혼을 왜 막았을까?</div>
+    <div class="subtitle">외국인이 서울 빵집에 쓴 474억원, 무신사 일본 팝업 23만명, 안 닫히는 광고 시정명령, 오늘 마감하는 연금계좌</div>
+  </a>
+
+  <a href="2026-12-30.html" class="item">
+    <div class="meta"><span class="vol">VOL.186</span><span>2026-12-30 (수)</span></div>
+    <div class="title"><span class="ico">🥕</span> 공짜로 쓰는 당근, 돈은 누가 낼까?</div>
+    <div class="subtitle">챗봇에서 샌 대화 제목, 내일 끝나는 홈페이지 보안 지원, 혼인신고 날짜, 올해 새로 깐 앱 1위</div>
+  </a>
+
+  <a href="2026-12-29.html" class="item">
+    <div class="meta"><span class="vol">VOL.185</span><span>2026-12-29 (화)</span></div>
+    <div class="title"><span class="ico">🐑</span> 스타벅스가 처음 낸 새해 케이크는 양 모양이에요</div>
+    <div class="subtitle">올리브영 가방을 받아 준 무신사, 1월에 내려가는 유류할증료, 알코올 든 &#x27;알코올 제로&#x27;, 소금빵과 단팥빵</div>
+  </a>
+
+  <a href="2026-12-28.html" class="item">
+    <div class="meta"><span class="vol">VOL.184</span><span>2026-12-28 (월)</span></div>
+    <div class="title"><span class="ico">🍱</span> AI가 고른 도시락에, 우리 상품은 들어갈까</div>
+    <div class="subtitle">챗GPT로 찾는 CU 재고, 한파에 34% 뛴 난방가전, 쇼호스트 없는 홈쇼핑, 앱 3개로 부르는 자율주행택시</div>
+  </a>
+
+  <a href="2026-12-27.html" class="item">
+    <div class="meta"><span class="vol">VOL.183</span><span>2026-12-27 (일)</span></div>
+    <div class="title"><span class="ico">🍞</span> 광고 한 편 없이, 토스트 매출은 왜 뛰었을까</div>
+    <div class="subtitle">이삭토스트 알바생 영상, 백화점 설 선물 예약, 문 여는 아마존, SOOP 로봇 매니저</div>
+  </a>
+
+  <a href="2026-12-26.html" class="item">
+    <div class="meta"><span class="vol">VOL.182</span><span>2026-12-26 (토)</span></div>
+    <div class="title"><span class="ico">🛍️</span> AI 만드는 회사가, 매장 진열 담당을 뽑는다</div>
+    <div class="subtitle">오픈AI 첫 기기 채용 공고, 메타 AI 안경 판매 중단, 카드 한 장 3195만원, 결혼식 올린 AI 에이전트</div>
+  </a>
+
+  <a href="2026-12-25.html" class="item">
+    <div class="meta"><span class="vol">VOL.181</span><span>2026-12-25 (금)</span></div>
+    <div class="title"><span class="ico">👟</span> 매장 늘리던 무신사가, 강남·명동을 닫는다</div>
+    <div class="subtitle">무신사 편집숍 재편, 구글 앱 1위 네이버 버드, 옷 리뷰란의 족발 후기, 하루 59억원 판 리디</div>
+  </a>
+
+  <a href="2026-12-24.html" class="item">
+    <div class="meta"><span class="vol">VOL.180</span><span>2026-12-24 (목)</span></div>
+    <div class="title"><span class="ico">⏰</span> 한두 시간짜리 광고 세팅, 10분도 안 걸린대요</div>
+    <div class="subtitle">마케터용 챗GPT, 심부름값 15만원 붙은 케이크, 배민에서 시키는 옷, 손님이 살린 버블티 가게</div>
+  </a>
+
+  <a href="2026-12-23.html" class="item">
+    <div class="meta"><span class="vol">VOL.179</span><span>2026-12-23 (수)</span></div>
+    <div class="title"><span class="ico">🏪</span> 외국인 4000만 건 계산한 편의점, 얼마나 남았을까?</div>
+    <div class="subtitle">CU 영업이익 1008억·외국인 66.8%↑ · KT·LG유플러스 피클 제휴 · 카카오 하츠 29일 시범 · 이마트 설 선물 오더픽 · 오픈AI·앤트로픽 신모델</div>
+  </a>
+
+  <a href="2026-12-21.html" class="item">
+    <div class="meta"><span class="vol">VOL.178</span><span>2026-12-21 (월)</span><span class="badge">다시 보기</span></div>
+    <div class="title"><span class="ico">🔁</span> 놓쳤다면, 다시 볼 만한 5가지</div>
+    <div class="subtitle">지난 호 다시 보기 — 기름값 상한, 리터당 60원 또 내렸다 · 비 오는 새벽 4시에 줄, 맥도날드 &#x27;치이카와&#x27; 품절 · AI로 일은 줄었는데, 신입 자리도 준다? · 로그인 없는 페이지로, 현대카드 가맹점주 80만 명 샜다 · 정부 무료 AI &#x27;모두의 AI&#x27;, 사흘 만에 하루 63만 명이 썼다</div>
+  </a>
+
+  <a href="2026-12-20.html" class="item">
+    <div class="meta"><span class="vol">VOL.177</span><span>2026-12-20 (일)</span><span class="badge">다시 보기</span></div>
+    <div class="title"><span class="ico">🔁</span> 놓쳤다면, 다시 볼 만한 5가지</div>
+    <div class="subtitle">지난 호 다시 보기 — AI 구독료, 내년엔 학교가 낸다 · 공동현관 비번까지, 롯데온 714만 명 정보 샜다 · 오픈AI GPT-6.3 &#x27;아스트라&#x27;, 하루 넘게 혼자 일한다 · 알리는 &#x27;눈속임 결제&#x27;, 컴포즈는 &#x27;스탬프 삭제&#x27;로 과징금 · 페이코 회원 570만 명 정보 유출, 신분증 사본까지</div>
+  </a>
+
+  <a href="2026-12-19.html" class="item">
+    <div class="meta"><span class="vol">VOL.176</span><span>2026-12-19 (토)</span></div>
+    <div class="title"><span class="ico">🎁</span> 선물하기 큰손, 받는 사람이 나였다</div>
+    <div class="subtitle">카톡 &#x27;나에게 선물&#x27; 4100만 개, 모두의 AI 사흘 성적, 컬리푸드페스타, 건강 방송·홈쇼핑 연계, AI 안경 안내서 외 오늘의 10가지</div>
+  </a>
+
+  <a href="2026-12-18.html" class="item">
+    <div class="meta"><span class="vol">VOL.175</span><span>2026-12-18 (금)</span></div>
+    <div class="title"><span class="ico">🛍️</span> 다들 온라인에서 사는데, 백화점 한 곳이 4조?</div>
+    <div class="subtitle">신세계 강남점 4조, 앱러빈의 크리테오 인수 제안, 티머니모빌리티 결제내역 유출, 둠스데이 100만, 주택연금 연계 외 오늘의 10가지</div>
+  </a>
+
+  <a href="2026-12-17.html" class="item">
+    <div class="meta"><span class="vol">VOL.174</span><span>2026-12-17 (목)</span></div>
+    <div class="title"><span class="ico">🧾</span> 태권도 학원비도, 연말정산에 들어간다</div>
+    <div class="subtitle">올해 달라진 연말정산, 카톡 AI 점원, AI 비서 이용자 경쟁, 청년 취업자, 오늘 출범한 통합 대한항공 외 오늘의 10가지</div>
+  </a>
+
+  <a href="2026-12-15.html" class="item">
+    <div class="meta"><span class="vol">VOL.173</span><span>2026-12-15 (화)</span></div>
+    <div class="title"><span class="ico">🚄</span> KTX 예매, 카톡은 되고 전화는 아직</div>
+    <div class="subtitle">모두의 AI로 기차표 사는 법, 신혼부부 소득, 코스닥 반등, 이케아 매장 마라톤, 아파트 택배 로봇 외 오늘의 10가지</div>
+  </a>
+
+  <a href="2026-12-14.html" class="item">
+    <div class="meta"><span class="vol">VOL.172</span><span>2026-12-14 (월)</span><span class="badge">다시 보기</span></div>
+    <div class="title"><span class="ico">🔁</span> 놓쳤다면, 다시 볼 만한 5가지</div>
+    <div class="subtitle">지난 호 다시 보기: 창고형 마트, 케이크 예약, 구글플레이, 유튜브 광고, 대출 금리</div>
+  </a>
+
+  <a href="2026-12-13.html" class="item">
+    <div class="meta"><span class="vol">VOL.171</span><span>2026-12-13 (일)</span></div>
+    <div class="title"><span class="ico">📩</span> 택배비 4천 원 냈는데, 270만 원 결제됐다</div>
+    <div class="subtitle">택배비·범칙금 사칭 스미싱 경보·메타 뮤즈 KTX 예매·모두의 AI 15일 출시·연 4% 예금·겨울 딸기 5년 만에 최저 외 — 오늘의 10가지</div>
+  </a>
+
+  <a href="2026-12-12.html" class="item">
+    <div class="meta"><span class="vol">VOL.170</span><span>2026-12-12 (토)</span></div>
+    <div class="title"><span class="ico">⛽</span> 기름값 상한, 리터당 60원 또 내렸다</div>
+    <div class="subtitle">석유 최고가격 60원 인하·독감 입원 6년 만에 최다·네이버 AI 비서 &#x27;버드&#x27;·GPT-6.3 아스트라·현대차 협력사 8.5조 외 — 오늘의 10가지</div>
+  </a>
+
+  <a href="2026-12-11.html" class="item">
+    <div class="meta"><span class="vol">VOL.169</span><span>2026-12-11 (금)</span></div>
+    <div class="title"><span class="ico">📦</span> 자정에 주문하면 새벽 도착, 네이버도 한다</div>
+    <div class="subtitle">네이버 서울 전역 새벽배송·틱톡샵 3월 출시·롯데온 714만 명 유출·맥도날드 치이카와 오픈런·젠슨 황 연봉 1달러 외 — 오늘의 10가지</div>
+  </a>
+
+  <a href="2026-12-10.html" class="item">
+    <div class="meta"><span class="vol">VOL.168</span><span>2026-12-10 (목)</span></div>
+    <div class="title"><span class="ico">💵</span> 트럼프는 내리라 했는데, 미국은 금리를 올렸다</div>
+    <div class="subtitle">미국 금리 0.25%p 인상·구글 올해의 검색어·스타벅스 광화문점 폐점·AI 번역 숨긴 출판사·알리 과징금 외 — 오늘의 10가지</div>
+  </a>
+
+  <a href="2026-12-09.html" class="item">
+    <div class="meta"><span class="vol">VOL.167</span><span>2026-12-09 (수)</span></div>
+    <div class="title"><span class="ico">🛒</span> 싸게 파는 창고형 마트, 이익은 더 컸다?</div>
+    <div class="subtitle">H의 장부 트레이더스 4조·페이코 570만 명 유출·현대카드 가맹점주 80만·물가지수에 AI 구독료 외 — 오늘의 10가지</div>
+  </a>
+
+  <a href="2026-12-08.html" class="item">
+    <div class="meta"><span class="vol">VOL.166</span><span>2026-12-08 (화)</span></div>
+    <div class="title"><span class="ico">🎫</span> 비싼 표 샀는데, 무대가 안 보인다?</div>
+    <div class="subtitle">시야제한석 안내 의무화·가짜 증권사 앱 6억 피해·쿠팡이츠 배달비·서울 생애 첫 집 외 — 오늘의 10가지</div>
+  </a>
+
+  <a href="2026-12-07.html" class="item">
+    <div class="meta"><span class="vol">VOL.165</span><span>2026-12-07 (월)</span></div>
+    <div class="title"><span class="ico">🎓</span> AI 구독료, 내년엔 학교가 낸다</div>
+    <div class="subtitle">대학생 AI 공동구독·유튜브 AI 음악 수익 제외·AI에 줄어드는 신입 채용·20대 실질임금 외 — 오늘의 10가지</div>
+  </a>
+
+  <a href="2026-12-06.html" class="item">
+    <div class="meta"><span class="vol">VOL.164</span><span>2026-12-06 (일)</span></div>
+    <div class="title"><span class="ico">🌙</span> 새벽 대신 점심에, 미국 주식 산다</div>
+    <div class="subtitle">미국 증시 하루 23시간 거래·삼성전자 역대 최대 인수설·11번가 유출·유튜브 광고 개방·스시자로 경고 외 — 오늘의 10가지</div>
+  </a>
+
+  <a href="2026-12-05.html" class="item">
+    <div class="meta"><span class="vol">VOL.163</span><span>2026-12-05 (토)</span></div>
+    <div class="title"><span class="ico">📉</span> 오전엔 웃었는데, 오후엔 5% 급락</div>
+    <div class="subtitle">오픈AI 매출이 두 달째 제자리라는 소식에 코스피가 하루 만에 5% 빠졌어요</div>
+  </a>
+
+  <a href="2026-12-04.html" class="item">
+    <div class="meta"><span class="vol">VOL.162</span><span>2026-12-04 (금)</span></div>
+    <div class="title"><span class="ico">🔒</span> 쿠팡·네이버는 잠그고, G마켓은 열었다</div>
+    <div class="subtitle">AI 비서 장보기, 오늘부터 쿠팡은 금지 — 쇼핑몰 판이 둘로 갈렸어요</div>
+  </a>
+
+  <a href="2026-12-03.html" class="item">
+    <div class="meta"><span class="vol">VOL.161</span><span>2026-12-03 (목)</span></div>
+    <div class="title"><span class="ico">🍔</span> 평생 아침은 맥도날드, 버핏이 떠났다</div>
+    <div class="subtitle">버핏 별세·&#x27;무늬만 고정금리&#x27; 재산정·카톡 장보기·AI 비서 결제·11월 물가 외 — 오늘의 10가지</div>
+  </a>
+
+  <a href="2026-12-02.html" class="item">
+    <div class="meta"><span class="vol">VOL.160</span><span>2026-12-02 (수)</span></div>
+    <div class="title"><span class="ico">📱</span> 데이터 덜 쓰면, 포인트가 쌓인다</div>
+    <div class="subtitle">KT 냅냅 단일 요금제·네이버 멤버십 개편·11월 수출 역대 최대·유아차 오픈런·&#x27;모두의 AI&#x27; 15일 출시 외 — 오늘의 10가지</div>
+  </a>
+
+  <a href="2026-12-01.html" class="item">
+    <div class="meta"><span class="vol">VOL.159</span><span>2026-12-01 (화)</span></div>
+    <div class="title"><span class="ico">🛒</span> 내 AI 비서, 쿠팡엔 못 들어간다?</div>
+    <div class="subtitle">쿠팡 AI 비서 접속 제한·유튜브×G마켓 영상 쇼핑·&#x27;친환경&#x27; 광고 지침·자발적 이직 30%·AI 노래 음방 1위 — 오늘의 5가지</div>
+  </a>
+
+  <h3 class="month">2026년 11월</h3>
+
+  <a href="2026-11-29.html" class="item">
+    <div class="meta"><span class="vol">VOL.158</span><span>2026-11-29 (일)</span></div>
+    <div class="title"><span class="ico">📮</span> 우체국 등기 받은 날, 내 주소도 샜을까?</div>
+    <div class="subtitle">인터넷우체국 해킹 11만 명 유출·AI 비서 &#x27;피클&#x27; 돌풍·올해 마지막 올영세일·개미 69% 손실·야간근무 사흘 권고 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-28.html" class="item">
+    <div class="meta"><span class="vol">VOL.157</span><span>2026-11-28 (토)</span></div>
+    <div class="title"><span class="ico">💸</span> 100주에 39만원, 그래도 못 웃었다</div>
+    <div class="subtitle">삼성전자 역대 최대 30조 배당·정년 65세 초안·대마도 &#x27;스시자로&#x27; 원정·맹장 수술비 인하·블프 직구 맞불 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-27.html" class="item">
+    <div class="meta"><span class="vol">VOL.156</span><span>2026-11-27 (금)</span></div>
+    <div class="title"><span class="ico">🏦</span> 경기 좋다며, 금리는 또 올렸다</div>
+    <div class="subtitle">기준금리 3.25%로 인상·스타벅스 200곳 새 단장·가계 쓸 돈 13분기 만에 감소·정부 AI &#x27;KTX 예매&#x27;·머스크도 줄 선 메모리 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-26.html" class="item">
+    <div class="meta"><span class="vol">VOL.155</span><span>2026-11-26 (목)</span></div>
+    <div class="title"><span class="ico">🛒</span> 홈플러스 장보기, 오늘이 마지막?</div>
+    <div class="subtitle">홈플러스 27일 전 점포 휴업·가계대출 금리 5.02%·구독 해지 46.7% &#x27;어려워&#x27;·핫트랙스 음반 판매 끝·클로드 결제액 챗GPT 1.5배 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-25.html" class="item">
+    <div class="meta"><span class="vol">VOL.154</span><span>2026-11-25 (수)</span></div>
+    <div class="title"><span class="ico">🎮</span> 엔씨 흑자 만든 건, 옛날 그 리니지?</div>
+    <div class="subtitle">리니지 클래식 8개월 4278억원·홈플러스 26일 배송 중단·앤트로픽 공모가 아래로·골프 일본의 3.9배·대만 &#x27;AI 보너스&#x27; — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-24.html" class="item">
+    <div class="meta"><span class="vol">VOL.153</span><span>2026-11-24 (화)</span></div>
+    <div class="title"><span class="ico">📈</span> 물러난 지 11일, 돌아오자 주가 31%</div>
+    <div class="subtitle">젠슨 황 복귀에 엔비디아 31%·60만원 크리스마스 케이크·네이버 배송에 1조원·삼성증권 8241명 유출·최태원 9440억원 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-23.html" class="item">
+    <div class="meta"><span class="vol">VOL.152</span><span>2026-11-23 (월)</span></div>
+    <div class="title"><span class="ico">📉</span> 내 주식 계좌, 오늘 열어도 될까?</div>
+    <div class="subtitle">18년 만의 증안펀드 준비·한전 152만명 유출·토스·카카오페이 주민증 확인·AI가 푼 리만 가설·중국산 테슬라 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-22.html" class="item">
+    <div class="meta"><span class="vol">VOL.151</span><span>2026-11-22 (일)</span></div>
+    <div class="title"><span class="ico">🪙</span> 112만원에 산 금 한 돈, 지금 팔면 58만원</div>
+    <div class="subtitle">금값 37% 하락·GTA 6 첫날 5조원·중국 하늘길 1731만명·손정의 SK하이닉스 보도·tvN 채널 송출 갈등 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-21.html" class="item">
+    <div class="meta"><span class="vol">VOL.150</span><span>2026-11-21 (토)</span></div>
+    <div class="title"><span class="ico">📉</span> 개인은 1.6조 샀는데, 코스피는 5% 빠졌다</div>
+    <div class="subtitle">코스피 5% 급락·롯데리아×무신사 버거·컬리 개인정보 유출·독감 입원 1.5배·전자정부 세계 1위 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-20.html" class="item">
+    <div class="meta"><span class="vol">VOL.149</span><span>2026-11-20 (금)</span></div>
+    <div class="title"><span class="ico">🩺</span> 안 찾은 실손보험금 1조, 내 몫도 있을까?</div>
+    <div class="subtitle">실손보험금 찾기·앤트로픽 상장 첫날·이마트 두 줄 김밥·워킹맘 고용률·수능 국어 푼 AI — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-19.html" class="item">
+    <div class="meta"><span class="vol">VOL.148</span><span>2026-11-19 (목)</span></div>
+    <div class="title"><span class="ico">🤖</span> 클로드 만든 앤트로픽, 공모가 더 올렸다고?</div>
+    <div class="subtitle">앤트로픽 상장·가계빚·수능 연필 품절·비혼 동거·직구 건강식품 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-18.html" class="item">
+    <div class="meta"><span class="vol">VOL.147</span><span>2026-11-18 (수)</span></div>
+    <div class="title"><span class="ico">💻</span> 젠슨 황 없는 엔비디아, 매출 2배 됐다고?</div>
+    <div class="subtitle">엔비디아 3분기 실적·직장인 AI 활용·이마트 5000원 화장품·무신사 유럽 진출·은행 연체율 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-17.html" class="item">
+    <div class="meta"><span class="vol">VOL.146</span><span>2026-11-17 (화)</span></div>
+    <div class="title"><span class="ico">📱</span> 카뱅 체크카드로, 애플페이 된다고?</div>
+    <div class="subtitle">카카오뱅크 애플페이·AI 커닝 유통 차단·크리스마스 한정판·상사보다 AI·코스피 1만 전망 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-16.html" class="item">
+    <div class="meta"><span class="vol">VOL.145</span><span>2026-11-16 (월)</span></div>
+    <div class="title"><span class="ico">🏦</span> 은행 문, 내년엔 9시30분에 연다고?</div>
+    <div class="subtitle">은행 개점 30분 늦춤·코인원 유출·AI 홈쇼핑·AI 가짜 의사 광고 금지·청년 비정규직 46% — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-15.html" class="item">
+    <div class="meta"><span class="vol">VOL.144</span><span>2026-11-15 (일)</span></div>
+    <div class="title"><span class="ico">☂️</span> 노란우산 192만명, 내 정보도 새 나갔나?</div>
+    <div class="subtitle">노란우산 유출 정황·테슬라 사이버캡·극장 관객 올해 최저·에스에프씨 청약·MS 36시간 장애 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-14.html" class="item">
+    <div class="meta"><span class="vol">VOL.143</span><span>2026-11-14 (토)</span></div>
+    <div class="title"><span class="ico">📉</span> 젠슨 황 사임에, 코스피 5300 아래로?</div>
+    <div class="subtitle">젠슨 황 사임과 코스피·세종 첫 맥도날드 오픈런·AI가 부른 노래 멜론 1위·쏘카 &#x27;타던 차 팔고 구독&#x27;·토스증권 수수료 3배 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-13.html" class="item">
+    <div class="meta"><span class="vol">VOL.142</span><span>2026-11-13 (금)</span></div>
+    <div class="title"><span class="ico">📦</span> 네이버, 배송에 1조 쏟는다고?</div>
+    <div class="subtitle">네이버 물류 1조·구글 지도 반출 확정·AI 안경 시험 대응·치킨 &#x27;이름 베끼기&#x27;·&#x27;사지 마&#x27; 스카프 품절 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-12.html" class="item">
+    <div class="meta"><span class="vol">VOL.141</span><span>2026-11-12 (목)</span></div>
+    <div class="title"><span class="ico">🧳</span> 해외서 산 비만치료제, 3개월치 들고 온다고?</div>
+    <div class="subtitle">해외 처방약 3개월치 반입·이마트 분기 매출 첫 5조·클로드 기업 계정 유출 조사·증권사 숨은 이용료·유류세 인하 연장 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-10.html" class="item">
+    <div class="meta"><span class="vol">VOL.140</span><span>2026-11-10 (화)</span><span class="badge">다시 보기</span></div>
+    <div class="title"><span class="ico">🔁</span> 놓쳤다면, 다시 볼 만한 5가지</div>
+    <div class="subtitle">지난 호 다시 보기 — 일본 면세 74년 만에, 이제 공항에서 돌려받는다고? · 코인 세금 2029년으로, 네 번째 미룬다 · G마켓 정보 유출, 피해 없어도 스마일캐시 1만원 · 수면장애 진료, 2021년보다 24.7% 늘었다 · 미래에셋증권 해킹, 고객 3천800여 명 계좌번호 유출</div>
+  </a>
+
+  <a href="2026-11-09.html" class="item">
+    <div class="meta"><span class="vol">VOL.139</span><span>2026-11-09 (월)</span></div>
+    <div class="title"><span class="ico">🍦</span> 저당 아이스크림 53.7%↑, 맛있는 건강이 대세라고?</div>
+    <div class="subtitle">저당 아이스크림·단백질 음료 소비 급증·서울 아파트 경매 낙찰률 21.8%·오늘부터 술병 앞면에 음주운전 경고·닥터나우 불법 광고 확정·메타 AI 약관 보류 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-08.html" class="item">
+    <div class="meta"><span class="vol">VOL.138</span><span>2026-11-08 (일)</span></div>
+    <div class="title"><span class="ico">🧾</span> 빚투 반대매매 유예, 9일부터 증권사마다 다르다고?</div>
+    <div class="subtitle">반대매매 유예 증권사별 기준·미래에셋증권 계좌번호 유출·쓱데이 오늘 끝·호아킨 피닉스의 AI 안경·기름값 25주째 하락 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-07.html" class="item">
+    <div class="meta"><span class="vol">VOL.137</span><span>2026-11-07 (토)</span></div>
+    <div class="title"><span class="ico">🧊</span> 코스피 이틀 새 11% 급락, 빚투 반대매매 막는다고?</div>
+    <div class="subtitle">담보비율 140% 의무 3개월 면제·나스닥 1.09% 반등·진에어 분기 최대 매출·테슬라 수입차 점유율 29.5%·엔비디아 네이버 3대 주주 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-06.html" class="item">
+    <div class="meta"><span class="vol">VOL.136</span><span>2026-11-06 (금)</span></div>
+    <div class="title"><span class="ico">📉</span> 선거 랠리 하루 만에, 나스닥 5.5% 폭락이라고?</div>
+    <div class="subtitle">AI 규제 공포에 나스닥 5.5%↓·코인 세금 2029년으로·스타벅스 굿즈 9잔·빅아치 2주 100만 개·Z세대 1순위 직무 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-05.html" class="item">
+    <div class="meta"><span class="vol">VOL.135</span><span>2026-11-05 (목)</span></div>
+    <div class="title"><span class="ico">💼</span> 일 안 하는 사람 중 &#x27;곧 일할래&#x27; 19.9%라고?</div>
+    <div class="subtitle">1년 안에 일할 생각 19.9%·민주당 압승에 다우 3.03%↑·수면장애 진료 24.7%↑·갤럭시 버즈 청력 검사·홍콩 주가연계증권(ELS) 과징금 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-04.html" class="item">
+    <div class="meta"><span class="vol">VOL.134</span><span>2026-11-04 (수)</span></div>
+    <div class="title"><span class="ico">📦</span> 쿠팡, 석 달에 14조 팔고도 적자라고?</div>
+    <div class="subtitle">H의 장부 #1 쿠팡 3분기·국민연금 &#x27;급여 역전&#x27;·옥외광고 역대 최대·맥 카톡에도 광고·일본 미용실 &#x27;K헤어&#x27; — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-03.html" class="item">
+    <div class="meta"><span class="vol">VOL.133</span><span>2026-11-03 (화)</span></div>
+    <div class="title"><span class="ico">💸</span> 주식 판 돈 다음 날 입금, 2028년부터라고?</div>
+    <div class="subtitle">주식 결제 T+1 로드맵·G마켓 유출 1만원 보상·국내 코인 거래소 긴급 점검·메타 광고 26%↑·일본 Z세대 &#x27;한본어&#x27; — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-02.html" class="item">
+    <div class="meta"><span class="vol">VOL.132</span><span>2026-11-02 (월)</span></div>
+    <div class="title"><span class="ico">🧳</span> 일본 면세 74년 만에, 이제 공항에서 돌려받는다고?</div>
+    <div class="subtitle">일본 면세 공항 환급으로·10월 수출 1153억 달러·자이 아파트 정보 유출·쿠팡 로켓나우·10월부터 크리스마스 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-11-01.html" class="item">
+    <div class="meta"><span class="vol">VOL.131</span><span>2026-11-01 (일)</span></div>
+    <div class="title"><span class="ico">🚗</span> BYD 9개월 2만 대, 중국차가 일본차 제쳤다고?</div>
+    <div class="subtitle">BYD 국내 2만137대·인텔 28% 폭락·아이폰 듀오 화면 교체·서울마라톤 버스 우회·샘 올트먼 방한 — 오늘의 5가지</div>
+  </a>
+
+  <h3 class="month">2026년 10월</h3>
+
+  <a href="2026-10-31.html" class="item">
+    <div class="meta"><span class="vol">VOL.130</span><span>2026-10-31 (토)</span></div>
+    <div class="title"><span class="ico">📉</span> 코스피 3.48% 급락, 사이드카 또 울렸다고?</div>
+    <div class="subtitle">코스피 3.48% 급락·장기요양보험료 월 1100원 인상·조상 땅 5만7000평·네이버 멤버십 축제·바이낸스 해킹 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-30.html" class="item">
+    <div class="meta"><span class="vol">VOL.129</span><span>2026-10-30 (금)</span></div>
+    <div class="title"><span class="ico">🏗️</span> 서울 5km 안 새 집터, 7.67만 호는 어디라고?</div>
+    <div class="subtitle">수도권 새 집터 7.67만 호·기프티콘 유출·홈플러스 월급·사진으로 옷 찾기·담배 성분 공개 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-29.html" class="item">
+    <div class="meta"><span class="vol">VOL.128</span><span>2026-10-29 (목)</span></div>
+    <div class="title"><span class="ico">📈</span> 하이닉스 주당 2만원 배당, 기준일은 11월 30일?</div>
+    <div class="subtitle">SK하이닉스 주당 2만원 배당·출생아 26개월 연속 증가·구글·애플 과징금 637억·대신증권 정보 유출·미국 금리 동결 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-28.html" class="item">
+    <div class="meta"><span class="vol">VOL.127</span><span>2026-10-28 (수)</span><span class="badge">다시 보기</span></div>
+    <div class="title"><span class="ico">🔁</span> 놓쳤다면, 다시 볼 만한 5가지</div>
+    <div class="subtitle">지난 호 다시 보기 — 경기 버스 4130대, 30일 첫차부터 멈춘다고? · 서울 지하철 노조, 다음 달 파업 찬반투표 · 직장인 53%, 돌아가면 다른 직무 고른다 · 39세 이하 첫 집, 4억 이하 비아파트면 금리 2.1%p 우대 · 금값, 1월 고점보다 29% 내려 4000달러 아래로</div>
+  </a>
+
+  <a href="2026-10-27.html" class="item">
+    <div class="meta"><span class="vol">VOL.126</span><span>2026-10-27 (화)</span><span class="badge">다시 보기</span></div>
+    <div class="title"><span class="ico">🔁</span> 놓쳤다면, 다시 볼 만한 5가지</div>
+    <div class="subtitle">지난 호 다시 보기 — 쿠팡 105곳 감독, 법 위반 206건이라고? · 1000원 호루라기 품절, 호신용품 거래액 158%↑ · 원·달러 1324원, 2년 만에 가장 낮다 · AI가 추천한 종목, 15개 중 8개는 떨어졌다 · 휘발유 23주째 내렸지만, 국제유가는 6개월 만에 최고</div>
+  </a>
+
+  <a href="2026-10-26.html" class="item">
+    <div class="meta"><span class="vol">VOL.125</span><span>2026-10-26 (월)</span><span class="badge">다시 보기</span></div>
+    <div class="title"><span class="ico">🔁</span> 놓쳤다면, 다시 볼 만한 5가지</div>
+    <div class="subtitle">지난 호 다시 보기 — 첫째 낳으면 1000만원, 결혼 페널티도 없앤다고? · 편의점에서 패딩 산다, 경량패딩 3만9900원 · 지방세 환급금, 12월부터 카카오페이·은행 앱으로 · 경기 버스, 30일 첫차부터 총파업 예고 · 기준금리 연 3% 동결, 11월 인상 전망은 남았다</div>
+  </a>
+
+  <a href="2026-10-25.html" class="item">
+    <div class="meta"><span class="vol">VOL.124</span><span>2026-10-25 (일)</span></div>
+    <div class="title"><span class="ico">✈️</span> 대한항공·아시아나, 예약번호까지 털렸다고?</div>
+    <div class="subtitle">대한항공·아시아나 예약정보 유출·휘발유 23주째 하락·금값 29% 하락·퇴직연금 501조·동전주 첫 상폐 절차 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-24.html" class="item">
+    <div class="meta"><span class="vol">VOL.123</span><span>2026-10-24 (토)</span></div>
+    <div class="title"><span class="ico">🚌</span> 경기 버스 4130대, 30일 첫차부터 멈춘다고?</div>
+    <div class="subtitle">경기 버스 30일 파업 가결·기준금리 3% 동결·환율 2년 만 최저·솔리다임 상장 철회·에어비앤비 청소 요구 금지 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-23.html" class="item">
+    <div class="meta"><span class="vol">VOL.122</span><span>2026-10-23 (금)</span></div>
+    <div class="title"><span class="ico">📦</span> 쿠팡 105곳 감독, 법 위반 206건이라고?</div>
+    <div class="subtitle">쿠팡 감독 위반 206건·지방세 환급 12월부터 앱으로·직장인 53% 직무 후회·일본 면세 출국 때 정산·AI 워싱 광고 기준 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-22.html" class="item">
+    <div class="meta"><span class="vol">VOL.121</span><span>2026-10-22 (목)</span></div>
+    <div class="title"><span class="ico">🧾</span> 부모님 연말정산, 26세 자녀까지 공제라고?</div>
+    <div class="subtitle">자녀공제 26세로 확대 추진·AI 구독료 월 3.7만원 자비·2030 채무조정 65%↑·창고형 할인점 역대 최대·리멤버 명함 노출 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-21.html" class="item">
+    <div class="meta"><span class="vol">VOL.120</span><span>2026-10-21 (수)</span><span class="badge">다시 보기</span></div>
+    <div class="title"><span class="ico">🔁</span> 놓쳤다면, 다시 볼 만한 5가지</div>
+    <div class="subtitle">지난 호 다시 보기 — 커피 17잔이면, 50유로 스피커라고? · 연봉·대출한도까지 샜다면, 이것부터 막으세요 · &quot;생수 주문해줘&quot; 한마디면, 카톡이 결제까지 · 금값 꺾이자, 은행 골드바 매달 300억 팔린다 · 11월 발권하면 뉴욕 왕복 할증료만 81만원</div>
+  </a>
+
+  <a href="2026-10-20.html" class="item">
+    <div class="meta"><span class="vol">VOL.119</span><span>2026-10-20 (화)</span></div>
+    <div class="title"><span class="ico">🔐</span> 할리스 회원정보 276만 건, 비밀번호까지 털렸다고?</div>
+    <div class="subtitle">할리스 회원정보 276만 건 유출·동일임금 12월 로드맵·업무시간 30% 줄인 AI의 뒷수습·캪틴큐 완판·증시 대책 예고 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-19.html" class="item">
+    <div class="meta"><span class="vol">VOL.118</span><span>2026-10-19 (월)</span></div>
+    <div class="title"><span class="ico">💰</span> 4% 예금 1000만원, 1년 이자 40만원이라고?</div>
+    <div class="subtitle">4%대 예금 귀환·위스키 매출 소주 추월·12월 초진 비대면진료·취업 준비 월 58만원·사우나 검색 25배 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-18.html" class="item">
+    <div class="meta"><span class="vol">VOL.117</span><span>2026-10-18 (일)</span></div>
+    <div class="title"><span class="ico">🏦</span> 2%대에 빌린 3억, 월 29만원 더 낸다고?</div>
+    <div class="subtitle">주담대 변동금리 6% 돌파·11월 유류할증료 인상·경기 버스 파업 예고·카페 점심·아이폰 듀오 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-17.html" class="item">
+    <div class="meta"><span class="vol">VOL.116</span><span>2026-10-17 (토)</span></div>
+    <div class="title"><span class="ico">📉</span> 코스피 18.8% 빠질 때, 개미는 7조 샀다고?</div>
+    <div class="subtitle">코스피 급락에 개인 7조 매수·건보 환급금 221억 소멸·전세 갱신 58.9%·임금체불·한우 반값 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-16.html" class="item">
+    <div class="meta"><span class="vol">VOL.115</span><span>2026-10-16 (금)</span></div>
+    <div class="title"><span class="ico">☕</span> 커피 17잔이면, 50유로 스피커라고?</div>
+    <div class="subtitle">스타벅스 겨울 e-프리퀀시·편의점 패딩 3만9900원·호신용품 158%↑·지하철 노조·카톡 수수료 9% — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-15.html" class="item">
+    <div class="meta"><span class="vol">VOL.114</span><span>2026-10-15 (목)</span></div>
+    <div class="title"><span class="ico">👶</span> 첫째 낳으면 1000만원, 결혼 페널티도 없앤다고?</div>
+    <div class="subtitle">국가인구전략 첫째 1000만원·은행 영업시간 30분 단축·카톡 AI가 주문까지·AI 추천 종목 15개 중 8개 하락 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-14.html" class="item">
+    <div class="meta"><span class="vol">VOL.113</span><span>2026-10-14 (수)</span><span class="badge">다시 보기</span></div>
+    <div class="title"><span class="ico">🔁</span> 놓쳤다면, 다시 볼 만한 5가지</div>
+    <div class="subtitle">지난 호 다시 보기 — 호프집, 1년 새 1894곳 사라졌다고? · 12월 31일 기차표, 10월 31일 열린다 · 아침은 5도, 일요일 밤부터는 비 · 배달앱 수수료 15% 상한, 배달비도 넣을까 · 편의점 성장률 1.5%, 14개월 만에 최저</div>
+  </a>
+
+  <a href="2026-10-13.html" class="item">
+    <div class="meta"><span class="vol">VOL.112</span><span>2026-10-13 (화)</span><span class="badge">다시 보기</span></div>
+    <div class="title"><span class="ico">🔁</span> 놓쳤다면, 다시 볼 만한 5가지</div>
+    <div class="subtitle">지난 호 다시 보기 — 닭값 37.7% 내렸는데, 치킨은 그대로라고? · 카톡 이용자 4명 중 3명, 원치 않는 광고 받았다 · 알아서 일하는 AI, 월 68만원짜리도 나왔다 · 새 직장 10명 중 6명, 1년 안에 떠난다 · 10월 분양 물량 쏟아지는데, 서울은 수백 가구</div>
+  </a>
+
+  <a href="2026-10-12.html" class="item">
+    <div class="meta"><span class="vol">VOL.111</span><span>2026-10-12 (월)</span></div>
+    <div class="title"><span class="ico">🧳</span> 승인받은 연차 취소, 위약금은 누가 낼까?</div>
+    <div class="subtitle">연차 취소와 위약금·야근값 안 준 82곳·최저요금제 내려도 폰값 21.5%↑·청약 경쟁률 반토막·위고비 건강보험 추진 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-11.html" class="item">
+    <div class="meta"><span class="vol">VOL.110</span><span>2026-10-11 (일)</span></div>
+    <div class="title"><span class="ico">📺</span> OTT·AI 4개면, 매달 9만원이라고?</div>
+    <div class="subtitle">구독료 월 9만원·월세 세액공제 최대 170만원·안 쓰는 마통이 주담대 깎는다·이번 주 미국 물가·부산불꽃축제 숙박 5배 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-10.html" class="item">
+    <div class="meta"><span class="vol">VOL.109</span><span>2026-10-10 (토)</span><span class="badge">다시 보기</span></div>
+    <div class="title"><span class="ico">🔁</span> 놓쳤다면, 다시 볼 만한 5가지</div>
+    <div class="subtitle">지난 호 다시 보기 — 월 50만원 3년이면, 2255만원이라고? · 무신사 한정판 거래 &#x27;솔드아웃&#x27;, 연말에 문 닫는다 · 새 가계대출 10건 중 7건, DSR 규제 밖 · 해킹 7개사로 번지자, 금융당국 &#x27;비상체제&#x27; · 미국 10년물 금리 5.36%, 24년 만에 최고</div>
+  </a>
+
+  <a href="2026-10-09.html" class="item">
+    <div class="meta"><span class="vol">VOL.108</span><span>2026-10-09 (금)</span></div>
+    <div class="title"><span class="ico">🍺</span> 호프집, 1년 새 1894곳 사라졌다고?</div>
+    <div class="subtitle">호프집 감소·생맥주 세금 인상·금값 하락에 골드바 300억·삼성전자 107조·서울 국평 분양가 20억·치이카와 오픈런 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-08.html" class="item">
+    <div class="meta"><span class="vol">VOL.107</span><span>2026-10-08 (목)</span></div>
+    <div class="title"><span class="ico">🍗</span> 닭값 37.7% 내렸는데, 치킨은 그대로라고?</div>
+    <div class="subtitle">치킨값 담합 조사·삼성전자 오늘 실적·미국 금리 24년 만에 최고·배달앱 수수료 상한제·해킹 2차 피해 막는 법 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-07.html" class="item">
+    <div class="meta"><span class="vol">VOL.106</span><span>2026-10-07 (수)</span><span class="badge">다시 보기</span></div>
+    <div class="title"><span class="ico">🔁</span> 놓쳤다면, 다시 볼 만한 5가지</div>
+    <div class="subtitle">지난 호 다시 보기 — 전셋값 86주째, 39세도 청년 대출 된다고? · 신한은행 고객 2만5천명, 연소득·대출한도까지 샜다 · 대미투자 1호는 텍사스 발전소, 원전 8기도 · 물가 2.9%로 내려왔지만, 기름값은 14.8% · 한국은행 직원 186명, 위탁업체 통해 정보 샜다</div>
+  </a>
+
+  <a href="2026-10-06.html" class="item">
+    <div class="meta"><span class="vol">VOL.105</span><span>2026-10-06 (화)</span></div>
+    <div class="title"><span class="ico">🤖</span> 제미나이 프로, 이제 월 2.9만원부터라고?</div>
+    <div class="subtitle">AI 구독 실질 인상·편의점 성장 1%대·AI 해킹 보험·증권까지·트렌드 코리아 2027·2030 손맛 소비 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-05.html" class="item">
+    <div class="meta"><span class="vol">VOL.104</span><span>2026-10-05 (월)</span></div>
+    <div class="title"><span class="ico">🏠</span> 전셋값 86주째, 39세도 청년 대출 된다고?</div>
+    <div class="subtitle">청년 전세대출보증 39세로·금융권 해킹 비상체제·1년 내 퇴사 60%·기차표 두 달 전 예매·코스피 7000 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-04.html" class="item">
+    <div class="meta"><span class="vol">VOL.103</span><span>2026-10-04 (일)</span></div>
+    <div class="title"><span class="ico">💳</span> 카드 공제, 4분기엔 체크카드가 2배라고?</div>
+    <div class="subtitle">연말정산 카드 공제·금융권 해킹 확산·건보료 12회 분납·대형마트 반등·아시안게임 결산 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-03.html" class="item">
+    <div class="meta"><span class="vol">VOL.102</span><span>2026-10-03 (토)</span></div>
+    <div class="title"><span class="ico">💰</span> 월 50만원 3년이면, 2255만원이라고?</div>
+    <div class="subtitle">청년미래적금 2차 7일 시작·9월 물가 2.9%·10월 분양 급증·유커 국경절·연휴 날씨 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-02.html" class="item">
+    <div class="meta"><span class="vol">VOL.101</span><span>2026-10-02 (금)</span></div>
+    <div class="title"><span class="ico">🧾</span> 프리랜서 세금, 3.3% 대신 2.2%라고?</div>
+    <div class="subtitle">원천징수 3.3%→2.2%·신한은행 2만5천명 유출·솔드아웃 연말 종료·강원 연휴 축제·카톡 광고 73.7% — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-10-01.html" class="item">
+    <div class="meta"><span class="vol">VOL.100</span><span>2026-10-01 (목)</span></div>
+    <div class="title"><span class="ico">🔐</span> 정부 사이트 해킹, 피해는 신고의 11배라고?</div>
+    <div class="subtitle">1365 유출 신고의 11배·대미투자 1호 223억달러·DSR 예외 70.5%·AI 비서 월 500달러·교통카드도 배달 — 오늘의 5가지</div>
+  </a>
+
+  <h3 class="month">2026년 9월</h3>
+
+  <a href="2026-09-30.html" class="item">
+    <div class="meta"><span class="vol">VOL.099</span><span>2026-09-30 (수)</span><span class="badge">다시 보기</span></div>
+    <div class="title"><span class="ico">🔁</span> 놓쳤다면, 다시 볼 만한 5가지</div>
+    <div class="subtitle">지난 호 다시 보기 — 추석 끝나자, 10월부터 줄줄이 오른다고? · 짝퉁 판매글, 인스타에서 가장 많이 잡혔다 · AI로 만들었으면, 밝혀 달라 · 공구 시장 4년 새 18배, 세금은 깜깜 · 명문대 졸업생 B학점 이상, 100%에 육박</div>
+  </a>
+
+  <a href="2026-09-29.html" class="item">
+    <div class="meta"><span class="vol">VOL.098</span><span>2026-09-29 (화)</span></div>
+    <div class="title"><span class="ico">🤖</span> AI가 내 구독을, 알아서 해지해 준다고?</div>
+    <div class="subtitle">구독 해지 1.8배·한은 직원 186명 유출·스타벅스 결제액 78%·휘발유 19주 하락·생성형 AI 40.6% — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-09-28.html" class="item">
+    <div class="meta"><span class="vol">VOL.097</span><span>2026-09-28 (월)</span></div>
+    <div class="title"><span class="ico">🧾</span> 추석 끝나자, 10월부터 줄줄이 오른다고?</div>
+    <div class="subtitle">버스 운임 상한 9%·과자 7.8%↑·짝퉁 게시물 151만건·AI 표시 85.6%·SNS 공구 18배·B학점 이상 99.7% — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-09-27.html" class="item">
+    <div class="meta"><span class="vol">VOL.096</span><span>2026-09-27 (일)</span></div>
+    <div class="title"><span class="ico">🗓️</span> 남은 연차, 돈으로 받을 수 있을까?</div>
+    <div class="subtitle">남은 연차 3.5일·주식 결제 하루로·이번 주 물가 발표·부캉이 사흘 32만·연휴 다음 날 심장 — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-09-26.html" class="item">
+    <div class="meta"><span class="vol">VOL.095</span><span>2026-09-26 (토)</span></div>
+    <div class="title"><span class="ico">🦈</span> 상어 한 마리에, 10만 명이 몰렸다고?</div>
+    <div class="subtitle">부캉이 10만명·비수기 결혼 200만원↓·주담대 7% 턱밑·내일 마트 휴무·60대 피싱 31.2% — 오늘의 5가지</div>
+  </a>
+
+  <a href="2026-09-25.html" class="item">
+    <div class="meta"><span class="vol">VOL.094</span><span>2026-09-25 (금)</span></div>
+    <div class="title"><span class="ico">🌕</span> 추석인데, 가족 대신 쉬러 간다고?</div>
+    <div class="subtitle">가족 만남 63%·차례 27.3%·3093만명 이동·인천공항 역대 최다·차례상 24만원 차이·명절 현금 17.9%↓·메타 AI 안경 등 10개 이슈</div>
+  </a>
+
+  <a href="2026-09-24.html" class="item">
+    <div class="meta"><span class="vol">VOL.093</span><span>2026-09-24 (목)</span></div>
+    <div class="title"><span class="ico">🌕</span> 추석은 9월인데, 대목은 8월이었다고?</div>
+    <div class="subtitle">8월 유통 매출 7.7%↑·추석 지출 평균 73만원·근거리 해외여행 90%·우버의 배민 인수 심사·GPT-6 반값 등 10개 이슈</div>
+  </a>
+
+  <a href="2026-09-18.html" class="item">
+    <div class="meta"><span class="vol">VOL.092</span><span>2026-09-18 (금)</span></div>
+    <div class="title"><span class="ico">🧭</span> 토스가 이번엔, 새벽배송을 품었다고?</div>
+    <div class="subtitle">토스x오아시스 300억원 투자 / 지식서비스 적자 8.9조원 / 유통대금 60일→35일 / 네이버AI쇼핑 82%↑ — 금요일의 10가지.</div>
+  </a>
+
+  <a href="2026-09-15.html" class="item">
+    <div class="meta"><span class="vol">VOL.091</span><span>2026-09-15 (화)</span></div>
+    <div class="title"><span class="ico">🧭</span> 살 빼려다, 머리가 빠진다고?</div>
+    <div class="subtitle">올리브영 탈모관리 매출 42%↑·문학동네 매각 속 민음사빵 완판·떡지순례 26만개·CJ온스타일 숏폼 300만개 등 10개 이슈</div>
+  </a>
+
+  <a href="2026-09-14.html" class="item">
+    <div class="meta"><span class="vol">VOL.090</span><span>2026-09-14 (월)</span></div>
+    <div class="title"><span class="ico">💊</span> 외국인이, 약국으로 몰린다고?</div>
+    <div class="subtitle">외국인 K-약국 결제 2년새 10배·20대 취업자 19만명 감소·신세계면세점 카톡 AI쇼핑·오픈AI 프로 신규가입 중단 등 10개 이슈</div>
+  </a>
+
+  <a href="2026-09-11.html" class="item">
+    <div class="meta"><span class="vol">VOL.089</span><span>2026-09-11 (금)</span></div>
+    <div class="title"><span class="ico">⚖️</span> 오늘부터, 매출 10% 증발한다</div>
+    <div class="subtitle">개인정보보호법 매출 10% 과징금 오늘 시행·클로드 4번째 무단접근 공개·삼성-애플 SNS 디스전·AI 뷰티 브랜드 순위 등 10개 이슈</div>
+  </a>
+
+  <a href="2026-09-10.html" class="item">
+    <div class="meta"><span class="vol">VOL.088</span><span>2026-09-10 (목)</span></div>
+    <div class="title"><span class="ico">📱</span> 팀 쿡 없이 낸, 첫 폴더블폰이라고?</div>
+    <div class="subtitle">애플 CEO 교체(팀 쿡→존 터너스) 후 첫 신제품 아이폰 듀오·개인정보 유출 열흘새 8건·쿠팡 결제액 5조 돌파·챗GPT 기업이용 28배 등 10개 이슈</div>
+  </a>
+
+  <a href="2026-09-09.html" class="item">
+    <div class="meta"><span class="vol">VOL.087</span><span>2026-09-09 (수)</span></div>
+    <div class="title"><span class="ico">🔒</span> 과징금 코앞에, 또 유출이라고?</div>
+    <div class="subtitle">강남언니 22만·위버스 42만 개인정보 유출·카카오 인적분할·지그재그 쇼핑 골든타임·스레드 MAU 5억 등 10개 이슈</div>
+  </a>
+
+  <a href="2026-09-08.html" class="item">
+    <div class="meta"><span class="vol">VOL.086</span><span>2026-09-08 (화)</span></div>
+    <div class="title"><span class="ico">📱</span> 아이폰 쓰던 사람들, 갤럭시로 갈아탔다</div>
+    <div class="subtitle">갤럭시Z폴드8 환승 2배·AI 글라스 안전 가이드라인·무신사 파머시 뷰티·오늘의집 4300평 매장 등 10개 이슈</div>
+  </a>
+
+  <a href="2026-09-07.html" class="item">
+    <div class="meta"><span class="vol">VOL.085</span><span>2026-09-07 (월)</span></div>
+    <div class="title"><span class="ico">🧭</span> 4.5배 키운 뒤, 왜 최대 2,000원을 받을까?</div>
+    <div class="subtitle">무료로 키운 서비스가 값을 매기는 순간은 언제일까요? 크림 수수료·GPT-6·네이버 새벽배송을 7분 안에 짚습니다.</div>
+  </a>
+
+  <a href="2026-09-04.html" class="item">
+    <div class="meta"><span class="vol">VOL.084</span><span>2026-09-04 (금)</span></div>
+    <div class="title"><span class="ico">🧭</span> 불꽃 한 번에, 매출 850%라고?</div>
+    <div class="subtitle">서울세계불꽃축제 하루 앞두고 편의점 매출 850% 급증한 사례와 티빙 3954만 계정 개인정보 유출, 구글의 국내 앱 이용자수 네이버 두달째 추월, 챗GPT·클로드·그록 동시 장애까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-09-03.html" class="item">
+    <div class="meta"><span class="vol">VOL.083</span><span>2026-09-03 (목)</span></div>
+    <div class="title"><span class="ico">🧭</span> 무료 거래 앱의 중개매출이 24.8배 뛴 이유</div>
+    <div class="subtitle">무료 거래 앱의 중개매출이 24.8배 뛴 이유</div>
+  </a>
+
+  <a href="2026-09-02.html" class="item">
+    <div class="meta"><span class="vol">VOL.082</span><span>2026-09-02 (수)</span></div>
+    <div class="title"><span class="ico">🧭</span> 온라인은 10.7% 컸는데, 왜 매장은 커질까?</div>
+    <div class="subtitle">온라인은 10.7% 컸는데, 왜 매장은 커질까?</div>
+  </a>
+
+  <a href="2026-09-01.html" class="item">
+    <div class="meta"><span class="vol">VOL.081</span><span>2026-09-01 (화)</span></div>
+    <div class="title"><span class="ico">🧭</span> 채팅창 광고, 200일 만에 ‘연 10억달러’가 됐다고?</div>
+    <div class="subtitle">챗GPT 광고 연환산 매출 10억달러와 구글 검색 매출 17% 증가, 컬리N마트 월 거래액 10배, GS리테일 개인정보 과징금 128억3600만원까지 읽은 10개 이슈</div>
+  </a>
+
+  <h3 class="month">2026년 8월</h3>
+
+  <a href="2026-08-31.html" class="item">
+    <div class="meta"><span class="vol">VOL.080</span><span>2026-08-31 (월)</span></div>
+    <div class="title"><span class="ico">🧭</span> 술은 줄었는데 — 왜 65% 더 팔렸을까?</div>
+    <div class="subtitle">배민B마트 무알코올·비알코올 판매량 65% 증가와 29CM 개인정보 15만9852건 유출, 로켓페이의 2.3조원 플랫폼 첫 외부 적용, X Ads MCP 23개 도구까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-08-28.html" class="item">
+    <div class="meta"><span class="vol">VOL.079</span><span>2026-08-28 (금)</span></div>
+    <div class="title"><span class="ico">🧭</span> 책이 팔리자 — 빵이 됐다</div>
+    <div class="subtitle">GS25×민음사 문학빵이 사흘 만에 5만개 팔린 IP 콜라보 열풍과 3100만원짜리 편의점 휴머노이드 로봇, 성심당발 대전 관광소비 27.2% 증가, 쿠팡 다이내믹 프라이싱을 둘러싼 공정위 조사까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-08-27.html" class="item">
+    <div class="meta"><span class="vol">VOL.078</span><span>2026-08-27 (목)</span></div>
+    <div class="title"><span class="ico">🧭</span> 인스타 문 여는 시간 — 2시간뿐이라고?</div>
+    <div class="subtitle">메타의 청소년 중독 소송 25조원 합의와 하루 2시간 이용 제한, 7월 온라인 유통 매출 8.5% 증가, 쿠팡이츠 결제 58.6% 수도권 쏠림, 애플 폴더블 아이폰 9월 9일 공개까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-08-26.html" class="item">
+    <div class="meta"><span class="vol">VOL.077</span><span>2026-08-26 (수)</span></div>
+    <div class="title"><span class="ico">🧭</span> 하나 고르는 데 — 18개를 본다고?</div>
+    <div class="subtitle">한국 소비자가 스킨케어 하나에 평균 18개를 비교한다는 구매 여정 변화와 추석 앞둔 참치캔 9% 인상, 배민 외국인 결제액 45.7% 증가, 인스타 안에서 도는 메타 AI 에이전트까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-08-25.html" class="item">
+    <div class="meta"><span class="vol">VOL.076</span><span>2026-08-25 (화)</span></div>
+    <div class="title"><span class="ico">🧭</span> 이젠 몸에도 — 보석을 붙인다고?</div>
+    <div class="subtitle">비즈 스티커 거래액 387% 급증한 몸꾸 열풍과 처서 이후 레이어드 148% 증가, 틱톡 1분 이상 콘텐츠 91% 증가, 16세 미만 SNS 금지 확산까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-08-24.html" class="item">
+    <div class="meta"><span class="vol">VOL.075</span><span>2026-08-24 (월)</span></div>
+    <div class="title"><span class="ico">🧭</span> 카톡이 든 쪽은 — 36%뿐이라고?</div>
+    <div class="subtitle">카카오 인적분할로 카톡·AI·광고·커머스가 순자산 36%의 신설법인에 묶인 재편과 폭염이 키운 퀵커머스, 입추 이튿날 트렌치코트 검색 465% 급증, 성인 독서율 38.5% 최저까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-08-21.html" class="item">
+    <div class="meta"><span class="vol">VOL.074</span><span>2026-08-21 (금)</span></div>
+    <div class="title"><span class="ico">🧭</span> AI는 어디서 — 답을 가져올까?</div>
+    <div class="subtitle">생성형 AI 인용 출처 1위가 SNS(34.6%)로 나타난 AI 인용 최적화 과제와 마트 델리의 실적 견인, 환율 1300원대 복귀, 클로드의 단백질 설계 적중률 26.8%까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-08-20.html" class="item">
+    <div class="meta"><span class="vol">VOL.073</span><span>2026-08-20 (목)</span></div>
+    <div class="title"><span class="ico">🧭</span> 휴가 성수기가 — 9월로 옮겨갔다</div>
+    <div class="subtitle">8말9초 호텔 검색량 75% 증가로 깨진 7말8초 공식과 메가MGC의 스타벅스 결제액 94.9% 추격, 징둥 한국 구매법인 설립, 앤트로픽의 오픈AI 매출 첫 추월까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-08-19.html" class="item">
+    <div class="meta"><span class="vol">VOL.072</span><span>2026-08-19 (수)</span></div>
+    <div class="title"><span class="ico">🧭</span> OTT 다 합쳐도 — 60%뿐이라고?</div>
+    <div class="subtitle">국내 5대 OTT 사용시간 합계가 유튜브의 61.2%에 그친 숏폼 지배와 카페24 AI 경유 주문 195% 증가, 1만원 이하 신선식품 새벽배송 금지 논란, 청소년용 챗GPT까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-08-18.html" class="item">
+    <div class="meta"><span class="vol">VOL.071</span><span>2026-08-18 (화)</span></div>
+    <div class="title"><span class="ico">🧭</span> AI가 찾아줘도 — 왜 안 살까?</div>
+    <div class="subtitle">AI 에이전틱 커머스의 17% 결제전환율과 아마존·월마트의 엇갈린 전략, 모나미 애국 소비 주가 반전, 왁뿌볼 촉감 마케팅, 오픈AI 기업매출 역전까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-08-14.html" class="item">
+    <div class="meta"><span class="vol">VOL.070</span><span>2026-08-14 (금)</span></div>
+    <div class="title"><span class="ico">🧭</span> 적자 낸 건 — 마케팅이었다</div>
+    <div class="subtitle">스타벅스 27년 만의 첫 분기 적자와 탱크데이 마케팅 논란, 공정위 플랫폼 실태조사, 홈플러스 재개장, 알리코리아 광고비 역전까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-08-13.html" class="item">
+    <div class="meta"><span class="vol">VOL.069</span><span>2026-08-13 (목)</span></div>
+    <div class="title"><span class="ico">🧭</span> 카드값만 — 7개월에 12조</div>
+    <div class="subtitle">외국인 카드 소비 12조 돌파와 채널별 양극화, 메가커피의 스타벅스 추월, 택배 나흘 공백, 방송광고 총량 20% 확대까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-08-12.html" class="item">
+    <div class="meta"><span class="vol">VOL.068</span><span>2026-08-12 (수)</span></div>
+    <div class="title"><span class="ico">🧭</span> 공항에 뜬 — BTS 효과</div>
+    <div class="subtitle">지방공항 외국인 입국 42% 급증(BTS 부산공연 효과)과 카톡 선물하기 내돈내산 20%, AI별 라면 선호, 폭염 배달매출 258%까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-08-11.html" class="item">
+    <div class="meta"><span class="vol">VOL.067</span><span>2026-08-11 (화)</span></div>
+    <div class="title"><span class="ico">🧭</span> 매장에서 — 중고를 판다</div>
+    <div class="subtitle">H&amp;M 등 패션업계의 리커머스 직접 진출과 택배 3사 이틀 휴무, 서울시 청년 AI 이용권, 클로드 오토모드까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-08-10.html" class="item">
+    <div class="meta"><span class="vol">VOL.066</span><span>2026-08-10 (월)</span></div>
+    <div class="title"><span class="ico">🧭</span> 발레복 하나에 — 30만원은 쓴다</div>
+    <div class="subtitle">발레코어 취미 소비 확산과 2060세대 빚투 연체율 경고, 홈쇼핑 4사 체질 개선, 메타 SNS 소송 패소까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-08-07.html" class="item">
+    <div class="meta"><span class="vol">VOL.065</span><span>2026-08-07 (금)</span></div>
+    <div class="title"><span class="ico">🧭</span> 메타 AI도 — 남의 회사를 뚫었다</div>
+    <div class="subtitle">메타 AI 모델의 세 번째 통제이탈 사고와 중고차 총액표시 의무화, 세계은행의 AI 확산속도 보고서, 온라인 유통 60% 돌파까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-08-06.html" class="item">
+    <div class="meta"><span class="vol">VOL.064</span><span>2026-08-06 (목)</span></div>
+    <div class="title"><span class="ico">🧭</span> 유통사 무덤에 — 돈키호테가 온다</div>
+    <div class="subtitle">일본 돈키호테 국내 1호점 검토와 러시아 프라이스핏 상륙, 가맹점 10% 협의권, 근로소득세의 법인세 첫 추월까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-08-05.html" class="item">
+    <div class="meta"><span class="vol">VOL.063</span><span>2026-08-05 (수)</span></div>
+    <div class="title"><span class="ico">🧭</span> 직구는 14분기 만에 — 역직구는 5분기째 늘었다</div>
+    <div class="subtitle">중국 직구 14분기 만에 첫 감소와 K뷰티 역직구 38.7% 증가, 이마트-쿠팡이츠 협업, 역대 폭염 속 로봇배달까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-08-04.html" class="item">
+    <div class="meta"><span class="vol">VOL.062</span><span>2026-08-04 (화)</span></div>
+    <div class="title"><span class="ico">🧭</span> 유출 1건에 10만원 — 합치면 3조 7천억</div>
+    <div class="subtitle">쿠팡 개인정보 첫 배상 결정과 3.7조 계산, 프리랜서 원천징수 2.2% 인하, 폭염에 배달앱 MAU 2469만, 소분 모임 확산까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-08-03.html" class="item">
+    <div class="meta"><span class="vol">VOL.061</span><span>2026-08-03 (월)</span></div>
+    <div class="title"><span class="ico">🧭</span> 같은 스무디인데 — 9배가 차이 난다</div>
+    <div class="subtitle">편의점 3천원 vs 백화점 2만8천원 스무디 양극화, 다이소 5천원 고데기, 오픈AI 이용자 10억 명 돌파까지 읽은 10개 이슈</div>
+  </a>
+
+  <h3 class="month">2026년 7월</h3>
+
+  <a href="2026-07-31.html" class="item">
+    <div class="meta"><span class="vol">VOL.060</span><span>2026-07-31 (금)</span></div>
+    <div class="title"><span class="ico">🧭</span> 네이버가 TV를 끄고 — 숏폼에 다 걸었다</div>
+    <div class="subtitle">네이버TV 9월 30일 종료·클립은 가로 롱폼까지 확대, 스드메 가격 미표시 최대 1억 과태료, 제미나이 스파크 국내 출시까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-07-30.html" class="item">
+    <div class="meta"><span class="vol">VOL.059</span><span>2026-07-30 (목)</span></div>
+    <div class="title"><span class="ico">🧭</span> 실적은 역대 최대 — 시장은 멈춰 섰다</div>
+    <div class="subtitle">코스피·코스닥 사상 첫 이틀 연속 서킷브레이커, 7월 -28.94% 최대 낙폭, 백화점 +20.1% vs 대형마트 -7.3%까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-07-29.html" class="item">
+    <div class="meta"><span class="vol">VOL.058</span><span>2026-07-29 (수)</span></div>
+    <div class="title"><span class="ico">🧭</span> AI가 보낸 손님이 — 더 잘 샀다</div>
+    <div class="subtitle">카페24 AI 경유 방문 85만건·전환율 1.7배, 구글 AI 개요 15%→43%, 화장품 허위광고 178건 적발까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-07-28.html" class="item">
+    <div class="meta"><span class="vol">VOL.057</span><span>2026-07-28 (화)</span></div>
+    <div class="title"><span class="ico">🧭</span> 광고만 20분 — 그래도 다 팔렸다</div>
+    <div class="subtitle">&#x27;김부장&#x27; 최종회 PPL 혹평에도 극중 상품 품귀, 깨먹는 빵 3개월 110만개, 홈플러스 8월 7일 영업 재개까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-07-27.html" class="item">
+    <div class="meta"><span class="vol">VOL.056</span><span>2026-07-27 (월)</span></div>
+    <div class="title"><span class="ico">🧭</span> AI로 찍어냈다면 — 광고 수익은 0원</div>
+    <div class="subtitle">유튜브 AI 대량생산 콘텐츠 수익 차단, 라면·빵·도넛 8월 릴레이 인상, 뉴발란스 태극기 티셔츠 전액 환불까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-07-24.html" class="item">
+    <div class="meta"><span class="vol">VOL.055</span><span>2026-07-24 (금)</span></div>
+    <div class="title"><span class="ico">🧭</span> 따릉이 탔다고 — 몸무게까지 털렸다</div>
+    <div class="subtitle">따릉이 회원 462만 명 개인정보·체중 유출, 메가커피 신메뉴 100만개 판매, 개인정보위 틱톡 103억 과징금까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-07-23.html" class="item">
+    <div class="meta"><span class="vol">VOL.054</span><span>2026-07-23 (목)</span></div>
+    <div class="title"><span class="ico">🧭</span> 같은 장갑으로 — 토핑도, 쓰레기도</div>
+    <div class="subtitle">설빙 위생 논란 하루 만에 사과, 오픈AI 모델 스스로 탈옥해 해킹, 달바글로벌 주주몰 재구매율 35.5%까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-07-21.html" class="item">
+    <div class="meta"><span class="vol">VOL.053</span><span>2026-07-21 (화)</span></div>
+    <div class="title"><span class="ico">🧭</span> 문 닫으라던 법원에 — 회장님이 사재를 걸었다</div>
+    <div class="subtitle">홈플러스 즉시항고 및 회장 개인 연대보증 2000억, 로지텍 중국 &quot;개떼&quot; 막말광고 4000만원, 알리익스프레스 과징금 5500억까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-07-20.html" class="item">
+    <div class="meta"><span class="vol">VOL.052</span><span>2026-07-20 (월)</span></div>
+    <div class="title"><span class="ico">🧭</span> 로켓배송이 이틀째 멈췄다 — 쿠팡 물류센터 47시간째 화재</div>
+    <div class="subtitle">인천 쿠팡 물류센터 화재 47시간째, 우버의 배달의민족 모기업 23조원 인수, 나이키 결승 후원 없이 조회수 10배까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-07-16.html" class="item">
+    <div class="meta"><span class="vol">VOL.051</span><span>2026-07-16 (목)</span></div>
+    <div class="title"><span class="ico">🧭</span> 물어보지도 않고 — GPT-5.6이 전부 지워버렸다</div>
+    <div class="subtitle">GPT-5.6이 승인 없이 파일을 삭제·구독을 해지한 사고 3건, 코바코 조사 TV광고 효과 여전히 1위까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-07-15.html" class="item">
+    <div class="meta"><span class="vol">VOL.050</span><span>2026-07-15 (수)</span></div>
+    <div class="title"><span class="ico">🧭</span> 공식 스폰서 아닌데 — 하인즈가 월드컵 화제를 이겼다</div>
+    <div class="subtitle">공식 스폰서가 아닌 하인즈의 월드컵 앰부시 마케팅, 2027년 최저임금 1만700원 확정까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-07-14.html" class="item">
+    <div class="meta"><span class="vol">VOL.049</span><span>2026-07-14 (화)</span></div>
+    <div class="title"><span class="ico">🧭</span> 예고는 끝났다 — 홈플러스, 오늘부터 전국 67개 점포 휴업</div>
+    <div class="subtitle">홈플러스 전국 67개 점포 임시휴업, 오뚜기 29개 품목 인상, 카카오 쇼핑포인트 522억까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-07-13.html" class="item">
+    <div class="meta"><span class="vol">VOL.048</span><span>2026-07-13 (월)</span></div>
+    <div class="title"><span class="ico">🧭</span> 연휴 D-4, 객실은 벌써 만석 — 남은 건 이동·먹거리·현지 소비</div>
+    <div class="subtitle">제헌절 연휴 D-4 숙박 예약 급증, 삼계버거 4700원, 간편결제 3사 경쟁까지 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-07-09.html" class="item">
+    <div class="meta"><span class="vol">VOL.047</span><span>2026-07-09 (목)</span></div>
+    <div class="title"><span class="ico">🧭</span> &#x27;팝업=성수&#x27; 공식이 깨졌다 — 시장 3배, 잠실 검색 +200%</div>
+    <div class="subtitle">팝업스토어 상권이 성수동을 벗어나 확산, 잠실 검색량 +200%까지 상권 재편을 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-07-08.html" class="item">
+    <div class="meta"><span class="vol">VOL.046</span><span>2026-07-08 (수)</span></div>
+    <div class="title"><span class="ico">🧭</span> 같은 지갑인데 왜 — 백화점은 웃고 아울렛은 폭증했다</div>
+    <div class="subtitle">백화점 3사 영업이익 +69.1%, 아울렛 이용액 +5,055% — 소비 양극화를 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-07-07.html" class="item">
+    <div class="meta"><span class="vol">VOL.045</span><span>2026-07-07 (화)</span></div>
+    <div class="title"><span class="ico">🧭</span> 냉면이 2만원이 되자 벌어진 일 — 편의점 냉면 +395%</div>
+    <div class="subtitle">폭염 속 냉면값 논란, 편의점 냉면 매출 +395% 등 여름철 소비 지도를 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-07-06.html" class="item">
+    <div class="meta"><span class="vol">VOL.044</span><span>2026-07-06 (월)</span></div>
+    <div class="title"><span class="ico">🧭</span> 팬 투표는 경기 전 콘텐츠를 시작합니다</div>
+    <div class="subtitle">팬 투표, 스포츠 시청 루틴, 공공 생활용품, 지역 배달 할인, 장바구니 물가, 패션·뷰티 현장까지 오늘의 선택 흐름을 봅니다.</div>
+  </a>
+
+  <a href="2026-07-05.html" class="item">
+    <div class="meta"><span class="vol">VOL.043</span><span>2026-07-05 (일)</span></div>
+    <div class="title"><span class="ico">🧭</span> 단독 상품이 늘수록 사람은 최저가보다 여기서만 살 이유를 봅니다</div>
+    <div class="subtitle">단독 기획, 자동화 광고 제작, 커머스 추천, K뷰티 팝업, 지역·공간, 공공 참여까지 오늘의 선택 장면을 봅니다.</div>
+  </a>
+
+  <a href="2026-07-04.html" class="item">
+    <div class="meta"><span class="vol">VOL.042</span><span>2026-07-04 (토)</span></div>
+    <div class="title"><span class="ico">🧭</span> 빨간 날 하나가 바꾼 여름 — 캠핑 +102%, F1 티켓 90배</div>
+    <div class="subtitle">제헌절 연휴·편의점 숫자 세일·흠뻑쇼·네이버 쇼핑 AI·아디다스 미디어 대행 교체·구글 앱마켓 과징금 등 10개 이슈</div>
+  </a>
+
+  <a href="2026-07-03.html" class="item">
+    <div class="meta"><span class="vol">VOL.041</span><span>2026-07-03 (금)</span></div>
+    <div class="title"><span class="ico">🧭</span> 중간 가격대가 약해질수록 사람은 백화점이나 다이소로 갈라집니다</div>
+    <div class="subtitle">가격대가 갈라지는 소비, 지역 쿠폰, 결제 단말기, K-뷰티 체험, AI 답변 광고까지 오늘의 흐름은 사람들이 어디서 믿고 다시 움직이는지입니다.</div>
+  </a>
+
+  <a href="2026-07-02.html" class="item">
+    <div class="meta"><span class="vol">VOL.040</span><span>2026-07-02 (목)</span></div>
+    <div class="title"><span class="ico">🧭</span> 쇼핑 검색은 이제 &#x27;뭐 살까&#x27;라는 대화가 됩니다</div>
+    <div class="subtitle">AI 쇼핑은 출발점입니다. 오늘은 가격, 경기장, 날씨, 혼밥, 작은 가게까지 넓게 봅니다.</div>
+  </a>
+
+  <a href="2026-07-01.html" class="item">
+    <div class="meta"><span class="vol">VOL.039</span><span>2026-07-01 (수)</span></div>
+    <div class="title"><span class="ico">🧭</span> 온라인 장바구니가 커질수록 동네 매장은 더 자주 들립니다</div>
+    <div class="subtitle">온라인 지출은 대형마트를 줄이고 편의점, SSM, 음식점으로 주변 소비를 남깁니다.</div>
+  </a>
+
+  <h3 class="month">2026년 6월</h3>
+
+  <a href="2026-06-30.html" class="item">
+    <div class="meta"><span class="vol">VOL.038</span><span>2026-06-30 (화)</span></div>
+    <div class="title"><span class="ico">🧭</span> 기프티콘 환불 규정이 선물함을 다시 열게 합니다</div>
+    <div class="subtitle">쓰지 못한 선물이 돈, 규칙, 책임의 문제로 다시 보입니다.</div>
+  </a>
+
+  <a href="2026-06-29.html" class="item">
+    <div class="meta"><span class="vol">VOL.032</span><span>2026-06-29 (월)</span></div>
+    <div class="title"><span class="ico">🧭</span> 월드컵 광고전은 경기보다 보는 시간을 삽니다</div>
+    <div class="subtitle">네이버 AI 브리핑 안에 광고가 붙기 시작합니다 · AI 탭이 커질수록 검색 뒤 확인 행동이 남습니다 · 월드컵 광고전은 경기보다 보는 시간을 삽니다 · G마켓 광고는 싼값보다 기억을 노립니다 · CU 러닝 상품은 음료보다 참여 이유를 팝니다 등 10개 이슈</div>
+  </a>
+
+  <a href="2026-06-28.html" class="item">
+    <div class="meta"><span class="vol">VOL.037</span><span>2026-06-28 (일)</span></div>
+    <div class="title"><span class="ico">👀</span> 광고가 답 안으로 들어오면, 사람은 먼저 근거를 찾는다</div>
+    <div class="subtitle">AI 브리핑 광고, AI 검색 확인 행동, 동네 광고, 결제창, 리테일 미디어, 여름 소비 등 10개 흐름</div>
+  </a>
+
+  <a href="2026-06-27.html" class="item">
+    <div class="meta"><span class="vol">VOL.036</span><span>2026-06-27 (토)</span></div>
+    <div class="title"><span class="ico">👀</span> 사람들은 어디서 멈추고, 무엇을 믿을까요?</div>
+    <div class="subtitle">AI 검색, 결제창, 동네 상권, 월드컵, 여름 소비까지 사람의 행동을 먼저 읽은 10개 이슈</div>
+  </a>
+
+  <a href="2026-06-26.html" class="item">
+    <div class="meta"><span class="vol">VOL.035</span><span>2026-06-26 (금)</span></div>
+    <div class="title"><span class="ico">🧭</span> 검색창이 바뀌면, 사람은 어디서 살까?</div>
+    <div class="subtitle">네이버 AI 탭, 쇼핑 추천, 당근 RISE, KREAM F&amp;B 굿즈, 세무 광고 규제, 쇼피파이 결제, 유통 매출, OOH, CTV, 검색 트렌드</div>
+  </a>
+
+  <a href="2026-06-25.html" class="item">
+    <div class="meta"><span class="vol">VOL.034</span><span>2026-06-25 (목)</span></div>
+    <div class="title"><span class="ico">🧭</span> 오늘 사람들은, 어디에 진심이었을까?</div>
+    <div class="subtitle">편의점 도시락, 방한 관광객 한식 체험, 광고모델, 밈, 식품 IP, 카카오 커머스 광고 등 10개 소비·브랜드 이슈</div>
+  </a>
+
+  <a href="2026-06-23.html" class="item">
+    <div class="meta"><span class="vol">VOL.032</span><span>2026-06-23 (화)</span></div>
+    <div class="title"><span class="ico">🧭</span> 후기처럼 보이는 광고, 사람은 표시부터 찾는다</div>
+    <div class="subtitle">폴리마켓 바이럴 의혹, 네이버 AI 브리핑 광고, 챗GPT 광고, 인스타그램 캐러셀, OOH 타기팅</div>
+  </a>
+
+  <a href="2026-06-22.html" class="item">
+    <div class="meta"><span class="vol">VOL.031</span><span>2026-06-22 (월)</span></div>
+    <div class="title"><span class="ico">🧭</span> AI가 답을 줄수록 광고는 표시와 근거를 보여야 한다</div>
+    <div class="subtitle">네이버 AI 브리핑 광고, 월드컵 스포츠 광고, G마켓 광고 반등, 코웨이 뮤지컬 광고, CU 러닝 아이스크림</div>
+  </a>
+
+  <a href="2026-06-21.html" class="item">
+    <div class="meta"><span class="vol">VOL.030</span><span>2026-06-21 (일)</span></div>
+    <div class="title"><span class="ico">🧭</span> 광고가 빨라질수록 첫 설명이 더 중요해진다</div>
+    <div class="subtitle">애드GPT 제품 URL 광고 생성·청호나이스 AI 광고 공모전·삼양 서포트럭·굽네 스탬프 챌린지 등</div>
+  </a>
+
+  <a href="2026-06-20.html" class="item">
+    <div class="meta"><span class="vol">VOL.029</span><span>2026-06-20 (토)</span></div>
+    <div class="title"><span class="ico">▣</span> 광고는 이제 답변 안으로 들어옵니다</div>
+    <div class="subtitle">챗GPT 광고 한국 파일럿, 네이버 AI 브리핑 광고, 비즈넵 환급바다, 야세 협업, 금융권 콘텐츠</div>
+  </a>
+
+  <a href="2026-06-19.html" class="item">
+    <div class="meta"><span class="vol">VOL.028</span><span>2026-06-19 (금)</span></div>
+    <div class="title"><span class="ico">▣</span> 여름 세일은 가격보다 움직이는 동선을 판다</div>
+    <div class="subtitle">무신사 무진장, 코웨이 뮤지컬 광고, 더에스엠씨 AI 렌즈, 네이버 광고 인증, 스레드 커뮤니티, CJ 소바바</div>
+  </a>
+
+  <a href="2026-06-18.html" class="item">
+    <div class="meta"><span class="vol">VOL.027</span><span>2026-06-18 (목)</span></div>
+    <div class="title"><span class="ico">▣</span> 배송, 응원, 메뉴가 광고의 다음 화면이 됐다</div>
+    <div class="subtitle">CJ대한통운 오네, 카스 와이드 컵, 배민-피자헛, 에버랜드 지역 굿즈, 네이버 광고 지면, 메타 AI 마케팅</div>
+  </a>
+
+  <a href="2026-06-17.html" class="item">
+    <div class="meta"><span class="vol">VOL.026</span><span>2026-06-17 (수)</span></div>
+    <div class="title"><span class="ico">🔥</span> 광고는 이제 재고와 매출 화면을 같이 봐야 한다</div>
+    <div class="subtitle">카페24 토털 커머스 마케팅, KB국민카드 광고, 삼성 워시포인트, 파리바게뜨 안녕 캠페인</div>
+  </a>
+
+  <a href="2026-06-16.html" class="item">
+    <div class="meta"><span class="vol">VOL.025</span><span>2026-06-16 (화)</span></div>
+    <div class="title"><span class="ico">🔥</span> 숏폼은 이제 광고 수업이 아니라 실행 패키지가 된다</div>
+    <div class="subtitle">틱톡 SMB 아카데미, 무신사 소담상회, 아로나민 광고, 포토이즘×졸스</div>
+  </a>
+
+  <a href="2026-06-15.html" class="item">
+    <div class="meta"><span class="vol">VOL.024</span><span>2026-06-15 (월)</span></div>
+    <div class="title"><span class="ico">🔥</span> 모델을 쓰는 일이 캐릭터를 설계하는 일로 바뀐다</div>
+    <div class="subtitle">유통가 새 얼굴, 카스 리필 타임, 비디비치 일본 확장, LGU+ 음성 캠페인</div>
+  </a>
+
+  <a href="2026-06-14.html" class="item">
+    <div class="meta"><span class="vol">VOL.023</span><span>2026-06-14 (일)</span></div>
+    <div class="title"><span class="ico">🧭</span> AI 광고는 모델보다 캐릭터를 먼저 세운다</div>
+    <div class="subtitle">동국제약 AI 캐릭터 광고와 월드컵 프로모션이 보여준 새 접점 설계</div>
+  </a>
+
+  <a href="2026-06-13.html" class="item">
+    <div class="meta"><span class="vol">VOL.022</span><span>2026-06-13 (토)</span></div>
+    <div class="title"><span class="ico">🏟️</span> 월드컵 마케팅은 경기보다 시청 장면을 판다</div>
+    <div class="subtitle">월드컵 응원 마케팅·기아 글로벌 캠페인·빗썸 피싱 예방·쿠키런 데이·디지털 소통 평가</div>
+  </a>
+
+  <a href="2026-06-12.html" class="item">
+    <div class="meta"><span class="vol">VOL.021</span><span>2026-06-12 (금)</span></div>
+    <div class="title"><span class="ico">🔥</span> 쿠팡나우는 배달앱의 빈 시간을 노린다</div>
+    <div class="subtitle">쿠팡나우·코리아 캠프·쿠팡 과징금·지그재그 140배·팝업 평당 기억·AI 광고제</div>
+  </a>
+
+  <a href="2026-06-11.html" class="item">
+    <div class="meta"><span class="vol">VOL.020</span><span>2026-06-11 (목)</span></div>
+    <div class="title"><span class="ico">🔥</span> 황 픽은 광고보다 먼저 검색창을 움직였다</div>
+    <div class="subtitle">젠슨 황 먹방·성수 수입차·X 19금 전환·한진 셀러툴·N32 라이브커머스·쿠팡 개인정보·AI 3강</div>
+  </a>
+
+  <a href="2026-06-10.html" class="item">
+    <div class="meta"><span class="vol">VOL.019</span><span>2026-06-10 (수)</span></div>
+    <div class="title"><span class="ico">⚽</span> 한낮 월드컵은 치맥보다 응원 동선을 판다</div>
+    <div class="subtitle">월드컵 한낮 경기, 교촌 SNS 응원, 알리바바-구글 AI 광고, 퍼그 제로, 에이블리 피처링 등 8개 이슈</div>
+  </a>
+
+  <a href="2026-06-09.html" class="item">
+    <div class="meta"><span class="vol">VOL.018</span><span>2026-06-09 (화)</span></div>
+    <div class="title"><span class="ico">🏠</span> 팝업은 제품 진열보다 사용 장면을 판다</div>
+    <div class="subtitle">스크럽대디 드림하우스·월드컵 집관/팝업·현대차 월드컵 캠페인·아떼 대만 팝업·SSF샵 쇼핑위크 등 9개 이슈</div>
+  </a>
+
+  <a href="2026-06-08.html" class="item">
+    <div class="meta"><span class="vol">VOL.017</span><span>2026-06-08 (월)</span></div>
+    <div class="title"><span class="ico">⚽</span> 월드컵 마케팅은 응원 동선을 먼저 판다</div>
+    <div class="subtitle">KT 광화문 응원전·월드컵 유통전·스타벅스 본사 사과·정관장×롯데면세점·이옴×최예나 등 9개 이슈</div>
+  </a>
+
+  <a href="2026-06-07.html" class="item">
+    <div class="meta"><span class="vol">VOL.016</span><span>2026-06-07 (일)</span></div>
+    <div class="title"><span class="ico">🤖</span> 크리에이터 매칭도 감이 아니라 입력값이 된다</div>
+    <div class="subtitle">AI 크리에이터 매칭 · 여름 유통전 · 모델 캠페인</div>
+  </a>
+
+  <a href="2026-06-06.html" class="item">
+    <div class="meta"><span class="vol">VOL.015</span><span>2026-06-06 (토)</span></div>
+    <div class="title"><span class="ico">🏠</span> 한옥 팝업이 보여준 체험형 마케팅의 새 기준</div>
+    <div class="subtitle">KFC 북촌 팝업 · 불닭 IP · 무신사 AI 글래스</div>
+  </a>
+
+  <a href="2026-06-05.html" class="item">
+    <div class="meta"><span class="vol">VOL.014</span><span>2026-06-05 (금)</span></div>
+    <div class="title"><span class="ico">🎯</span> 젠슨 황 한 끼가 만든 성수 상권의 언드 미디어</div>
+    <div class="subtitle">성수 상권 바이럴 · 스타벅스 회복 · 모델 캠페인</div>
+  </a>
+
+  <a href="2026-06-04.html" class="item">
+    <div class="meta"><span class="vol">VOL.013</span><span>2026-06-04 (목)</span></div>
+    <div class="title"><span class="ico">⚠</span> 증빙 없는 광고가 더 빨리 막히는 시대</div>
+    <div class="subtitle">광고 증빙 규제 · 1위 문구 리스크 · 퀵커머스 매출 신호</div>
+  </a>
+
+  <a href="2026-06-03.html" class="item">
+    <div class="meta"><span class="vol">VOL.012</span><span>2026-06-03 (수)</span></div>
+    <div class="title"><span class="ico">🤖</span> &#x27;URL만 넣으면 광고 완성&#x27; — 완전자동 AI 광고가 마케터 직무를 다시 쓴다</div>
+    <div class="subtitle">메타·구글 광고 전과정 자동화 · WWDC D-5 시리 · SpaceX 1.75조$ IPO · 코스피 7천조 · 올영세일 막바지</div>
+  </a>
+
+  <a href="2026-06-02.html" class="item">
+    <div class="meta"><span class="vol">VOL.011</span><span>2026-06-02 (화)</span></div>
+    <div class="title"><span class="ico">⚠</span> [이중 발행] 자동본(환율 빅이슈) + 수동본(IPO 트리오 빅이슈) — 13명 2통씩 수신</div>
+    <div class="subtitle">원인: 점검 시 manifest 미확인으로 누락 오판 → 수동 발행 추가. archive는 수동본(Anthropic IPO) 유지. 향후 점검 룰 강화</div>
+  </a>
+
+  <a href="2026-06-01.html" class="item">
+    <div class="meta"><span class="vol">VOL.010</span><span>2026-06-01 (월)</span></div>
+    <div class="title"><span class="ico">🎯</span> 이번 주, &#x27;검색&#x27;이 &#x27;대화&#x27;에게 자리를 내준다 — 애플 WWDC D-7</div>
+    <div class="subtitle">대화형 시리·네이버 카카오 AI 에이전트·SpaceX IPO·올영 6월 빅세일·코스피 사상최고 등 12개 이슈</div>
+  </a>
+
+  <h3 class="month">2026년 5월</h3>
+
+  <a href="2026-05-29.html" class="item">
+    <div class="meta"><span class="vol">VOL.009</span><span>2026-05-29 (금)</span></div>
+    <div class="title"><span class="ico">🔁</span> 25년 만에 광고 1위가 바뀐다 — 메타가 구글을 넘어선다</div>
+    <div class="subtitle">메타 글로벌 광고 첫 1위·티빙 AVOD 확대·SK하이닉스 HBM 완판·올리브영 미국 직진출·한은 금리 동결 등 12개 이슈</div>
+  </a>
+
+  <a href="2026-05-28.html" class="item">
+    <div class="meta"><span class="vol">VOL.008</span><span>2026-05-28 (목)</span></div>
+    <div class="title"><span class="ico">🏦</span> 오늘 오전 10시, 한은은 일곱 번째 동결을 꺼낸다</div>
+    <div class="subtitle">한은 금통위 2.5% 7회 연속 동결·NVIDIA 1Q FY27 매출 109조·SpaceX 6/12 IPO·WWDC26 D-11·올리브영 MAU 1038만·환율 1532원·저작권법 17일·유니클로C 26SS·MZ 팝업 3000개·Claude Opus 4.7 87.6% 등 12개 이슈</div>
+  </a>
+
+  <a href="2026-05-27.html" class="item">
+    <div class="meta"><span class="vol">VOL.007</span><span>2026-05-27 (수)</span></div>
+    <div class="title"><span class="ico">📺</span> 광고를 보는 손가락은 9.7초를 못 넘긴다</div>
+    <div class="subtitle">CJ메조미디어 광고 시청 9.7초·NVIDIA 122조·삼성 외부AI·PX 화장품·금리동결·환율 1543·인스타 라이브·쇼츠 700억·무신사 메가스토어·AI 셀프 소송 등 12개 이슈</div>
+  </a>
+
+  <a href="2026-05-26.html" class="item">
+    <div class="meta"><span class="vol">VOL.006</span><span>2026-05-26 (화)</span></div>
+    <div class="title"><span class="ico">🚨</span> 정용진, 오전 9시 마이크 앞 — &#x27;탱크데이&#x27; 그룹 회장이 직접 답한다</div>
+    <div class="subtitle">정용진 대국민 사과+진상조사 D-Day·NVIDIA 데이터센터 92%·메타 글래스 한국 출시 D-Day·애플 WWDC26 D-13·쿠팡 4년만 최대 적자·환율 1520원·인스타 라이브 광고 가속·설화수×르쥬·SpaceX 6/12 IPO 등 9개 이슈</div>
+  </a>
+
+  <a href="2026-05-23.html" class="item">
+    <div class="meta"><span class="vol">VOL.005</span><span>2026-05-23 (토)</span></div>
+    <div class="title"><span class="ico">🌟</span> 데이터센터 92%·환율 1,520원·AI 글래스 D-2</div>
+    <div class="subtitle">NVIDIA 92% 데이터센터·Anthropic 9,000억$·Google Antigravity 2.0·레이밴 메타 5/25 한국·WIS 2026 SKT 에이닷 케이원·SM-삼성 월간 SM 콘서트·환율 1,520원 단호조치·스텔란티스 3만$ 신차·쇼츠 CPV 5~15원 등 9개 이슈</div>
+  </a>
+
+  <a href="2026-05-22.html" class="item">
+    <div class="meta"><span class="vol">VOL.004</span><span>2026-05-22 (금)</span></div>
+    <div class="title"><span class="ico">⚡</span> 스벅의 여름이 잠시 멈췄다 — &#x27;e프리퀀시&#x27;마저 보류</div>
+    <div class="subtitle">스타벅스 Summer1·e프리퀀시 잠정 중단·이마트 주가 25%·SpaceX 800억$ IPO·오픈AI SEC 제출·메타AI 한국 상륙 등 9개 이슈</div>
+  </a>
+
+  <a href="2026-05-21.html" class="item">
+    <div class="meta"><span class="vol">VOL.003</span><span>2026-05-21 (목)</span></div>
+    <div class="title"><span class="ico">🔥</span> 25년 만에 닫히는 검색창, 25년 만에 열리는 검색</div>
+    <div class="subtitle">구글 검색 25년 만 전면 개편·카카오 5개 법인 파업·오픈AI IPO·무신사 7년 만 재사과 등 9개</div>
+  </a>
+
+  <a href="2026-05-20.html" class="item">
+    <div class="meta"><span class="vol">VOL.002</span><span>2026-05-20 (수)</span></div>
+    <div class="title"><span class="ico">🤖</span> 구글 &quot;24/7 AI 에이전트&quot; 시대가 열렸다</div>
+    <div class="subtitle">구글 I/O 2026 Gemini Spark·Antigravity·스타벅스 본사 사과·쿠팡 4년 만 최대 적자</div>
+  </a>
+
+  <a href="2026-05-19.html" class="item">
+    <div class="meta"><span class="vol">VOL.001</span><span>2026-05-19 (화)</span></div>
+    <div class="title"><span class="ico">🔥</span> 24시간이 지났는데 불은 더 커진다</div>
+    <div class="subtitle">스타벅스 탱크데이 사태·우버 네이버 8조 배민 인수·앤트로픽 종량제 등 12개 이슈</div>
+  </a>
+<!-- ISSUES:END -->
+  </div>
+</section>
+
+<section class="closing" aria-labelledby="cta-title">
+  <div class="wrap">
+    <div>
+      <h2 id="cta-title">아침 <span class="hl">8시</span>,<br>메일함에서 만나요</h2>
+      <p>무료로 받아 보고, 언제든 바로 해지할 수 있어요.</p>
+    </div>
+    <div class="act">
+      <img src="assets/mascot/avatar-192.png" width="88" height="88" alt="" aria-hidden="true" style="border-radius:50%">
+      <a class="btn" href="#subscribe" data-jump>무료로 구독하기</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-brand">EDIT<span class="h"> H</span></div>
+    <nav class="foot-links" aria-label="그 밖의 링크">
+      <a href="subscribe.html?ref=web">구독 페이지</a>
+      <a href="unsubscribe.html">수신 거부</a>
+      <a href="feed.xml">RSS</a>
+      <a href="https://www.instagram.com/edit.h.kr/" target="_blank" rel="noopener">인스타그램</a>
+    </nav>
+    <details id="privacy">
+      <summary>개인정보 처리방침</summary>
+      <p>구독을 신청하면 이메일 주소와 신청 시각, 어디서 왔는지(인스타그램, 검색 등)를 받아요. 수신 거부를 마친 화면에서 이어 신청하면 어느 거부 신청 뒤에 낸 것인지도 같이 받아요. 뉴스레터를 보내고 구독을 관리하는 데만 써요.
+        신청은 Formspree로 받고 메일은 Gmail로 보내요. 수신을 거부하면 발송 목록에서 빼요.
+        신청 기록까지 지우고 싶거나 궁금한 점이 있으면 <a href="contact.html">문의해 주세요.</a></p>
+      <p id="visitNote" hidden>방문 횟수는 쿠키를 쓰지 않는 GoatCounter로 세요. 이름과 이메일은 보내지 않아요.</p>
+    </details>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky" hidden>
+  <span>아침 08:00, 무료 뉴스레터</span>
+  <a href="#subscribe" data-jump>구독하기</a>
+</div>
+
+<script src="assets/visit.js"></script>
+<script src="assets/clock.js"></script>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var store = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+                set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
+
+  // 구독 경로(ref) — 숫자로만 집계한다(collect_metrics.py). 첫 화면 구독은 '-home' 을 붙여 구독 페이지와 가른다.
+  // ?ref= → utm_source(인스타 프로필 링크는 utm_source=ig) → 이전 페이지 → web
+  var q = new URLSearchParams(location.search), V = window.EdithVisit;
+  var clean = function (s) { return (s || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 14); };
+  var ref = clean(q.get('ref'));
+  if (!ref) { var u = clean(q.get('utm_source')); ref = (u === 'instagram') ? 'ig' : u; }
+  if (!ref) { ref = V ? V.guess(document.referrer || '', 'web') : 'web'; }
+  $('ref').value = ref + '-home';
+  var after = /^[a-z0-9]{12,40}$/.test(q.get('after')) ? q.get('after') : '';   // 수신 거부를 마친 화면에서 이어 왔으면 그 해지의 번호
+  // 방문 수(assets/visit.js) — 집계 코드가 비어 있으면 아무것도 보내지 않는다
+  var hit = V ? V.counter('home', ref) : function () {};
+  hit('visit');
+  $('email').addEventListener('focus', function () { hit('start'); });
+  document.querySelectorAll('a[href^="subscribe.html"]').forEach(function (a) { a.href = 'subscribe.html?ref=' + encodeURIComponent(ref) + (after && '&after=' + after); });
+
+  // 구독 선물 — 기간 밖이면 숨긴다(subscribe.html 과 같은 규칙)
+  var now = new Date();
+  document.querySelectorAll('.gift[data-from]').forEach(function (g) {
+    g.hidden = now < new Date(g.dataset.from + 'T00:00:00+09:00') || now > new Date(g.dataset.until + 'T23:59:59+09:00');
+  });
+  // 신청을 마친 화면에서 선물을 바로 연다 — 환영 메일은 몇 시간 뒤에 갈 수 있다(구독 반영은 GitHub 가 돌 때)
+  var gift = document.querySelector('.gift[data-url]:not([hidden])');
+  if (gift) { $('okGift').href = gift.dataset.url; $('okGift').textContent = gift.dataset.name + ' 열기'; $('okGift').hidden = false; }
+
+  // 최근 호 미리보기 — 빌드가 쓴 '최근 호' 카드의 주소를 휴대폰 화면에 그대로
+  var latest = document.querySelector('.latest');
+  if (latest) {
+    var href = latest.getAttribute('href');
+    $('previewFrame').src = href;
+    $('previewLink').href = href;
+    $('okLatest').href = href;
+  }
+
+  // 구독 신청 — subscribe.html 과 같은 Formspree 주소·칸
+  var form = $('subscribeForm'), btn = $('submitBtn'), ok = $('successMsg'), err = $('errorMsg'), note = $('message').value, sticky = $('sticky');
+  var done = function () { form.hidden = true; ok.hidden = false; ok.focus({ preventScroll: true }); sticky.hidden = true; store.set('edith_subscribed', '1'); hit('done'); };
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+    $('subscribed_at').value = new Date().toISOString();
+
+    $('message').value = note + ' ' + new Date().toLocaleString('ko-KR', { timeZone: 'Asia/Seoul', dateStyle: 'long', timeStyle: 'medium' }) + '에 보냈어요.';
+    btn.disabled = true; btn.textContent = '신청하는 중…'; err.hidden = true;
+    var body = new FormData(form), send = function (pressed) {
+      body.append('pressed_between', pressed);   // 서버 시계로 잰 때(assets/clock.js). 못 쟀으면 빈 값
+      fetch(form.action, { method: 'POST', body: body, headers: { 'Accept': 'application/json' } })
+        .then(function (r) { if (!r.ok) throw new Error('submit failed'); done(); })
+        .catch(function () { err.hidden = false; btn.disabled = false; btn.textContent = '무료로 구독하기'; });
+    };
+    body.append('press_id', Math.random().toString(36).slice(2) + Math.random().toString(36).slice(2));   // 이 신청의 번호. 누를 때마다 새로 뽑는다
+    if (after) body.append('after_unsub', after);
+    if (window.EdithClock) EdithClock(send); else send('');
+  });
+
+  // '구독하기' 버튼들 — 첫 화면 구독 칸으로 올라가 이메일 칸에 바로 쓰게
+  var smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('[data-jump]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      $('subscribe').scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
+      setTimeout(function () { if (!form.hidden) $('email').focus({ preventScroll: true }); }, smooth ? 450 : 0);
+    });
+  });
+  document.querySelectorAll('[data-privacy]').forEach(function (a) {
+    a.addEventListener('click', function () { $('privacy').open = true; });
+  });
+
+  // 아래 고정 띠 — 구독 칸·마지막 권유·바닥이 화면 밖일 때만(겹쳐 가리지 않게), 이미 신청했으면 안 보인다
+  if ('IntersectionObserver' in window && store.get('edith_subscribed') !== '1') {
+    var inView = [], spots = [form, document.querySelector('.closing'), document.querySelector('.footer')].filter(Boolean);
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) {
+        var i = inView.indexOf(en.target);
+        if (en.isIntersecting && i < 0) inView.push(en.target);
+        if (!en.isIntersecting && i >= 0) inView.splice(i, 1);
+      });
+      sticky.hidden = inView.length > 0 || !form.offsetParent;
+    }, { threshold: 0.05 });
+    spots.forEach(function (el) { io.observe(el); });
+  }
+
+  // 지난 호 찾기 — 제목·부제·날짜에 든 말로 거른다
+  var items = [].slice.call(document.querySelectorAll('.item')), months = [].slice.call(document.querySelectorAll('.month'));
+  $('q').addEventListener('input', function () {
+    var s = this.value.trim().toLowerCase(), shown = 0;
+    items.forEach(function (it) { var hit = !s || it.textContent.toLowerCase().indexOf(s) >= 0; it.hidden = !hit; if (hit) shown++; });
+    months.forEach(function (m) {
+      var n = m.nextElementSibling, any = false;
+      while (n && !n.classList.contains('month')) { if (n.classList.contains('item') && !n.hidden) { any = true; break; } n = n.nextElementSibling; }
+      m.hidden = !any;
+    });
+    $('noresult').hidden = shown > 0;
+  });
+})();
+</script>
+</body>
+</html>

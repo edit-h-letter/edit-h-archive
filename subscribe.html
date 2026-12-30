@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EDIT H 구독하기 | 현직 마케터가 고르는 아침 소식 10가지</title>
+<meta name="description" content="현직 퍼포먼스 마케터가 경제, 소비 트렌드, 마케팅, 테크 소식 중 꼭 알아야 할 10가지를 골라 아침 8시에 보내는 무료 뉴스레터 EDIT H 구독 신청.">
+<link rel="canonical" href="https://edit-h-letter.github.io/edit-h-archive/subscribe.html">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:title" content="EDIT H | 바쁜 아침, 꼭 알아야 할 것만">
+<meta property="og:description" content="현직 퍼포먼스 마케터가 아침 8시, 소식 10가지를 골라 보내는 무료 뉴스레터.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://edit-h-letter.github.io/edit-h-archive/og_image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://edit-h-letter.github.io/edit-h-archive/subscribe.html">
+<meta property="og:site_name" content="EDIT H">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://edit-h-letter.github.io/edit-h-archive/og_image.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<meta name="visit-counter" content="">
+<style>
+  :root {
+    --bg: #FFFFFF; --band: #F6F4EF; --ink: #111111; --sub: #57534C; --mute: #8A857C; --line: #E9E5DD;
+    --brand: #FF5233; --brand-ink: #C2410C; --peach: #FFEDE5; --focus: #2563EB;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: 76px; }
+  body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.6; letter-spacing: -0.01em;
+    font-family: 'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',-apple-system,sans-serif;
+    word-break: keep-all; overflow-wrap: anywhere; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: #fff; padding: 8px 12px; z-index: 50; }
+  .skip:focus { left: 8px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  .narrow { max-width: 760px; }
+
+  /* 머리 */
+  .top { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.9); border-bottom: 1px solid var(--line);
+    backdrop-filter: saturate(1.6) blur(10px); -webkit-backdrop-filter: saturate(1.6) blur(10px); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .brandmark { display: flex; align-items: center; gap: 9px; text-decoration: none; }
+  .brandmark img { width: 32px; height: 32px; border-radius: 50%; display: block; }
+  .wordmark { font-size: 19px; font-weight: 800; letter-spacing: -0.04em; }
+  .wordmark .h, .h { color: var(--brand); }
+  .top-nav { display: flex; align-items: center; gap: 18px; font-size: 14px; font-weight: 600; }
+  .top-nav a { text-decoration: none; color: var(--sub); }
+  .top-nav a:hover { color: var(--ink); }
+  .top-nav .top-cta { color: #fff; background: var(--ink); padding: 8px 15px; border-radius: 999px; }
+  .top-nav .top-cta:hover { background: #333; color: #fff; }
+  @media (max-width: 420px) { .top-nav .hide-sm { display: none; } }
+
+  /* 첫 화면 — 구독 */
+  .hero .wrap { display: grid; grid-template-columns: 1fr; gap: 40px; padding-top: 44px; padding-bottom: 48px; }
+  .kicker { display: inline-flex; align-items: center; gap: 8px; margin: 0; font-size: 13px; font-weight: 700; color: var(--brand-ink);
+    background: var(--peach); padding: 6px 12px; border-radius: 999px; }
+  .kicker .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--brand); }
+  .hero h1 { margin: 18px 0 16px; font-size: clamp(36px, 9vw, 60px); line-height: 1.12; font-weight: 800; letter-spacing: -0.045em; }
+  .hl { color: var(--brand); }
+  .lead { margin: 0 0 26px; font-size: 17px; line-height: 1.65; color: var(--sub); max-width: 30em; }
+  .sub-form { max-width: 500px; }
+  .field { display: flex; gap: 8px; padding: 6px; background: #fff; border: 1.5px solid var(--ink); border-radius: 14px; }
+  .field:focus-within { box-shadow: 0 0 0 4px rgba(255,82,51,.18); }
+  .field input[type=email] { flex: 1; min-width: 0; height: 48px; padding: 0 12px; font: inherit; font-size: 16px; color: var(--ink);
+    background: transparent; border: 0; outline: none; }
+  .field button { flex: none; height: 48px; padding: 0 20px; font: inherit; font-size: 15.5px; font-weight: 700; color: #fff;
+    background: var(--ink); border: 0; border-radius: 10px; cursor: pointer; transition: background .15s; }
+  .field button:hover { background: #333; }
+  .field button:disabled { background: #8A857C; cursor: progress; }
+  @media (max-width: 420px) {
+    .field { flex-direction: column; padding: 0; border: 0; gap: 8px; }
+    .field input[type=email] { flex: none; width: 100%; height: 52px; padding: 0 16px; border: 1.5px solid var(--ink); border-radius: 12px; background: #fff; }
+    .field button { flex: none; height: 52px; border-radius: 12px; width: 100%; }
+    .field:focus-within { box-shadow: none; }
+    .field input[type=email]:focus { box-shadow: 0 0 0 4px rgba(255,82,51,.18); }
+  }
+  .consent { display: flex; gap: 9px; align-items: flex-start; margin-top: 12px; font-size: 13px; color: var(--sub); line-height: 1.55; cursor: pointer; }
+  .consent input { width: 17px; height: 17px; margin: 1px 0 0; accent-color: var(--ink); flex: none; }
+  .consent a { color: var(--ink); font-weight: 600; }
+  .assure { margin: 14px 0 0; font-size: 13px; color: var(--mute); }
+  .gift { display: flex; gap: 10px; align-items: baseline; margin-top: 22px; max-width: 500px; font-size: 14px; line-height: 1.55; color: var(--sub); }
+  .gift .tag { flex: none; font-size: 12px; font-weight: 700; color: var(--brand-ink); background: var(--peach); padding: 3px 8px; border-radius: 6px; }
+  .gift[hidden] { display: none; }
+  .gift b { color: var(--ink); font-weight: 700; }
+  .success { max-width: 500px; padding: 16px 18px; font-size: 15px; line-height: 1.65; color: #14532D; background: #ECFDF3; border: 1px solid #BBF7D0; border-radius: 14px; }
+  .success:focus { outline: none; }
+  .success p { margin: 0; }
+  .success p + p { margin-top: 10px; }
+  .success .next { display: flex; flex-wrap: wrap; gap: 8px; }
+  .success .next a { flex: 1 1 200px; padding: 11px 14px; text-align: center; text-decoration: none; font-weight: 700; color: var(--ink); background: #fff; border: 1.5px solid var(--ink); border-radius: 10px; }
+  .success .next .main { color: #fff; background: var(--ink); }
+  .error { margin: 12px 0 0; padding: 12px 14px; font-size: 13.5px; color: #7F1D1D; background: #FEF2F2; border: 1px solid #FECACA; border-radius: 12px; }
+  .error a { color: #7F1D1D; font-weight: 700; }
+
+  /* 최근 호 미리보기(휴대폰 모양) — 실제로 보낸 메일을 그대로 */
+  .preview { position: relative; justify-self: center; text-align: center; }
+  .phone { --pw: 268px; --ph: 540px; --scale: .41; position: relative; width: var(--pw); height: var(--ph); margin: 0 auto; padding: 9px;
+    border-radius: 42px; background: #121212; box-shadow: 0 30px 60px -28px rgba(0,0,0,.45), inset 0 0 0 1.5px #3A3A3A; }
+  .phone::before { content: ""; position: absolute; top: 18px; left: 50%; width: 76px; height: 22px; margin-left: -38px; border-radius: 12px; background: #121212; z-index: 2; }
+  .screen { position: relative; width: 100%; height: 100%; overflow: hidden; border-radius: 33px; background: #fff; }
+  .screen iframe { position: absolute; top: 0; left: 0; width: calc((var(--pw) - 18px) / var(--scale)); height: calc((var(--ph) - 18px) / var(--scale));
+    border: 0; transform: scale(var(--scale)); transform-origin: 0 0; pointer-events: none; background: #fff; }
+  .screen .ph { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--mute); font-size: 13px; }
+  .preview .peek { position: absolute; left: -54px; bottom: 34px; width: 118px; height: 118px; }
+  .preview-cap { display: inline-block; margin-top: 16px; font-size: 13.5px; font-weight: 600; color: var(--sub); text-decoration: none; }
+  .preview-cap:hover { color: var(--ink); }
+  @media (min-width: 920px) {
+    .hero .wrap { grid-template-columns: minmax(0, 1fr) 380px; align-items: center; gap: 56px; padding-top: 72px; padding-bottom: 80px; }
+    .phone { --pw: 300px; --ph: 610px; --scale: .47; }
+  }
+  @media (max-width: 919px) { .preview .peek { left: -38px; width: 92px; height: 92px; } }
+
+  /* 한눈에 */
+  .facts { background: var(--band); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .facts .wrap { display: grid; grid-template-columns: repeat(3, 1fr); padding-top: 22px; padding-bottom: 22px; }
+  .fact { text-align: center; padding: 0 8px; }
+  .fact + .fact { border-left: 1px solid var(--line); }
+  .fact b { display: block; font-size: 26px; font-weight: 800; letter-spacing: -0.04em; }
+  .fact small { display: block; margin-top: 2px; font-size: 13px; color: var(--sub); line-height: 1.45; }
+
+  section.block { padding: 64px 0 0; }
+  .eyebrow { margin: 0 0 8px; font-size: 13px; font-weight: 700; color: var(--brand-ink); letter-spacing: .02em; }
+  .sec { margin: 0 0 22px; font-size: clamp(24px, 5vw, 32px); line-height: 1.25; font-weight: 800; letter-spacing: -0.04em; }
+
+  /* 메일 한 통에 */
+  .feats { display: grid; grid-template-columns: 1fr; gap: 24px; }
+  @media (min-width: 720px) { .feats { grid-template-columns: repeat(3, 1fr); gap: 32px; } }
+  .feat b { display: block; margin: 0 0 6px; font-size: 18px; letter-spacing: -0.03em; }
+  .feat p { margin: 0; font-size: 14.5px; color: var(--sub); line-height: 1.6; }
+  .also { margin: 28px 0 0; font-size: 14px; color: var(--sub); }
+  .also a { color: var(--ink); font-weight: 600; }
+
+  /* 최근 호 카드(생성) */
+  .latest { display: block; text-decoration: none; padding: 24px; border-radius: 20px; background: var(--band); border: 1px solid var(--line); transition: border-color .15s; }
+  .latest:hover { border-color: var(--ink); }
+  .latest-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; color: var(--sub); }
+  .pill { font-size: 12px; font-weight: 700; color: #fff; background: var(--ink); padding: 3px 9px; border-radius: 999px; }
+  .latest-title { margin-top: 12px; font-size: 22px; line-height: 1.35; font-weight: 800; letter-spacing: -0.035em; }
+  .latest-sub { margin-top: 6px; font-size: 14.5px; color: var(--sub); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+  .chips span { font-size: 13px; font-weight: 600; color: var(--brand-ink); background: var(--peach); padding: 4px 10px; border-radius: 999px; }
+  .latest-go { margin-top: 16px; font-size: 14.5px; font-weight: 700; }
+
+  /* 지난 호 */
+  .archive-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 4px; }
+  .archive-head .sec { margin: 0; }
+  .search { position: relative; flex: 1 1 240px; max-width: 320px; }
+  .search svg { position: absolute; left: 13px; top: 50%; width: 16px; height: 16px; margin-top: -8px; color: var(--mute); }
+  #q { width: 100%; height: 44px; padding: 0 14px 0 38px; font: inherit; font-size: 15px; color: var(--ink); border: 1px solid var(--line);
+    border-radius: 12px; background: #fff; outline: none; }
+  #q:focus { border-color: var(--ink); }
+  .month { margin: 30px 0 4px; padding-bottom: 8px; font-size: 13px; font-weight: 700; color: var(--mute); border-bottom: 1px solid var(--ink); }
+  .item { display: block; padding: 16px 0; border-bottom: 1px solid var(--line); text-decoration: none; color: inherit; }
+  .item:hover .title { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 12.5px; color: var(--mute); margin-bottom: 3px; }
+  .meta .vol { color: var(--ink); font-weight: 700; }
+  .badge { font-size: 11.5px; font-weight: 600; color: var(--sub); background: var(--band); padding: 1px 8px; border-radius: 999px; }
+  .title { font-size: 17px; font-weight: 700; line-height: 1.45; letter-spacing: -0.03em; }
+  .subtitle { margin-top: 3px; font-size: 14px; color: var(--sub); line-height: 1.6;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .ico { font-size: 16px; }
+  .noresult { margin: 18px 0 0; padding: 18px; background: var(--band); border-radius: 14px; color: var(--sub); text-align: center; }
+
+  /* 마지막 권유 */
+  /* 11/01 운영자 "하단이 전부 주황색이라 눈에 안 띈다"(주황 바탕에 주황 마스코트·검은 글씨) → 검은 띠 위에 주황 마스코트·주황 버튼 */
+  .closing { margin-top: 80px; background: var(--ink); color: #fff; }
+  .closing .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; padding-top: 56px; padding-bottom: 56px; }
+  .closing h2 { margin: 0 0 8px; font-size: clamp(26px, 6vw, 38px); line-height: 1.2; letter-spacing: -0.045em; font-weight: 800; }
+  .closing h2 .hl { color: var(--brand); }
+  .closing p { margin: 0; font-size: 15px; font-weight: 500; color: #BDB6AA; }
+  .closing .act { display: flex; align-items: center; gap: 18px; }
+  .closing img { width: 112px; height: 112px; padding: 8px; border-radius: 50%; background: var(--band); }  /* 검은 띠에서 마스코트 다리·컵이 묻히지 않게 */
+  .closing .btn { color: var(--ink); background: var(--brand); }
+  .closing .btn:hover { background: #FF7356; }
+  .btn { display: inline-block; text-decoration: none; font-weight: 700; font-size: 16px; color: #fff; background: var(--ink); padding: 15px 26px; border-radius: 12px; }
+  .btn:hover { background: #333; }
+  .footer { padding: 32px 0 104px; font-size: 13px; color: var(--mute); }
+  .footer .wrap { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 12px 24px; }
+  .foot-brand { font-weight: 800; color: var(--ink); font-size: 15px; letter-spacing: -0.03em; }
+  .foot-links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  .foot-links a { color: var(--sub); text-decoration: none; }
+  .foot-links a:hover { color: var(--ink); }
+  .footer details { flex-basis: 100%; max-width: 620px; }
+  .footer summary { cursor: pointer; font-weight: 600; color: var(--sub); }
+  .footer details p { margin: 8px 0 0; line-height: 1.7; }
+
+  /* 휴대폰 아래 고정 띠 — 구독 칸이 화면 밖일 때만 */
+  .sticky { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 30; max-width: 520px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 10px 10px 16px;
+    background: #fff; border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 12px 32px -12px rgba(0,0,0,.28);
+    font-size: 14px; font-weight: 600; color: var(--ink); }
+  .sticky a { flex: none; text-decoration: none; font-weight: 700; color: #fff; background: var(--ink); padding: 10px 16px; border-radius: 10px; }
+  .features { padding: 64px 0 0; }
+  [hidden] { display: none !important; }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+  .byline { margin: 6px 0 0; font-size: 14px; color: var(--sub); }
+.hero-photo{display:block;width:100%;height:auto;aspect-ratio:2.1;object-fit:cover;object-position:center 22%;border-radius:14px;margin:0 0 22px}
+</style>
+</head>
+<body>
+<a class="skip" href="#subscribe">구독 신청 칸으로 건너뛰기</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brandmark" href="index.html" aria-label="EDIT H 첫 화면">
+      <img src="assets/mascot/avatar-96.png" width="32" height="32" alt="">
+      <span class="wordmark">EDIT<span class="h"> H</span></span>
+    </a>
+    <nav class="top-nav" aria-label="바로 가기">
+      <a href="index.html#archive">지난 호</a>
+      <a class="hide-sm" href="https://www.instagram.com/edit.h.kr/" target="_blank" rel="noopener">인스타그램</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="subscribe" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div class="hero-copy">
+      <img class="hero-photo" src="assets/photos/brand-morning-paper-m.jpg" width="1080" height="670" alt="아침에 신문을 받아 들고 웃는 사람">
+      <p class="kicker"><span class="dot" aria-hidden="true"></span>아침 8:00 · 무료 뉴스레터</p>
+      <h1 id="hero-title">바쁜 아침,<br><span class="hl">꼭 알아야 할</span> 것만</h1>
+      <p class="lead">현직 퍼포먼스 마케터가 경제, 소비 트렌드, 마케팅, 테크 소식 중 오늘 알아야 할 10가지를 골라요. 8분 안팎이면 다 읽도록 쉬운 말로 쓰고, 숫자는 서로 다른 두 곳에서 확인해요.</p>
+
+      <form id="subscribeForm" action="https://formspree.io/f/xwvznwyw" method="POST" class="sub-form">
+        <div class="field">
+          <label for="email" class="sr-only">이메일 주소</label>
+          <input type="email" id="email" name="email" placeholder="이메일 주소를 적어 주세요" autocomplete="email" inputmode="email" required>
+          <button type="submit" id="submitBtn">무료로 구독하기</button>
+        </div>
+        <input type="hidden" name="_subject" value="[EDIT H] 신규 구독 신청">
+        <input type="hidden" name="_format" value="plain">
+        <input type="hidden" name="subscribed_at" id="subscribed_at">
+        <input type="hidden" name="message" id="message" value="EDIT H 뉴스레터를 받아 볼게요. 이 주소로 보내 주세요.">
+        <input type="hidden" name="ref" id="ref" value="direct">
+        <label class="consent">
+          <input type="checkbox" name="consent_marketing" value="yes" required>
+          <span>(필수) EDIT H 뉴스레터 수신에 동의합니다. <a href="#privacy" data-privacy>개인정보 처리방침</a></span>
+        </label>
+        <p class="error" id="errorMsg" role="alert" hidden>신청 처리 중 오류가 났어요. 잠시 뒤 다시 시도해 주세요.</p>
+      </form>
+      <!-- 성공 문구는 폼 밖에: 접수되면 폼을 숨기는데, 폼 안에 두면 이 문구도 같이 숨는다 -->
+      <div class="success" id="successMsg" role="status" tabindex="-1" hidden>
+        <p><b>구독 신청을 받았어요.</b></p>
+        <p>환영 메일은 보통 몇 시간 안에 가요. 기다리는 동안 아래부터 보세요.</p>
+        <p class="next"><a class="main" id="okGift" href="index.html#archive" hidden>구독 선물 열기</a><a id="okLatest" href="index.html#archive">가장 최근 호 읽기</a></p>
+        <p>새 호는 아침 8시에 보내드려요. 메일이 안 보이면 스팸함과 프로모션 탭을 확인해 주세요. 다음 날 아침에도 없으면 한 번 더 신청하거나 <a href="contact.html">문의해 주세요.</a></p>
+      </div>
+      <p class="assure">주말에도 보내요. 광고는 넣지 않고, 해지는 메일 맨 아래 링크로 언제든 할 수 있어요.</p>
+      <p class="byline">보내는 사람: EDIT H 에디터(현직 퍼포먼스 마케터)<span id="issueCount"></span></p>
+
+      <div class="gift" data-from="2026-11-23" data-until="2026-12-31" data-url="gift/2026-yearend.html" data-name="연말정산 카드 계산기"><span class="tag">구독 선물</span><span>구독하면 <b>연말정산 카드 계산기</b>를 바로 열어 드려요. 연봉과 카드 사용액만 넣으면 남은 12월에 체크카드와 신용카드 중 무엇을 써야 세금을 얼마 더 돌려받는지 1분 만에 나와요. 안 찾은 실손보험금처럼 12월 31일 전에 챙길 것도 함께 담았어요.</span></div>
+      <div class="gift" data-from="2027-01-01" data-until="2027-03-31" data-url="gift/2027-marketer.html" data-name="광고비 손익 계산기" hidden><span class="tag">구독 선물</span><span>구독하면 <b>광고비 손익 계산기</b>를 바로 열어 드려요. 판매가와 원가를 넣으면 광고비를 얼마까지 써도 남는지 1분 만에 나와요. 2027년 연휴와 마케팅 날짜를 모은 달력도 함께 담았어요.</span></div>
+    </div>
+
+    <div class="preview">
+      <div class="phone" aria-hidden="true">
+        <div class="screen">
+          <div class="ph">최근 호 불러오는 중…</div>
+          <iframe id="previewFrame" title="최근 호 미리보기" tabindex="-1" loading="lazy" scrolling="no"></iframe>
+        </div>
+      </div>
+      <a class="preview-cap" id="previewLink" href="index.html#archive">최근에 보낸 메일 그대로 보기 →</a>
+    </div>
+  </div>
+</section>
+
+<section class="features" aria-labelledby="feat-title">
+  <div class="wrap">
+    <p class="eyebrow">메일 한 통에</p>
+    <h2 id="feat-title" class="sec">이렇게 담아요</h2>
+    <div class="feats">
+      <div class="feat"><b>오늘의 10가지</b><p>맨 위에 10가지 목록부터. 1번은 길게 풀고, 나머지는 짧게 써요.</p></div>
+      <div class="feat"><b>할 일은 한 줄 더</b><p>신청, 마감, 확인할 곳이 있는 소식엔 누가 어디서 무엇을 하면 되는지 따로 적어요.</p></div>
+      <div class="feat"><b>출처는 두 곳씩</b><p>소식마다 출처를 두 곳씩 달고, 숫자는 서로 맞춰 본 뒤에 보내요.</p></div>
+    </div>
+    <p class="also">같은 날 인스타그램 <a href="https://www.instagram.com/edit.h.kr/" target="_blank" rel="noopener">@edit.h.kr</a>에도 카드뉴스 9장으로 올려요. 지난 호는 <a href="index.html#archive">아카이브</a>에서 모두 볼 수 있어요.</p>
+  </div>
+</section>
+</main>
+
+<footer class="footer" style="margin-top:64px;">
+  <div class="wrap">
+    <div class="foot-brand">EDIT<span class="h"> H</span></div>
+    <nav class="foot-links" aria-label="그 밖의 링크">
+      <a href="index.html">첫 화면</a>
+      <a href="unsubscribe.html">수신 거부</a>
+      <a href="feed.xml">RSS</a>
+      <a href="https://www.instagram.com/edit.h.kr/" target="_blank" rel="noopener">인스타그램</a>
+    </nav>
+    <details id="privacy">
+      <summary>개인정보 처리방침</summary>
+      <p>구독을 신청하면 이메일 주소와 신청 시각, 어디서 왔는지(인스타그램, 검색 등)를 받아요. 수신 거부를 마친 화면에서 이어 신청하면 어느 거부 신청 뒤에 낸 것인지도 같이 받아요. 뉴스레터를 보내고 구독을 관리하는 데만 써요.
+        신청은 Formspree로 받고 메일은 Gmail로 보내요. 수신을 거부하면 발송 목록에서 빼요.
+        신청 기록까지 지우고 싶거나 궁금한 점이 있으면 <a href="contact.html">문의해 주세요.</a></p>
+      <p id="visitNote" hidden>방문 횟수는 쿠키를 쓰지 않는 GoatCounter로 세요. 이름과 이메일은 보내지 않아요.</p>
+    </details>
+  </div>
+</footer>
+
+<script src="assets/visit.js"></script>
+<script src="assets/clock.js"></script>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  // 어디서 왔는지(구독 경로) — 숫자로만 집계한다(collect_metrics.py). share=추천 메일, letter=뉴스레터 속 버튼,
+  // web=웹 아카이브, ig=인스타 프로필 링크, direct=직접. 주소 파라미터가 없으면 utm_source → 이전 페이지(인스타·리틀리·검색)로 짐작한다.
+  var q = new URLSearchParams(location.search), V = window.EdithVisit;
+  var clean = function (s) { return (s || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 20); };
+  var ref = clean(q.get('ref'));
+  if (!ref) { var u = clean(q.get('utm_source')); ref = (u === 'instagram') ? 'ig' : (u === 'ig' ? 'ig' : ''); }
+  if (!ref) {
+    ref = V ? V.guess(document.referrer || '', 'direct') : 'direct';
+  }
+  $('ref').value = ref;
+  var after = /^[a-z0-9]{12,40}$/.test(q.get('after')) ? q.get('after') : '';   // 수신 거부를 마친 화면에서 이어 왔으면 그 해지의 번호
+  if (after) document.querySelectorAll('a[href^="index.html"]').forEach(function (a) { var u = new URL(a.href); u.searchParams.set('after', after); a.href = u; });   // 첫 화면으로 돌아가 신청해도 이어진다
+
+  // 방문 수(assets/visit.js) — 집계 코드가 비어 있으면 아무것도 보내지 않는다
+  var hit = V ? V.counter('sub', ref) : function () {};
+  hit('visit');
+  $('email').addEventListener('focus', function () { hit('start'); });
+
+  // 구독 선물 — 기간 밖이면 숨긴다
+  var now = new Date();
+  document.querySelectorAll('.gift[data-from]').forEach(function (g) {
+    g.hidden = now < new Date(g.dataset.from + 'T00:00:00+09:00') || now > new Date(g.dataset.until + 'T23:59:59+09:00');
+  });
+  // 신청을 마친 화면에서 선물을 바로 연다 — 환영 메일은 몇 시간 뒤에 갈 수 있다(구독 반영은 GitHub 가 돌 때)
+  var gift = document.querySelector('.gift[data-url]:not([hidden])');
+  if (gift) { $('okGift').href = gift.dataset.url; $('okGift').textContent = gift.dataset.name + ' 열기'; $('okGift').hidden = false; }
+
+  // 최근 호 미리보기 — manifest.json 의 마지막 호(예비 호 제외)를 휴대폰 화면에 그대로
+  fetch('manifest.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (m) {
+    var list = (m.issues || []).filter(function (i) { return i.source_mode !== 'rewind'; });
+    var last = list[list.length - 1];
+    if (last) { $('previewFrame').src = last.filename; $('previewLink').href = last.filename; $('okLatest').href = last.filename; }
+    if (last && last.vol && $('issueCount')) { $('issueCount').textContent = ' · 지금까지 ' + last.vol + '호를 보냈어요'; }
+  }).catch(function () {});
+
+  var form = $('subscribeForm'), btn = $('submitBtn'), ok = $('successMsg'), err = $('errorMsg'), note = $('message').value;
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+    $('subscribed_at').value = new Date().toISOString();
+
+    $('message').value = note + ' ' + new Date().toLocaleString('ko-KR', { timeZone: 'Asia/Seoul', dateStyle: 'long', timeStyle: 'medium' }) + '에 보냈어요.';
+    btn.disabled = true; btn.textContent = '신청하는 중…'; err.hidden = true;
+    var body = new FormData(form), send = function (pressed) {
+      body.append('pressed_between', pressed);   // 서버 시계로 잰 때(assets/clock.js). 못 쟀으면 빈 값
+      fetch(form.action, { method: 'POST', body: body, headers: { 'Accept': 'application/json' } })
+        .then(function (r) { if (!r.ok) throw new Error('submit failed'); form.hidden = true; ok.hidden = false; ok.focus({ preventScroll: true }); hit('done'); })
+        .catch(function () { err.hidden = false; btn.disabled = false; btn.textContent = '무료로 구독하기'; });
+    };
+    body.append('press_id', Math.random().toString(36).slice(2) + Math.random().toString(36).slice(2));   // 이 신청의 번호. 누를 때마다 새로 뽑는다
+    if (after) body.append('after_unsub', after);
+    if (window.EdithClock) EdithClock(send); else send('');
+  });
+  document.querySelectorAll('[data-privacy]').forEach(function (a) {
+    a.addEventListener('click', function () { $('privacy').open = true; });
+  });
+})();
+</script>
+</body>
+</html>

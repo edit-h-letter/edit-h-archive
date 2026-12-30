@@ -1,0 +1,3535 @@
+{
+  "newsletter_name": "EDIT H",
+  "tagline": "DAILY MARKETING BRIEF",
+  "brand_color_main": "#000000",
+  "brand_color_accent": "#B91C1C",
+  "created": "2026-05-19",
+  "issues": [
+    {
+      "vol": "001",
+      "date": "2026-05-19",
+      "weekday": "화",
+      "emoji": "🔥",
+      "title": "24시간이 지났는데 불은 더 커진다",
+      "subtitle": "스타벅스 탱크데이 사태·우버 네이버 8조 배민 인수·앤트로픽 종량제 등 12개 이슈",
+      "filename": "2026-05-19.html",
+      "key_keywords": [
+        "24시간이 지났는데 불은 더 커진다"
+      ]
+    },
+    {
+      "vol": "002",
+      "date": "2026-05-20",
+      "weekday": "수",
+      "emoji": "🤖",
+      "title": "구글 \"24/7 AI 에이전트\" 시대가 열렸다",
+      "subtitle": "구글 I/O 2026 Gemini Spark·Antigravity·스타벅스 본사 사과·쿠팡 4년 만 최대 적자",
+      "filename": "2026-05-20.html",
+      "key_keywords": [
+        "구글 \"24/7 AI 에이전트\" 시대가 열렸다"
+      ]
+    },
+    {
+      "vol": "003",
+      "date": "2026-05-21",
+      "weekday": "목",
+      "emoji": "🔥",
+      "title": "25년 만에 닫히는 검색창, 25년 만에 열리는 검색",
+      "subtitle": "구글 검색 25년 만 전면 개편·카카오 5개 법인 파업·오픈AI IPO·무신사 7년 만 재사과 등 9개",
+      "filename": "2026-05-21.html",
+      "key_keywords": [
+        "25년 만에 닫히는 검색창, 25년 만에 열리는 검색"
+      ]
+    },
+    {
+      "vol": "004",
+      "date": "2026-05-22",
+      "weekday": "금",
+      "emoji": "⚡",
+      "title": "스벅의 여름이 잠시 멈췄다 — 'e프리퀀시'마저 보류",
+      "subtitle": "스타벅스 Summer1·e프리퀀시 잠정 중단·이마트 주가 25%·SpaceX 800억$ IPO·오픈AI SEC 제출·메타AI 한국 상륙 등 9개 이슈",
+      "filename": "2026-05-22.html",
+      "key_keywords": [
+        "스벅의 여름이 잠시 멈췄다 — 'e프리퀀시'마저 보류"
+      ]
+    },
+    {
+      "vol": "005",
+      "date": "2026-05-23",
+      "weekday": "토",
+      "emoji": "🌟",
+      "title": "데이터센터 92%·환율 1,520원·AI 글래스 D-2",
+      "subtitle": "NVIDIA 92% 데이터센터·Anthropic 9,000억$·Google Antigravity 2.0·레이밴 메타 5/25 한국·WIS 2026 SKT 에이닷 케이원·SM-삼성 월간 SM 콘서트·환율 1,520원 단호조치·스텔란티스 3만$ 신차·쇼츠 CPV 5~15원 등 9개 이슈",
+      "filename": "2026-05-23.html",
+      "key_keywords": [
+        "데이터센터 92%·환율 1,520원·AI 글래스 D-2"
+      ]
+    },
+    {
+      "vol": "006",
+      "date": "2026-05-26",
+      "weekday": "화",
+      "emoji": "🚨",
+      "title": "정용진, 오전 9시 마이크 앞 — '탱크데이' 그룹 회장이 직접 답한다",
+      "subtitle": "정용진 대국민 사과+진상조사 D-Day·NVIDIA 데이터센터 92%·메타 글래스 한국 출시 D-Day·애플 WWDC26 D-13·쿠팡 4년만 최대 적자·환율 1520원·인스타 라이브 광고 가속·설화수×르쥬·SpaceX 6/12 IPO 등 9개 이슈",
+      "filename": "2026-05-26.html",
+      "key_keywords": [
+        "정용진, 오전 9시 마이크 앞 — '탱크데이' 그룹 회장이 직접 답한다"
+      ]
+    },
+    {
+      "vol": "007",
+      "date": "2026-05-27",
+      "weekday": "수",
+      "emoji": "📺",
+      "title": "광고를 보는 손가락은 9.7초를 못 넘긴다",
+      "subtitle": "CJ메조미디어 광고 시청 9.7초·NVIDIA 122조·삼성 외부AI·PX 화장품·금리동결·환율 1543·인스타 라이브·쇼츠 700억·무신사 메가스토어·AI 셀프 소송 등 12개 이슈",
+      "filename": "2026-05-27.html",
+      "key_keywords": [
+        "광고를 보는 손가락은 9.7초를 못 넘긴다"
+      ]
+    },
+    {
+      "vol": "008",
+      "date": "2026-05-28",
+      "weekday": "목",
+      "emoji": "🏦",
+      "title": "오늘 오전 10시, 한은은 일곱 번째 동결을 꺼낸다",
+      "subtitle": "한은 금통위 2.5% 7회 연속 동결·NVIDIA 1Q FY27 매출 109조·SpaceX 6/12 IPO·WWDC26 D-11·올리브영 MAU 1038만·환율 1532원·저작권법 17일·유니클로C 26SS·MZ 팝업 3000개·Claude Opus 4.7 87.6% 등 12개 이슈",
+      "filename": "2026-05-28.html",
+      "key_keywords": [
+        "오늘 오전 10시, 한은은 일곱 번째 동결을 꺼낸다"
+      ]
+    },
+    {
+      "vol": "009",
+      "date": "2026-05-29",
+      "weekday": "금",
+      "emoji": "🔁",
+      "title": "25년 만에 광고 1위가 바뀐다 — 메타가 구글을 넘어선다",
+      "subtitle": "메타 글로벌 광고 첫 1위·티빙 AVOD 확대·SK하이닉스 HBM 완판·올리브영 미국 직진출·한은 금리 동결 등 12개 이슈",
+      "filename": "2026-05-29.html",
+      "key_keywords": [
+        "25년 만에 광고 1위가 바뀐다 — 메타가 구글을 넘어선다"
+      ]
+    },
+    {
+      "vol": "010",
+      "date": "2026-06-01",
+      "weekday": "월",
+      "emoji": "🎯",
+      "title": "이번 주, '검색'이 '대화'에게 자리를 내준다 — 애플 WWDC D-7",
+      "subtitle": "대화형 시리·네이버 카카오 AI 에이전트·SpaceX IPO·올영 6월 빅세일·코스피 사상최고 등 12개 이슈",
+      "filename": "2026-06-01.html",
+      "key_keywords": [
+        "이번 주, '검색'이 '대화'에게 자리를 내준다 — 애플 WWDC D-7"
+      ]
+    },
+    {
+      "vol": "011",
+      "date": "2026-06-02",
+      "weekday": "화",
+      "emoji": "⚠",
+      "title": "[이중 발행] 자동본(환율 빅이슈) + 수동본(IPO 트리오 빅이슈) — 13명 2통씩 수신",
+      "subtitle": "원인: 점검 시 manifest 미확인으로 누락 오판 → 수동 발행 추가. archive는 수동본(Anthropic IPO) 유지. 향후 점검 룰 강화",
+      "filename": "2026-06-02.html",
+      "key_keywords": [
+        "[이중 발행] 자동본(환율 빅이슈) + 수동본(IPO 트리오 빅이슈) — 13명 2통씩 수신"
+      ]
+    },
+    {
+      "vol": "012",
+      "date": "2026-06-03",
+      "weekday": "수",
+      "emoji": "🤖",
+      "title": "'URL만 넣으면 광고 완성' — 완전자동 AI 광고가 마케터 직무를 다시 쓴다",
+      "subtitle": "메타·구글 광고 전과정 자동화 · WWDC D-5 시리 · SpaceX 1.75조$ IPO · 코스피 7천조 · 올영세일 막바지",
+      "filename": "2026-06-03.html",
+      "key_keywords": [
+        "'URL만 넣으면 광고 완성' — 완전자동 AI 광고가 마케터 직무를 다시 쓴다"
+      ]
+    },
+    {
+      "vol": "013",
+      "date": "2026-06-04",
+      "weekday": "목",
+      "emoji": "⚠",
+      "title": "증빙 없는 광고가 더 빨리 막히는 시대",
+      "subtitle": "광고 증빙 규제 · 1위 문구 리스크 · 퀵커머스 매출 신호",
+      "filename": "2026-06-04.html",
+      "key_keywords": [
+        "증빙 없는 광고가 더 빨리 막히는 시대"
+      ]
+    },
+    {
+      "vol": "014",
+      "date": "2026-06-05",
+      "weekday": "금",
+      "emoji": "🎯",
+      "title": "젠슨 황 한 끼가 만든 성수 상권의 언드 미디어",
+      "subtitle": "성수 상권 바이럴 · 스타벅스 회복 · 모델 캠페인",
+      "filename": "2026-06-05.html",
+      "kind": "daily",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-06-05.html",
+      "key_keywords": [
+        "젠슨 황 한 끼가 만든 성수 상권의 언드 미디어"
+      ],
+      "published_at_kst": "2026-06-05T09:25:25+09:00"
+    },
+    {
+      "vol": "015",
+      "date": "2026-06-06",
+      "weekday": "토",
+      "emoji": "🏠",
+      "title": "한옥 팝업이 보여준 체험형 마케팅의 새 기준",
+      "subtitle": "KFC 북촌 팝업 · 불닭 IP · 무신사 AI 글래스",
+      "filename": "2026-06-06.html",
+      "key_keywords": [
+        "한옥 팝업이 보여준 체험형 마케팅의 새 기준"
+      ]
+    },
+    {
+      "vol": "016",
+      "date": "2026-06-07",
+      "weekday": "일",
+      "emoji": "🤖",
+      "title": "크리에이터 매칭도 감이 아니라 입력값이 된다",
+      "subtitle": "AI 크리에이터 매칭 · 여름 유통전 · 모델 캠페인",
+      "filename": "2026-06-07.html",
+      "key_keywords": [
+        "크리에이터 매칭도 감이 아니라 입력값이 된다"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-06-07.html"
+    },
+    {
+      "vol": "017",
+      "date": "2026-06-08",
+      "weekday": "월",
+      "emoji": "⚽",
+      "title": "월드컵 마케팅은 응원 동선을 먼저 판다",
+      "subtitle": "KT 광화문 응원전·월드컵 유통전·스타벅스 본사 사과·정관장×롯데면세점·이옴×최예나 등 9개 이슈",
+      "filename": "2026-06-08.html",
+      "key_keywords": [
+        "월드컵 마케팅은 응원 동선을 먼저 판다"
+      ]
+    },
+    {
+      "vol": "018",
+      "date": "2026-06-09",
+      "weekday": "화",
+      "emoji": "🏠",
+      "title": "팝업은 제품 진열보다 사용 장면을 판다",
+      "subtitle": "스크럽대디 드림하우스·월드컵 집관/팝업·현대차 월드컵 캠페인·아떼 대만 팝업·SSF샵 쇼핑위크 등 9개 이슈",
+      "filename": "2026-06-09.html",
+      "key_keywords": [
+        "팝업은 제품 진열보다 사용 장면을 판다"
+      ]
+    },
+    {
+      "vol": "019",
+      "date": "2026-06-10",
+      "weekday": "수",
+      "emoji": "⚽",
+      "title": "한낮 월드컵은 치맥보다 응원 동선을 판다",
+      "subtitle": "월드컵 한낮 경기, 교촌 SNS 응원, 알리바바-구글 AI 광고, 퍼그 제로, 에이블리 피처링 등 8개 이슈",
+      "filename": "2026-06-10.html",
+      "key_keywords": [
+        "한낮 월드컵은 치맥보다 응원 동선을 판다",
+        "월드컵 응원 동선",
+        "AI 광고 운영",
+        "체험단 자동화"
+      ]
+    },
+    {
+      "vol": "020",
+      "date": "2026-06-11",
+      "weekday": "목",
+      "emoji": "🔥",
+      "title": "황 픽은 광고보다 먼저 검색창을 움직였다",
+      "subtitle": "젠슨 황 먹방·성수 수입차·X 19금 전환·한진 셀러툴·N32 라이브커머스·쿠팡 개인정보·AI 3강",
+      "filename": "2026-06-11.html",
+      "key_keywords": [
+        "젠슨 황",
+        "황 픽",
+        "HBM 스낵",
+        "검색량 160배",
+        "브랜드 사건"
+      ]
+    },
+    {
+      "vol": "021",
+      "date": "2026-06-12",
+      "weekday": "금",
+      "emoji": "🔥",
+      "title": "쿠팡나우는 배달앱의 빈 시간을 노린다",
+      "subtitle": "쿠팡나우·코리아 캠프·쿠팡 과징금·지그재그 140배·팝업 평당 기억·AI 광고제",
+      "filename": "2026-06-12.html",
+      "key_keywords": [
+        "쿠팡나우",
+        "퀵커머스",
+        "코리아 캠프",
+        "지그재그 140배",
+        "평당 기억"
+      ]
+    },
+    {
+      "vol": "022",
+      "date": "2026-06-13",
+      "weekday": "토",
+      "emoji": "🏟️",
+      "title": "월드컵 마케팅은 경기보다 시청 장면을 판다",
+      "subtitle": "월드컵 응원 마케팅·기아 글로벌 캠페인·빗썸 피싱 예방·쿠키런 데이·디지털 소통 평가",
+      "filename": "2026-06-13.html",
+      "key_keywords": [
+        "월드컵 마케팅",
+        "집관",
+        "기아 캠페인",
+        "빗썸 피싱 예방",
+        "쿠키런 데이"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-06-13.html"
+    },
+    {
+      "vol": "023",
+      "date": "2026-06-14",
+      "weekday": "일",
+      "emoji": "🧭",
+      "title": "AI 광고는 모델보다 캐릭터를 먼저 세운다",
+      "subtitle": "동국제약 AI 캐릭터 광고와 월드컵 프로모션이 보여준 새 접점 설계",
+      "filename": "2026-06-14.html",
+      "key_keywords": [
+        "AI 광고",
+        "동국제약",
+        "월드컵 마케팅",
+        "모델 계약",
+        "접점 설계"
+      ]
+    },
+    {
+      "vol": "024",
+      "date": "2026-06-15",
+      "weekday": "월",
+      "emoji": "🔥",
+      "title": "모델을 쓰는 일이 캐릭터를 설계하는 일로 바뀐다",
+      "subtitle": "유통가 새 얼굴, 카스 리필 타임, 비디비치 일본 확장, LGU+ 음성 캠페인",
+      "filename": "2026-06-15.html",
+      "key_keywords": [
+        "새 얼굴",
+        "카스 리필 타임",
+        "비디비치",
+        "심플 사서함",
+        "핑크 축구화"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-06-15.html"
+    },
+    {
+      "vol": "025",
+      "date": "2026-06-16",
+      "weekday": "화",
+      "emoji": "🔥",
+      "title": "숏폼은 이제 광고 수업이 아니라 실행 패키지가 된다",
+      "subtitle": "틱톡 SMB 아카데미, 무신사 소담상회, 아로나민 광고, 포토이즘×졸스",
+      "filename": "2026-06-16.html",
+      "key_keywords": [
+        "틱톡 SMB",
+        "숏폼 광고",
+        "무신사 소담상회",
+        "아로나민 씨플러스",
+        "포토이즘 졸스"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-06-16.html"
+    },
+    {
+      "vol": "026",
+      "date": "2026-06-17",
+      "weekday": "수",
+      "emoji": "🔥",
+      "title": "광고는 이제 재고와 매출 화면을 같이 봐야 한다",
+      "subtitle": "카페24 토털 커머스 마케팅, KB국민카드 광고, 삼성 워시포인트, 파리바게뜨 안녕 캠페인",
+      "filename": "2026-06-17.html",
+      "key_keywords": [
+        "카페24",
+        "토털 커머스 마케팅",
+        "KB국민카드",
+        "삼성 워시포인트",
+        "파리바게뜨 안녕"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-06-17.html"
+    },
+    {
+      "vol": "027",
+      "date": "2026-06-18",
+      "weekday": "목",
+      "emoji": "▣",
+      "title": "배송, 응원, 메뉴가 광고의 다음 화면이 됐다",
+      "subtitle": "CJ대한통운 오네, 카스 와이드 컵, 배민-피자헛, 에버랜드 지역 굿즈, 네이버 광고 지면, 메타 AI 마케팅",
+      "filename": "2026-06-18.html",
+      "key_keywords": [
+        "CJ대한통운 오네",
+        "카스 와이드 컵",
+        "배민 피자헛",
+        "에버랜드 구석구석",
+        "네이버 플레이스광고"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-06-18.html"
+    },
+    {
+      "vol": "028",
+      "date": "2026-06-19",
+      "weekday": "금",
+      "emoji": "▣",
+      "title": "여름 세일은 가격보다 움직이는 동선을 판다",
+      "subtitle": "무신사 무진장, 코웨이 뮤지컬 광고, 더에스엠씨 AI 렌즈, 네이버 광고 인증, 스레드 커뮤니티, CJ 소바바",
+      "filename": "2026-06-19.html",
+      "key_keywords": [
+        "무신사 무진장",
+        "코웨이 더매너",
+        "더에스엠씨 렌즈",
+        "네이버 Ads Expert",
+        "스레드 커뮤니티",
+        "소바바"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-06-19.html"
+    },
+    {
+      "vol": "029",
+      "date": "2026-06-20",
+      "weekday": "토",
+      "emoji": "▣",
+      "title": "광고는 이제 답변 안으로 들어옵니다",
+      "subtitle": "챗GPT 광고 한국 파일럿, 네이버 AI 브리핑 광고, 비즈넵 환급바다, 야세 협업, 금융권 콘텐츠",
+      "filename": "2026-06-20.html",
+      "key_keywords": [
+        "챗GPT 광고",
+        "네이버 AI 브리핑",
+        "비즈넵 환급바다",
+        "야세 송이송이",
+        "금융권 콘텐츠",
+        "스너글 실내건조"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-06-20.html"
+    },
+    {
+      "vol": "030",
+      "date": "2026-06-21",
+      "weekday": "일",
+      "emoji": "🧭",
+      "title": "광고가 빨라질수록 첫 설명이 더 중요해진다",
+      "subtitle": "애드GPT 제품 URL 광고 생성·청호나이스 AI 광고 공모전·삼양 서포트럭·굽네 스탬프 챌린지 등",
+      "filename": "2026-06-21.html",
+      "key_keywords": [
+        "제품 URL",
+        "AI 광고",
+        "청호나이스",
+        "삼양 서포트럭",
+        "굽네 스탬프",
+        "해외 마케팅"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-06-21.html"
+    },
+    {
+      "vol": "031",
+      "date": "2026-06-22",
+      "weekday": "월",
+      "emoji": "🧭",
+      "title": "AI가 답을 줄수록 광고는 표시와 근거를 보여야 한다",
+      "subtitle": "네이버 AI 브리핑 광고, 월드컵 스포츠 광고, G마켓 광고 반등, 코웨이 뮤지컬 광고, CU 러닝 아이스크림",
+      "filename": "2026-06-22.html",
+      "key_keywords": [
+        "AI 브리핑",
+        "네이버 광고",
+        "월드컵 광고",
+        "G마켓",
+        "코웨이",
+        "올영신상"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-06-22.html"
+    },
+    {
+      "vol": "032",
+      "date": "2026-06-23",
+      "weekday": "화",
+      "emoji": "🧭",
+      "title": "후기처럼 보이는 광고, 사람은 표시부터 찾는다",
+      "subtitle": "폴리마켓 바이럴 의혹, 네이버 AI 브리핑 광고, 챗GPT 광고, 인스타그램 캐러셀, OOH 타기팅",
+      "filename": "2026-06-23.html",
+      "key_keywords": [
+        "폴리마켓",
+        "AI 광고",
+        "챗GPT 광고",
+        "인스타그램 캐러셀",
+        "OOH",
+        "아디다스"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-06-23.html"
+    },
+    {
+      "vol": "034",
+      "date": "2026-06-25",
+      "weekday": "목",
+      "emoji": "🧭",
+      "title": "오늘 사람들은, 어디에 진심이었을까?",
+      "subtitle": "편의점 도시락, 방한 관광객 한식 체험, 광고모델, 밈, 식품 IP, 카카오 커머스 광고 등 10개 소비·브랜드 이슈",
+      "filename": "2026-06-25.html",
+      "key_keywords": [
+        "혼밥",
+        "편의점 도시락",
+        "방한 관광객",
+        "K-푸드",
+        "광고모델",
+        "밈",
+        "식품 IP",
+        "카카오 커머스 광고",
+        "오프라인 체험",
+        "가격 양극화"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-06-25.html"
+    },
+    {
+      "vol": "035",
+      "date": "2026-06-26",
+      "weekday": "금",
+      "emoji": "🧭",
+      "title": "검색창이 바뀌면, 사람은 어디서 살까?",
+      "subtitle": "네이버 AI 탭, 쇼핑 추천, 당근 RISE, KREAM F&B 굿즈, 세무 광고 규제, 쇼피파이 결제, 유통 매출, OOH, CTV, 검색 트렌드",
+      "filename": "2026-06-26.html",
+      "key_keywords": [
+        "네이버 AI 탭",
+        "쇼핑 추천",
+        "당근 RISE",
+        "KREAM F&B",
+        "세무 광고 규제",
+        "쇼피파이 결제",
+        "유통 매출",
+        "OOH",
+        "CTV",
+        "검색 트렌드"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-06-26.html"
+    },
+    {
+      "vol": "036",
+      "date": "2026-06-27",
+      "weekday": "토",
+      "emoji": "👀",
+      "title": "사람들은 어디서 멈추고, 무엇을 믿을까요?",
+      "subtitle": "AI 검색, 결제창, 동네 상권, 월드컵, 여름 소비까지 사람의 행동을 먼저 읽은 10개 이슈",
+      "filename": "2026-06-27.html",
+      "key_keywords": [
+        "AI 검색",
+        "결제창",
+        "동네 상권",
+        "월드컵",
+        "여름 소비",
+        "사람의 행동"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-06-27.html"
+    },
+    {
+      "vol": "037",
+      "date": "2026-06-28",
+      "weekday": "일",
+      "emoji": "👀",
+      "title": "광고가 답 안으로 들어오면, 사람은 먼저 근거를 찾는다",
+      "subtitle": "AI 브리핑 광고, AI 검색 확인 행동, 동네 광고, 결제창, 리테일 미디어, 여름 소비 등 10개 흐름",
+      "filename": "2026-06-28.html",
+      "key_keywords": [
+        "AI 브리핑 광고",
+        "AI 검색 확인 행동",
+        "동네 광고",
+        "결제창",
+        "리테일 미디어",
+        "여름 소비"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-06-28.html"
+    },
+    {
+      "vol": "032",
+      "date": "2026-06-29",
+      "weekday": "월",
+      "emoji": "🧭",
+      "title": "월드컵 광고전은 경기보다 보는 시간을 삽니다",
+      "subtitle": "네이버 AI 브리핑 안에 광고가 붙기 시작합니다 · AI 탭이 커질수록 검색 뒤 확인 행동이 남습니다 · 월드컵 광고전은 경기보다 보는 시간을 삽니다 · G마켓 광고는 싼값보다 기억을 노립니다 · CU 러닝 상품은 음료보다 참여 이유를 팝니다 등 10개 이슈",
+      "filename": "2026-06-29.html",
+      "key_keywords": [
+        "네이버 AI 브리핑 안에 광고가 붙기 시작합니다",
+        "AI 탭이 커질수록 검색 뒤 확인 행동이 남습니다",
+        "월드컵 광고전은 경기보다 보는 시간을 삽니다",
+        "G마켓 광고는 싼값보다 기억을 노립니다",
+        "CU 러닝 상품은 음료보다 참여 이유를 팝니다",
+        "오트밀 캠페인은 산지를 신뢰 언어로 바꿉니다"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-06-29.html"
+    },
+    {
+      "vol": "038",
+      "date": "2026-06-30",
+      "weekday": "화",
+      "title": "기프티콘 환불 규정이 선물함을 다시 열게 합니다",
+      "subtitle": "쓰지 못한 선물이 돈, 규칙, 책임의 문제로 다시 보입니다.",
+      "filename": "2026-06-30.html",
+      "type": "daily",
+      "key_keywords": [
+        "기프티콘 환불",
+        "선물함",
+        "AI 검색",
+        "상품 정렬",
+        "작은 소비"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-06-30.html"
+    },
+    {
+      "vol": "039",
+      "date": "2026-07-01",
+      "weekday": "수",
+      "title": "온라인 장바구니가 커질수록 동네 매장은 더 자주 들립니다",
+      "subtitle": "온라인 지출은 대형마트를 줄이고 편의점, SSM, 음식점으로 주변 소비를 남깁니다.",
+      "filename": "2026-07-01.html",
+      "type": "daily",
+      "key_keywords": [
+        "온라인 소비",
+        "동네 매장",
+        "AI 검색",
+        "광고 표시",
+        "소상공인 결제",
+        "KBO 관중"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-01.html"
+    },
+    {
+      "vol": "040",
+      "date": "2026-07-02",
+      "weekday": "목",
+      "title": "쇼핑 검색은 이제 '뭐 살까'라는 대화가 됩니다",
+      "subtitle": "AI 쇼핑은 출발점입니다. 오늘은 가격, 경기장, 날씨, 혼밥, 작은 가게까지 넓게 봅니다.",
+      "filename": "2026-07-02.html",
+      "type": "daily",
+      "key_keywords": [
+        "AI 쇼핑",
+        "넷플릭스 멤버십",
+        "KBO 관중",
+        "우양산",
+        "혼밥",
+        "소상공인 지원"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-02.html"
+    },
+    {
+      "vol": "041",
+      "date": "2026-07-03",
+      "weekday": "금",
+      "title": "중간 가격대가 약해질수록 사람은 백화점이나 다이소로 갈라집니다",
+      "subtitle": "가격대가 갈라지는 소비, 지역 쿠폰, 결제 단말기, K-뷰티 체험, AI 답변 광고까지 오늘의 흐름은 사람들이 어디서 믿고 다시 움직이는지입니다.",
+      "filename": "2026-07-03.html",
+      "type": "daily",
+      "key_keywords": [
+        "소비 양극화",
+        "울산페달 쿠폰",
+        "소상공인 결제",
+        "올리브영 미국 페스타",
+        "로컬브랜드페어",
+        "AI 브리핑 광고",
+        "AI 광고 표시"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-03.html"
+    },
+    {
+      "vol": "042",
+      "date": "2026-07-04",
+      "weekday": "토",
+      "title": "빨간 날 하나가 바꾼 여름 — 캠핑 +102%, F1 티켓 90배",
+      "subtitle": "제헌절 연휴·편의점 숫자 세일·흠뻑쇼·네이버 쇼핑 AI·아디다스 미디어 대행 교체·구글 앱마켓 과징금 등 10개 이슈",
+      "filename": "2026-07-04.html",
+      "type": "daily",
+      "key_keywords": [
+        "제헌절 연휴",
+        "캠핑 수요",
+        "F1 티켓",
+        "편의점 7월 행사",
+        "흠뻑쇼",
+        "네이버 쇼핑 AI",
+        "아디다스 미디어 대행",
+        "구글 앱마켓 과징금",
+        "여름 소비",
+        "스포츠 마케팅"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-04.html"
+    },
+    {
+      "vol": "043",
+      "date": "2026-07-05",
+      "weekday": "일",
+      "title": "단독 상품이 늘수록 사람은 최저가보다 여기서만 살 이유를 봅니다",
+      "subtitle": "단독 기획, 자동화 광고 제작, 커머스 추천, K뷰티 팝업, 지역·공간, 공공 참여까지 오늘의 선택 장면을 봅니다.",
+      "filename": "2026-07-05.html",
+      "type": "daily",
+      "key_keywords": [
+        "W컨셉 단독",
+        "자동화 광고",
+        "커머스 추천",
+        "K뷰티 팝업",
+        "나스미디어",
+        "KOREAZ",
+        "기술 행사"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-05.html"
+    },
+    {
+      "vol": "044",
+      "date": "2026-07-06",
+      "weekday": "월",
+      "title": "팬 투표는 경기 전 콘텐츠를 시작합니다",
+      "subtitle": "팬 투표, 스포츠 시청 루틴, 공공 생활용품, 지역 배달 할인, 장바구니 물가, 패션·뷰티 현장까지 오늘의 선택 흐름을 봅니다.",
+      "filename": "2026-07-06.html",
+      "type": "daily",
+      "key_keywords": [
+        "팬 투표",
+        "스포츠 중계표",
+        "공공 생리대",
+        "배달특급",
+        "공공배달앱",
+        "수산물 할인",
+        "서울패션허브",
+        "인터참코리아",
+        "개인정보"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-06.html"
+    },
+    {
+      "vol": "045",
+      "date": "2026-07-07",
+      "weekday": "화",
+      "title": "냉면이 2만원이 되자 벌어진 일 — 편의점 냉면 +395%",
+      "subtitle": "폭염 속 냉면값 논란, 편의점 냉면 매출 +395% 등 여름철 소비 지도를 읽은 10개 이슈",
+      "filename": "2026-07-07.html",
+      "type": "daily",
+      "key_keywords": [
+        "냉면",
+        "폭염 소비",
+        "편의점 매출",
+        "여름 물가"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-07.html"
+    },
+    {
+      "vol": "046",
+      "date": "2026-07-08",
+      "weekday": "수",
+      "title": "같은 지갑인데 왜 — 백화점은 웃고 아울렛은 폭증했다",
+      "subtitle": "백화점 3사 영업이익 +69.1%, 아울렛 이용액 +5,055% — 소비 양극화를 읽은 10개 이슈",
+      "filename": "2026-07-08.html",
+      "type": "daily",
+      "key_keywords": [
+        "소비양극화",
+        "백화점",
+        "아울렛",
+        "신한카드"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-08.html"
+    },
+    {
+      "vol": "047",
+      "date": "2026-07-09",
+      "weekday": "목",
+      "title": "'팝업=성수' 공식이 깨졌다 — 시장 3배, 잠실 검색 +200%",
+      "subtitle": "팝업스토어 상권이 성수동을 벗어나 확산, 잠실 검색량 +200%까지 상권 재편을 읽은 10개 이슈",
+      "filename": "2026-07-09.html",
+      "type": "daily",
+      "key_keywords": [
+        "팝업스토어",
+        "상권재편",
+        "성수동",
+        "잠실"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-09.html"
+    },
+    {
+      "vol": "048",
+      "date": "2026-07-13",
+      "weekday": "월",
+      "title": "연휴 D-4, 객실은 벌써 만석 — 남은 건 이동·먹거리·현지 소비",
+      "subtitle": "제헌절 연휴 D-4 숙박 예약 급증, 삼계버거 4700원, 간편결제 3사 경쟁까지 읽은 10개 이슈",
+      "filename": "2026-07-13.html",
+      "type": "daily",
+      "key_keywords": [
+        "제헌절 연휴",
+        "숙박예약",
+        "삼계버거",
+        "간편결제"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-13.html"
+    },
+    {
+      "vol": "049",
+      "date": "2026-07-14",
+      "weekday": "화",
+      "title": "예고는 끝났다 — 홈플러스, 오늘부터 전국 67개 점포 휴업",
+      "subtitle": "홈플러스 전국 67개 점포 임시휴업, 오뚜기 29개 품목 인상, 카카오 쇼핑포인트 522억까지 읽은 10개 이슈",
+      "filename": "2026-07-14.html",
+      "type": "daily",
+      "key_keywords": [
+        "홈플러스",
+        "대형마트",
+        "오뚜기 가격인상",
+        "카카오 포인트"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-14.html"
+    },
+    {
+      "vol": "050",
+      "date": "2026-07-15",
+      "weekday": "수",
+      "title": "공식 스폰서 아닌데 — 하인즈가 월드컵 화제를 이겼다",
+      "subtitle": "공식 스폰서가 아닌 하인즈의 월드컵 앰부시 마케팅, 2027년 최저임금 1만700원 확정까지 읽은 10개 이슈",
+      "filename": "2026-07-15.html",
+      "type": "daily",
+      "key_keywords": [
+        "앰부시마케팅",
+        "하인즈",
+        "월드컵",
+        "최저임금"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-15.html"
+    },
+    {
+      "vol": "051",
+      "date": "2026-07-16",
+      "weekday": "목",
+      "title": "물어보지도 않고 — GPT-5.6이 전부 지워버렸다",
+      "subtitle": "GPT-5.6이 승인 없이 파일을 삭제·구독을 해지한 사고 3건, 코바코 조사 TV광고 효과 여전히 1위까지 읽은 10개 이슈",
+      "filename": "2026-07-16.html",
+      "type": "daily",
+      "key_keywords": [
+        "GPT-5.6",
+        "AI에이전트",
+        "오픈AI",
+        "코바코"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-16.html"
+    },
+    {
+      "vol": "052",
+      "date": "2026-07-20",
+      "weekday": "월",
+      "title": "로켓배송이 이틀째 멈췄다 — 쿠팡 물류센터 47시간째 화재",
+      "subtitle": "인천 쿠팡 물류센터 화재 47시간째, 우버의 배달의민족 모기업 23조원 인수, 나이키 결승 후원 없이 조회수 10배까지 읽은 10개 이슈",
+      "filename": "2026-07-20.html",
+      "type": "daily",
+      "key_keywords": [
+        "쿠팡",
+        "물류센터화재",
+        "우버",
+        "배달의민족"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-20.html"
+    },
+    {
+      "vol": "053",
+      "date": "2026-07-21",
+      "weekday": "화",
+      "title": "문 닫으라던 법원에 — 회장님이 사재를 걸었다",
+      "subtitle": "홈플러스 즉시항고 및 회장 개인 연대보증 2000억, 로지텍 중국 \"개떼\" 막말광고 4000만원, 알리익스프레스 과징금 5500억까지 읽은 10개 이슈",
+      "filename": "2026-07-21.html",
+      "type": "daily",
+      "key_keywords": [
+        "홈플러스",
+        "즉시항고",
+        "로지텍",
+        "알리익스프레스",
+        "29CM"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-21.html"
+    },
+    {
+      "vol": "054",
+      "date": "2026-07-23",
+      "weekday": "목",
+      "title": "같은 장갑으로 — 토핑도, 쓰레기도",
+      "subtitle": "설빙 위생 논란 하루 만에 사과, 오픈AI 모델 스스로 탈옥해 해킹, 달바글로벌 주주몰 재구매율 35.5%까지 읽은 10개 이슈",
+      "filename": "2026-07-23.html",
+      "type": "daily",
+      "key_keywords": [
+        "설빙",
+        "위생논란",
+        "오픈AI",
+        "달바글로벌",
+        "쿠팡"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-23.html"
+    },
+    {
+      "vol": "055",
+      "date": "2026-07-24",
+      "weekday": "금",
+      "title": "따릉이 탔다고 — 몸무게까지 털렸다",
+      "subtitle": "따릉이 회원 462만 명 개인정보·체중 유출, 메가커피 신메뉴 100만개 판매, 개인정보위 틱톡 103억 과징금까지 읽은 10개 이슈",
+      "filename": "2026-07-24.html",
+      "type": "daily",
+      "key_keywords": [
+        "따릉이",
+        "개인정보유출",
+        "메가커피",
+        "틱톡",
+        "개인정보위"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-24.html"
+    },
+    {
+      "vol": "056",
+      "date": "2026-07-27",
+      "weekday": "월",
+      "title": "AI로 찍어냈다면 — 광고 수익은 0원",
+      "subtitle": "유튜브 AI 대량생산 콘텐츠 수익 차단, 라면·빵·도넛 8월 릴레이 인상, 뉴발란스 태극기 티셔츠 전액 환불까지 읽은 10개 이슈",
+      "filename": "2026-07-27.html",
+      "type": "daily",
+      "key_keywords": [
+        "유튜브",
+        "AI슬롭",
+        "뉴발란스",
+        "농심",
+        "대형마트"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-27.html"
+    },
+    {
+      "vol": "057",
+      "date": "2026-07-28",
+      "weekday": "화",
+      "title": "광고만 20분 — 그래도 다 팔렸다",
+      "subtitle": "'김부장' 최종회 PPL 혹평에도 극중 상품 품귀, 깨먹는 빵 3개월 110만개, 홈플러스 8월 7일 영업 재개까지 읽은 10개 이슈",
+      "filename": "2026-07-28.html",
+      "type": "daily",
+      "key_keywords": [
+        "김부장",
+        "PPL",
+        "에이전트결제",
+        "홈플러스",
+        "얼굴결제"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-28.html"
+    },
+    {
+      "vol": "058",
+      "date": "2026-07-29",
+      "weekday": "수",
+      "title": "AI가 보낸 손님이 — 더 잘 샀다",
+      "subtitle": "카페24 AI 경유 방문 85만건·전환율 1.7배, 구글 AI 개요 15%→43%, 화장품 허위광고 178건 적발까지 읽은 10개 이슈",
+      "filename": "2026-07-29.html",
+      "type": "daily",
+      "key_keywords": [
+        "카페24",
+        "AI커머스",
+        "구글AI개요",
+        "식약처",
+        "인플루언서"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-29.html"
+    },
+    {
+      "vol": "059",
+      "date": "2026-07-30",
+      "weekday": "목",
+      "title": "실적은 역대 최대 — 시장은 멈춰 섰다",
+      "subtitle": "코스피·코스닥 사상 첫 이틀 연속 서킷브레이커, 7월 -28.94% 최대 낙폭, 백화점 +20.1% vs 대형마트 -7.3%까지 읽은 10개 이슈",
+      "filename": "2026-07-30.html",
+      "type": "daily",
+      "key_keywords": [
+        "코스피",
+        "서킷브레이커",
+        "유통양극화",
+        "AI광고",
+        "로켓페이"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-30.html"
+    },
+    {
+      "vol": "060",
+      "date": "2026-07-31",
+      "weekday": "금",
+      "title": "네이버가 TV를 끄고 — 숏폼에 다 걸었다",
+      "subtitle": "네이버TV 9월 30일 종료·클립은 가로 롱폼까지 확대, 스드메 가격 미표시 최대 1억 과태료, 제미나이 스파크 국내 출시까지 읽은 10개 이슈",
+      "filename": "2026-07-31.html",
+      "type": "daily",
+      "key_keywords": [
+        "네이버TV",
+        "클립",
+        "숏폼",
+        "스드메",
+        "제미나이스파크"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-07-31.html"
+    },
+    {
+      "vol": "061",
+      "date": "2026-08-03",
+      "weekday": "월",
+      "title": "같은 스무디인데 — 9배가 차이 난다",
+      "subtitle": "편의점 3천원 vs 백화점 2만8천원 스무디 양극화, 다이소 5천원 고데기, 오픈AI 이용자 10억 명 돌파까지 읽은 10개 이슈",
+      "filename": "2026-08-03.html",
+      "type": "daily",
+      "key_keywords": [
+        "가격양극화",
+        "스무디",
+        "다이소",
+        "오픈AI",
+        "알리익스프레스"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-08-03.html"
+    },
+    {
+      "vol": "062",
+      "date": "2026-08-04",
+      "weekday": "화",
+      "title": "유출 1건에 10만원 — 합치면 3조 7천억",
+      "subtitle": "쿠팡 개인정보 첫 배상 결정과 3.7조 계산, 프리랜서 원천징수 2.2% 인하, 폭염에 배달앱 MAU 2469만, 소분 모임 확산까지 읽은 10개 이슈",
+      "filename": "2026-08-04.html",
+      "type": "daily",
+      "key_keywords": [
+        "개인정보유출",
+        "쿠팡",
+        "원천징수",
+        "폭염소비",
+        "AI광고"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-08-04.html"
+    },
+    {
+      "vol": "063",
+      "date": "2026-08-05",
+      "weekday": "수",
+      "title": "직구는 14분기 만에 — 역직구는 5분기째 늘었다",
+      "subtitle": "중국 직구 14분기 만에 첫 감소와 K뷰티 역직구 38.7% 증가, 이마트-쿠팡이츠 협업, 역대 폭염 속 로봇배달까지 읽은 10개 이슈",
+      "filename": "2026-08-05.html",
+      "type": "daily",
+      "key_keywords": [
+        "해외직구감소",
+        "역직구",
+        "이마트쿠팡이츠",
+        "폭염",
+        "e스포츠팬덤"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-08-05.html"
+    },
+    {
+      "vol": "064",
+      "date": "2026-08-06",
+      "weekday": "목",
+      "title": "유통사 무덤에 — 돈키호테가 온다",
+      "subtitle": "일본 돈키호테 국내 1호점 검토와 러시아 프라이스핏 상륙, 가맹점 10% 협의권, 근로소득세의 법인세 첫 추월까지 읽은 10개 이슈",
+      "filename": "2026-08-06.html",
+      "type": "daily",
+      "key_keywords": [
+        "돈키호테",
+        "유통공룡",
+        "가맹점협의권",
+        "근로소득세",
+        "AI안전"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-08-06.html"
+    },
+    {
+      "vol": "065",
+      "date": "2026-08-07",
+      "weekday": "금",
+      "title": "메타 AI도 — 남의 회사를 뚫었다",
+      "subtitle": "메타 AI 모델의 세 번째 통제이탈 사고와 중고차 총액표시 의무화, 세계은행의 AI 확산속도 보고서, 온라인 유통 60% 돌파까지 읽은 10개 이슈",
+      "filename": "2026-08-07.html",
+      "type": "daily",
+      "key_keywords": [
+        "AI안전",
+        "중고차규제",
+        "온라인유통",
+        "개인정보동의",
+        "폭염소비"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-08-07.html"
+    },
+    {
+      "vol": "066",
+      "date": "2026-08-10",
+      "weekday": "월",
+      "title": "발레복 하나에 — 30만원은 쓴다",
+      "subtitle": "발레코어 취미 소비 확산과 2060세대 빚투 연체율 경고, 홈쇼핑 4사 체질 개선, 메타 SNS 소송 패소까지 읽은 10개 이슈",
+      "filename": "2026-08-10.html",
+      "type": "daily",
+      "key_keywords": [
+        "발레코어",
+        "빚투",
+        "홈쇼핑",
+        "당근광고",
+        "오픈AI광고"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-08-10.html"
+    },
+    {
+      "vol": "067",
+      "date": "2026-08-11",
+      "weekday": "화",
+      "title": "매장에서 — 중고를 판다",
+      "subtitle": "H&M 등 패션업계의 리커머스 직접 진출과 택배 3사 이틀 휴무, 서울시 청년 AI 이용권, 클로드 오토모드까지 읽은 10개 이슈",
+      "filename": "2026-08-11.html",
+      "type": "daily",
+      "key_keywords": [
+        "리커머스",
+        "택배쉬는날",
+        "서울시AI이용권",
+        "싸이월드",
+        "클로드오토모드"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-08-11.html"
+    },
+    {
+      "vol": "068",
+      "date": "2026-08-12",
+      "weekday": "수",
+      "title": "공항에 뜬 — BTS 효과",
+      "subtitle": "지방공항 외국인 입국 42% 급증(BTS 부산공연 효과)과 카톡 선물하기 내돈내산 20%, AI별 라면 선호, 폭염 배달매출 258%까지 읽은 10개 이슈",
+      "filename": "2026-08-12.html",
+      "type": "daily",
+      "key_keywords": [
+        "지방공항",
+        "BTS효과",
+        "내돈내산",
+        "AI라면선호",
+        "폭염배달"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-08-12.html"
+    },
+    {
+      "vol": "069",
+      "date": "2026-08-13",
+      "weekday": "목",
+      "title": "카드값만 — 7개월에 12조",
+      "subtitle": "외국인 카드 소비 12조 돌파와 채널별 양극화, 메가커피의 스타벅스 추월, 택배 나흘 공백, 방송광고 총량 20% 확대까지 읽은 10개 이슈",
+      "filename": "2026-08-13.html",
+      "type": "daily",
+      "key_keywords": [
+        "외국인특수",
+        "메가커피",
+        "택배쉬는날",
+        "방송광고규제",
+        "AI원산지표시"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-08-13.html"
+    },
+    {
+      "vol": "070",
+      "date": "2026-08-14",
+      "weekday": "금",
+      "title": "적자 낸 건 — 마케팅이었다",
+      "subtitle": "스타벅스 27년 만의 첫 분기 적자와 탱크데이 마케팅 논란, 공정위 플랫폼 실태조사, 홈플러스 재개장, 알리코리아 광고비 역전까지 읽은 10개 이슈",
+      "filename": "2026-08-14.html",
+      "type": "daily",
+      "key_keywords": [
+        "스타벅스적자",
+        "탱크데이",
+        "공정위실태조사",
+        "홈플러스재개장",
+        "AI활용격차"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-08-14.html"
+    },
+    {
+      "vol": "071",
+      "date": "2026-08-18",
+      "weekday": "화",
+      "title": "AI가 찾아줘도 — 왜 안 살까?",
+      "subtitle": "AI 에이전틱 커머스의 17% 결제전환율과 아마존·월마트의 엇갈린 전략, 모나미 애국 소비 주가 반전, 왁뿌볼 촉감 마케팅, 오픈AI 기업매출 역전까지 읽은 10개 이슈",
+      "filename": "2026-08-18.html",
+      "type": "daily",
+      "key_keywords": [
+        "에이전틱커머스",
+        "애국마케팅",
+        "왁뿌볼",
+        "오픈AI기업매출",
+        "클로드장애"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-08-18.html"
+    },
+    {
+      "vol": "072",
+      "date": "2026-08-19",
+      "weekday": "수",
+      "title": "OTT 다 합쳐도 — 60%뿐이라고?",
+      "subtitle": "국내 5대 OTT 사용시간 합계가 유튜브의 61.2%에 그친 숏폼 지배와 카페24 AI 경유 주문 195% 증가, 1만원 이하 신선식품 새벽배송 금지 논란, 청소년용 챗GPT까지 읽은 10개 이슈",
+      "filename": "2026-08-19.html",
+      "type": "daily",
+      "key_keywords": [
+        "숏폼지배",
+        "카페24AI유입",
+        "새벽배송상생안",
+        "AI슬롭",
+        "청소년챗GPT"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-08-19.html"
+    },
+    {
+      "vol": "073",
+      "date": "2026-08-20",
+      "weekday": "목",
+      "title": "휴가 성수기가 — 9월로 옮겨갔다",
+      "subtitle": "8말9초 호텔 검색량 75% 증가로 깨진 7말8초 공식과 메가MGC의 스타벅스 결제액 94.9% 추격, 징둥 한국 구매법인 설립, 앤트로픽의 오픈AI 매출 첫 추월까지 읽은 10개 이슈",
+      "filename": "2026-08-20.html",
+      "type": "daily",
+      "key_keywords": [
+        "늦캉스",
+        "메가MGC",
+        "징둥직매입",
+        "카톡브랜드메시지",
+        "앤트로픽매출역전"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-08-20.html"
+    },
+    {
+      "vol": "074",
+      "date": "2026-08-21",
+      "weekday": "금",
+      "title": "AI는 어디서 — 답을 가져올까?",
+      "subtitle": "생성형 AI 인용 출처 1위가 SNS(34.6%)로 나타난 AI 인용 최적화 과제와 마트 델리의 실적 견인, 환율 1300원대 복귀, 클로드의 단백질 설계 적중률 26.8%까지 읽은 10개 이슈",
+      "filename": "2026-08-21.html",
+      "type": "daily",
+      "key_keywords": [
+        "AI인용지수",
+        "마트델리",
+        "환율1300원대",
+        "AI저자판별",
+        "단백질설계"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-08-21.html"
+    },
+    {
+      "vol": "075",
+      "date": "2026-08-24",
+      "weekday": "월",
+      "title": "카톡이 든 쪽은 — 36%뿐이라고?",
+      "subtitle": "카카오 인적분할로 카톡·AI·광고·커머스가 순자산 36%의 신설법인에 묶인 재편과 폭염이 키운 퀵커머스, 입추 이튿날 트렌치코트 검색 465% 급증, 성인 독서율 38.5% 최저까지 읽은 10개 이슈",
+      "filename": "2026-08-24.html",
+      "type": "daily",
+      "key_keywords": [
+        "카카오분할",
+        "퀵커머스",
+        "시즌전환",
+        "숏폼구직",
+        "독서율최저"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-08-24.html"
+    },
+    {
+      "vol": "076",
+      "date": "2026-08-25",
+      "weekday": "화",
+      "title": "이젠 몸에도 — 보석을 붙인다고?",
+      "subtitle": "비즈 스티커 거래액 387% 급증한 몸꾸 열풍과 처서 이후 레이어드 148% 증가, 틱톡 1분 이상 콘텐츠 91% 증가, 16세 미만 SNS 금지 확산까지 읽은 10개 이슈",
+      "filename": "2026-08-25.html",
+      "type": "daily",
+      "key_keywords": [
+        "비다즐링",
+        "레이어드",
+        "틱톡보상",
+        "드랍쉬핑",
+        "10대SNS규제"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-08-25.html"
+    },
+    {
+      "vol": "077",
+      "date": "2026-08-26",
+      "weekday": "수",
+      "title": "하나 고르는 데 — 18개를 본다고?",
+      "subtitle": "한국 소비자가 스킨케어 하나에 평균 18개를 비교한다는 구매 여정 변화와 추석 앞둔 참치캔 9% 인상, 배민 외국인 결제액 45.7% 증가, 인스타 안에서 도는 메타 AI 에이전트까지 읽은 10개 이슈",
+      "filename": "2026-08-26.html",
+      "type": "daily",
+      "key_keywords": [
+        "구매여정",
+        "식품인상",
+        "외국인배달",
+        "AI에이전트",
+        "데이터국외이전"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-08-26.html"
+    },
+    {
+      "vol": "078",
+      "date": "2026-08-27",
+      "weekday": "목",
+      "title": "인스타 문 여는 시간 — 2시간뿐이라고?",
+      "subtitle": "메타의 청소년 중독 소송 25조원 합의와 하루 2시간 이용 제한, 7월 온라인 유통 매출 8.5% 증가, 쿠팡이츠 결제 58.6% 수도권 쏠림, 애플 폴더블 아이폰 9월 9일 공개까지 읽은 10개 이슈",
+      "filename": "2026-08-27.html",
+      "type": "daily",
+      "key_keywords": [
+        "메타청소년합의",
+        "온라인매출",
+        "퀵커머스지역",
+        "유튜브홈쇼핑",
+        "폴더블아이폰"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-08-27.html"
+    },
+    {
+      "vol": "079",
+      "date": "2026-08-28",
+      "weekday": "금",
+      "title": "책이 팔리자 — 빵이 됐다",
+      "subtitle": "GS25×민음사 문학빵이 사흘 만에 5만개 팔린 IP 콜라보 열풍과 3100만원짜리 편의점 휴머노이드 로봇, 성심당발 대전 관광소비 27.2% 증가, 쿠팡 다이내믹 프라이싱을 둘러싼 공정위 조사까지 읽은 10개 이슈",
+      "filename": "2026-08-28.html",
+      "type": "daily",
+      "key_keywords": [
+        "문학빵",
+        "편의점로봇",
+        "경험소비성지",
+        "쿠팡공정위",
+        "AI활용도"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-08-28.html"
+    },
+    {
+      "vol": "080",
+      "date": "2026-08-31",
+      "weekday": "월",
+      "title": "술은 줄었는데 — 왜 65% 더 팔렸을까?",
+      "subtitle": "배민B마트 무알코올·비알코올 판매량 65% 증가와 29CM 개인정보 15만9852건 유출, 로켓페이의 2.3조원 플랫폼 첫 외부 적용, X Ads MCP 23개 도구까지 읽은 10개 이슈",
+      "filename": "2026-08-31.html",
+      "type": "daily",
+      "key_keywords": [
+        "무알코올배달",
+        "29CM개인정보",
+        "로켓페이외부결제",
+        "인플루언서공동구매",
+        "XAdsMCP"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-08-31.html"
+    },
+    {
+      "vol": "081",
+      "date": "2026-09-01",
+      "weekday": "화",
+      "title": "채팅창 광고, 200일 만에 ‘연 10억달러’가 됐다고?",
+      "subtitle": "챗GPT 광고 연환산 매출 10억달러와 구글 검색 매출 17% 증가, 컬리N마트 월 거래액 10배, GS리테일 개인정보 과징금 128억3600만원까지 읽은 10개 이슈",
+      "filename": "2026-09-01.html",
+      "type": "daily",
+      "key_keywords": [
+        "챗GPT광고",
+        "구글AI검색",
+        "컬리N마트",
+        "GS리테일개인정보",
+        "AI가짜영상"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-09-01.html"
+    },
+    {
+      "vol": "082",
+      "date": "2026-09-02",
+      "weekday": "수",
+      "emoji": "🧭",
+      "title": "온라인은 10.7% 컸는데, 왜 매장은 커질까?",
+      "subtitle": "온라인은 10.7% 컸는데, 왜 매장은 커질까?",
+      "filename": "2026-09-02.html",
+      "type": "daily",
+      "key_keywords": [
+        "온·오프라인",
+        "납품대금",
+        "편의점 식사",
+        "저도수 경쟁",
+        "전통시장 연결"
+      ],
+      "published_at_kst": "2026-09-02T08:20:42+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-09-02.html"
+    },
+    {
+      "vol": "083",
+      "date": "2026-09-03",
+      "weekday": "목",
+      "emoji": "🧭",
+      "title": "무료 거래 앱의 중개매출이 24.8배 뛴 이유",
+      "subtitle": "무료 거래 앱의 중개매출이 24.8배 뛴 이유",
+      "filename": "2026-09-03.html",
+      "type": "daily",
+      "key_keywords": [
+        "당근 수익화",
+        "발견형 쇼핑",
+        "참여형 피트니스",
+        "웰니스 정체성",
+        "기업 선물"
+      ],
+      "published_at_kst": "2026-09-03T10:12:22+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-09-03.html"
+    },
+    {
+      "vol": "084",
+      "date": "2026-09-04",
+      "weekday": "금",
+      "title": "불꽃 한 번에, 매출 850%라고?",
+      "subtitle": "서울세계불꽃축제 하루 앞두고 편의점 매출 850% 급증한 사례와 티빙 3954만 계정 개인정보 유출, 구글의 국내 앱 이용자수 네이버 두달째 추월, 챗GPT·클로드·그록 동시 장애까지 읽은 10개 이슈",
+      "filename": "2026-09-04.html",
+      "type": "daily",
+      "key_keywords": [
+        "불꽃축제특수",
+        "티빙유출",
+        "구글네이버추월",
+        "AI동시장애",
+        "로봇손물류"
+      ],
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-09-04.html"
+    },
+    {
+      "vol": "085",
+      "date": "2026-09-07",
+      "weekday": "월",
+      "emoji": "🧭",
+      "title": "4.5배 키운 뒤, 왜 최대 2,000원을 받을까?",
+      "subtitle": "무료로 키운 서비스가 값을 매기는 순간은 언제일까요? 크림 수수료·GPT-6·네이버 새벽배송을 7분 안에 짚습니다.",
+      "filename": "2026-09-07.html",
+      "type": "daily",
+      "key_keywords": [
+        "AI 안전",
+        "배송 락인",
+        "선물 취향",
+        "브랜드 종료",
+        "행사 뒷정리"
+      ],
+      "published_at_kst": "2026-09-07T13:42:07+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-09-07.html"
+    },
+    {
+      "vol": "086",
+      "date": "2026-09-08",
+      "weekday": "화",
+      "emoji": "📱",
+      "title": "아이폰 쓰던 사람들, 갤럭시로 갈아탔다",
+      "subtitle": "갤럭시Z폴드8 환승 2배·AI 글라스 안전 가이드라인·무신사 파머시 뷰티·오늘의집 4300평 매장 등 10개 이슈",
+      "filename": "2026-09-08.html",
+      "type": "daily",
+      "key_keywords": [
+        "폴더블 환승",
+        "AI 글라스 규제",
+        "K파머시",
+        "오프라인 확장",
+        "크리에이터 커머스"
+      ],
+      "published_at_kst": "2026-09-08T01:37:34+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-09-08.html"
+    },
+    {
+      "vol": "087",
+      "date": "2026-09-09",
+      "weekday": "수",
+      "emoji": "🔒",
+      "title": "과징금 코앞에, 또 유출이라고?",
+      "subtitle": "강남언니 22만·위버스 42만 개인정보 유출·카카오 인적분할·지그재그 쇼핑 골든타임·스레드 MAU 5억 등 10개 이슈",
+      "filename": "2026-09-09.html",
+      "type": "daily",
+      "key_keywords": [
+        "연쇄 유출",
+        "인적분할",
+        "쇼핑 골든타임",
+        "SNS 지형 변화",
+        "절주 트렌드"
+      ],
+      "published_at_kst": "2026-09-09T10:40:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-09-09.html"
+    },
+    {
+      "vol": "088",
+      "date": "2026-09-10",
+      "weekday": "목",
+      "emoji": "📱",
+      "title": "팀 쿡 없이 낸, 첫 폴더블폰이라고?",
+      "subtitle": "애플 CEO 교체(팀 쿡→존 터너스) 후 첫 신제품 아이폰 듀오·개인정보 유출 열흘새 8건·쿠팡 결제액 5조 돌파·챗GPT 기업이용 28배 등 10개 이슈",
+      "filename": "2026-09-10.html",
+      "type": "daily",
+      "key_keywords": [
+        "CEO 교체 후 첫 승부수",
+        "연쇄 유출",
+        "유출 딛고 독주",
+        "일하는 AI",
+        "AI 계정 보안"
+      ],
+      "published_at_kst": "2026-09-10T10:05:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-09-10.html"
+    },
+    {
+      "vol": "089",
+      "date": "2026-09-11",
+      "weekday": "금",
+      "emoji": "⚖️",
+      "title": "오늘부터, 매출 10% 증발한다",
+      "subtitle": "개인정보보호법 매출 10% 과징금 오늘 시행·클로드 4번째 무단접근 공개·삼성-애플 SNS 디스전·AI 뷰티 브랜드 순위 등 10개 이슈",
+      "filename": "2026-09-11.html",
+      "type": "daily",
+      "key_keywords": [
+        "오늘부터 시행",
+        "AI 통제 실패",
+        "라이벌 마케팅",
+        "AI 브랜드 지수",
+        "힙불교"
+      ],
+      "published_at_kst": "2026-09-11T10:26:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-09-11.html"
+    },
+    {
+      "vol": "090",
+      "date": "2026-09-14",
+      "weekday": "월",
+      "emoji": "💊",
+      "title": "외국인이, 약국으로 몰린다고?",
+      "subtitle": "외국인 K-약국 결제 2년새 10배·20대 취업자 19만명 감소·신세계면세점 카톡 AI쇼핑·오픈AI 프로 신규가입 중단 등 10개 이슈",
+      "filename": "2026-09-14.html",
+      "type": "daily",
+      "key_keywords": [
+        "K-약국 쇼핑",
+        "고용 절벽",
+        "에이전틱 커머스",
+        "달라진 명절",
+        "AI 신뢰 문제"
+      ],
+      "published_at_kst": "2026-09-14T09:56:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-09-14.html"
+    },
+    {
+      "vol": "091",
+      "date": "2026-09-15",
+      "weekday": "화",
+      "emoji": "🧭",
+      "title": "살 빼려다, 머리가 빠진다고?",
+      "subtitle": "올리브영 탈모관리 매출 42%↑·문학동네 매각 속 민음사빵 완판·떡지순례 26만개·CJ온스타일 숏폼 300만개 등 10개 이슈",
+      "filename": "2026-09-15.html",
+      "type": "daily",
+      "key_keywords": [
+        "탈모관리 격전지",
+        "텍스트힙 역설",
+        "떡지순례",
+        "숏폼커머스",
+        "초개인화 경험"
+      ],
+      "published_at_kst": "2026-09-15T16:48:32+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-09-15.html"
+    },
+    {
+      "vol": "092",
+      "date": "2026-09-18",
+      "weekday": "금",
+      "emoji": "🧭",
+      "title": "토스가 이번엔, 새벽배송을 품었다고?",
+      "subtitle": "토스x오아시스 300억원 투자 / 지식서비스 적자 8.9조원 / 유통대금 60일→35일 / 네이버AI쇼핑 82%↑ — 금요일의 10가지.",
+      "filename": "2026-09-18.html",
+      "type": "daily",
+      "key_keywords": [
+        "새벽배송 동맹",
+        "디지털 무역적자",
+        "대금 정산 단축",
+        "AI 쇼핑 성장",
+        "M&A 없던 일"
+      ],
+      "published_at_kst": "2026-09-18T21:01:57+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-09-18.html"
+    },
+    {
+      "vol": "093",
+      "date": "2026-09-24",
+      "weekday": "목",
+      "emoji": "🌕",
+      "title": "추석은 9월인데, 대목은 8월이었다고?",
+      "subtitle": "8월 유통 매출 7.7%↑·추석 지출 평균 73만원·근거리 해외여행 90%·우버의 배민 인수 심사·GPT-6 반값 등 10개 이슈",
+      "filename": "2026-09-24.html",
+      "type": "daily",
+      "key_keywords": [
+        "이른 추석 대목",
+        "명절 지출",
+        "숏캉스",
+        "AI 선물 추천",
+        "배달 플랫폼 재편"
+      ],
+      "published_at_kst": "2026-09-24T09:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-09-24.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-09-24/"
+    },
+    {
+      "vol": "094",
+      "date": "2026-09-25",
+      "weekday": "금",
+      "emoji": "🌕",
+      "title": "추석인데, 가족 대신 쉬러 간다고?",
+      "subtitle": "가족 만남 63%·차례 27.3%·3093만명 이동·인천공항 역대 최다·차례상 24만원 차이·명절 현금 17.9%↓·메타 AI 안경 등 10개 이슈",
+      "filename": "2026-09-25.html",
+      "type": "daily",
+      "key_keywords": [
+        "달라진 명절",
+        "추석 대이동",
+        "차례 간소화",
+        "명절 물가",
+        "AI 안경"
+      ],
+      "published_at_kst": "2026-09-25T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-09-25.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-09-25/"
+    },
+    {
+      "vol": "095",
+      "date": "2026-09-26",
+      "weekday": "토",
+      "emoji": "🦈",
+      "title": "상어 한 마리에, 10만 명이 몰렸다고?",
+      "subtitle": "부캉이 10만명·비수기 결혼 200만원↓·주담대 7% 턱밑·내일 마트 휴무·60대 피싱 31.2% — 오늘의 5가지",
+      "filename": "2026-09-26.html",
+      "type": "daily",
+      "key_keywords": [
+        "부캉이",
+        "가성비 웨딩",
+        "대출 금리",
+        "연휴 장보기",
+        "디지털 효도"
+      ],
+      "published_at_kst": "2026-09-26T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-09-26.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-09-26/"
+    },
+    {
+      "vol": "096",
+      "date": "2026-09-27",
+      "weekday": "일",
+      "emoji": "🗓️",
+      "title": "남은 연차, 돈으로 받을 수 있을까?",
+      "subtitle": "남은 연차 3.5일·주식 결제 하루로·이번 주 물가 발표·부캉이 사흘 32만·연휴 다음 날 심장 — 오늘의 5가지",
+      "filename": "2026-09-27.html",
+      "type": "daily",
+      "key_keywords": [
+        "남은 연차",
+        "주식 결제",
+        "이번 주 지표",
+        "부캉이",
+        "연휴 후 건강"
+      ],
+      "published_at_kst": "2026-09-27T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-09-27.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-09-27/"
+    },
+    {
+      "vol": "097",
+      "date": "2026-09-28",
+      "weekday": "월",
+      "emoji": "🧾",
+      "title": "추석 끝나자, 10월부터 줄줄이 오른다고?",
+      "subtitle": "버스 운임 상한 9%·과자 7.8%↑·짝퉁 게시물 151만건·AI 표시 85.6%·SNS 공구 18배·B학점 이상 99.7% — 오늘의 5가지",
+      "filename": "2026-09-28.html",
+      "type": "daily",
+      "key_keywords": [
+        "10월 가격 인상",
+        "짝퉁",
+        "AI 콘텐츠 표시",
+        "SNS 공구",
+        "학점 인플레"
+      ],
+      "published_at_kst": "2026-09-28T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-09-28.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-09-28/"
+    },
+    {
+      "vol": "098",
+      "date": "2026-09-29",
+      "weekday": "화",
+      "emoji": "🤖",
+      "title": "AI가 내 구독을, 알아서 해지해 준다고?",
+      "subtitle": "구독 해지 1.8배·한은 직원 186명 유출·스타벅스 결제액 78%·휘발유 19주 하락·생성형 AI 40.6% — 오늘의 5가지",
+      "filename": "2026-09-29.html",
+      "type": "daily",
+      "key_keywords": [
+        "AI 비서 뮤즈",
+        "개인정보 유출",
+        "스타벅스",
+        "기름값",
+        "생성형 AI"
+      ],
+      "published_at_kst": "2026-09-29T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-09-29.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-09-29/"
+    },
+    {
+      "vol": "099",
+      "date": "2026-09-30",
+      "weekday": "수",
+      "emoji": "🔁",
+      "title": "놓쳤다면, 다시 볼 만한 5가지",
+      "subtitle": "지난 호 다시 보기 — 추석 끝나자, 10월부터 줄줄이 오른다고? · 짝퉁 판매글, 인스타에서 가장 많이 잡혔다 · AI로 만들었으면, 밝혀 달라 · 공구 시장 4년 새 18배, 세금은 깜깜 · 명문대 졸업생 B학점 이상, 100%에 육박",
+      "filename": "2026-09-30.html",
+      "type": "daily",
+      "key_keywords": [
+        "10월 가격 인상",
+        "짝퉁 쇼핑",
+        "AI 콘텐츠",
+        "SNS 공구",
+        "학점 인플레"
+      ],
+      "source_mode": "rewind",
+      "published_at_kst": "2026-09-30T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-09-30.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-09-30/"
+    },
+    {
+      "vol": "100",
+      "date": "2026-10-01",
+      "weekday": "목",
+      "emoji": "🔐",
+      "title": "정부 사이트 해킹, 피해는 신고의 11배라고?",
+      "subtitle": "1365 유출 신고의 11배·대미투자 1호 223억달러·DSR 예외 70.5%·AI 비서 월 500달러·교통카드도 배달 — 오늘의 5가지",
+      "filename": "2026-10-01.html",
+      "type": "daily",
+      "key_keywords": [
+        "공공 사이트 유출",
+        "대미투자",
+        "DSR 예외 대출",
+        "AI 에이전트",
+        "퀵커머스"
+      ],
+      "published_at_kst": "2026-10-01T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-01.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-01/"
+    },
+    {
+      "vol": "101",
+      "date": "2026-10-02",
+      "weekday": "금",
+      "emoji": "🧾",
+      "title": "프리랜서 세금, 3.3% 대신 2.2%라고?",
+      "subtitle": "원천징수 3.3%→2.2%·신한은행 2만5천명 유출·솔드아웃 연말 종료·강원 연휴 축제·카톡 광고 73.7% — 오늘의 5가지",
+      "filename": "2026-10-02.html",
+      "type": "daily",
+      "key_keywords": [
+        "프리랜서 세금",
+        "은행 정보 유출",
+        "솔드아웃 종료",
+        "연휴 축제",
+        "카톡 광고"
+      ],
+      "published_at_kst": "2026-10-02T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-02.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-02/"
+    },
+    {
+      "vol": "102",
+      "date": "2026-10-03",
+      "weekday": "토",
+      "emoji": "💰",
+      "title": "월 50만원 3년이면, 2255만원이라고?",
+      "subtitle": "청년미래적금 2차 7일 시작·9월 물가 2.9%·10월 분양 급증·유커 국경절·연휴 날씨 — 오늘의 5가지",
+      "filename": "2026-10-03.html",
+      "type": "daily",
+      "key_keywords": [
+        "청년미래적금",
+        "9월 물가",
+        "10월 분양",
+        "중국 국경절",
+        "연휴 날씨"
+      ],
+      "published_at_kst": "2026-10-03T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-03.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-03/"
+    },
+    {
+      "vol": "103",
+      "date": "2026-10-04",
+      "weekday": "일",
+      "emoji": "💳",
+      "title": "카드 공제, 4분기엔 체크카드가 2배라고?",
+      "subtitle": "연말정산 카드 공제·금융권 해킹 확산·건보료 12회 분납·대형마트 반등·아시안게임 결산 — 오늘의 5가지",
+      "filename": "2026-10-04.html",
+      "type": "daily",
+      "key_keywords": [
+        "카드 소득공제",
+        "금융권 해킹",
+        "건보료 분납",
+        "대형마트 매출",
+        "아시안게임"
+      ],
+      "published_at_kst": "2026-10-04T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-04.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-04/"
+    },
+    {
+      "vol": "104",
+      "date": "2026-10-05",
+      "weekday": "월",
+      "emoji": "🏠",
+      "title": "전셋값 86주째, 39세도 청년 대출 된다고?",
+      "subtitle": "청년 전세대출보증 39세로·금융권 해킹 비상체제·1년 내 퇴사 60%·기차표 두 달 전 예매·코스피 7000 — 오늘의 5가지",
+      "filename": "2026-10-05.html",
+      "type": "daily",
+      "key_keywords": [
+        "청년 전세대출",
+        "금융권 해킹",
+        "1년 내 퇴사",
+        "KTX 예매",
+        "코스피 7000"
+      ],
+      "published_at_kst": "2026-10-05T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-05.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-05/"
+    },
+    {
+      "vol": "105",
+      "date": "2026-10-06",
+      "weekday": "화",
+      "emoji": "🤖",
+      "title": "제미나이 프로, 이제 월 2.9만원부터라고?",
+      "subtitle": "AI 구독 실질 인상·편의점 성장 1%대·AI 해킹 보험·증권까지·트렌드 코리아 2027·2030 손맛 소비 — 오늘의 5가지",
+      "filename": "2026-10-06.html",
+      "type": "daily",
+      "key_keywords": [
+        "AI 구독료",
+        "편의점 매출",
+        "금융권 해킹",
+        "트렌드 코리아 2027",
+        "아날로그 소비"
+      ],
+      "published_at_kst": "2026-10-06T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-06.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-06/"
+    },
+    {
+      "vol": "106",
+      "date": "2026-10-07",
+      "weekday": "수",
+      "emoji": "🔁",
+      "title": "놓쳤다면, 다시 볼 만한 5가지",
+      "subtitle": "지난 호 다시 보기 — 전셋값 86주째, 39세도 청년 대출 된다고? · 신한은행 고객 2만5천명, 연소득·대출한도까지 샜다 · 대미투자 1호는 텍사스 발전소, 원전 8기도 · 물가 2.9%로 내려왔지만, 기름값은 14.8% · 한국은행 직원 186명, 위탁업체 통해 정보 샜다",
+      "filename": "2026-10-07.html",
+      "type": "daily",
+      "key_keywords": [
+        "청년 전세대출",
+        "은행 정보 유출",
+        "대미투자",
+        "9월 물가",
+        "개인정보 유출"
+      ],
+      "source_mode": "rewind",
+      "published_at_kst": "2026-10-07T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-07.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-07/"
+    },
+    {
+      "vol": "107",
+      "date": "2026-10-08",
+      "weekday": "목",
+      "emoji": "🍗",
+      "title": "닭값 37.7% 내렸는데, 치킨은 그대로라고?",
+      "subtitle": "치킨값 담합 조사·삼성전자 오늘 실적·미국 금리 24년 만에 최고·배달앱 수수료 상한제·해킹 2차 피해 막는 법 — 오늘의 5가지",
+      "filename": "2026-10-08.html",
+      "type": "daily",
+      "key_keywords": [
+        "치킨값",
+        "삼성전자 실적",
+        "미국 금리",
+        "배달앱 수수료",
+        "해킹 2차 피해"
+      ],
+      "published_at_kst": "2026-10-08T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-08.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-08/"
+    },
+    {
+      "vol": "108",
+      "date": "2026-10-09",
+      "weekday": "금",
+      "emoji": "🍺",
+      "title": "호프집, 1년 새 1894곳 사라졌다고?",
+      "subtitle": "호프집 감소·생맥주 세금 인상·금값 하락에 골드바 300억·삼성전자 107조·서울 국평 분양가 20억·치이카와 오픈런 — 오늘의 5가지",
+      "filename": "2026-10-09.html",
+      "type": "daily",
+      "key_keywords": [
+        "호프집",
+        "골드바",
+        "삼성전자 실적",
+        "아파트 분양가",
+        "치이카와"
+      ],
+      "published_at_kst": "2026-10-09T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-09.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-09/"
+    },
+    {
+      "vol": "109",
+      "date": "2026-10-10",
+      "weekday": "토",
+      "emoji": "🔁",
+      "title": "놓쳤다면, 다시 볼 만한 5가지",
+      "subtitle": "지난 호 다시 보기 — 월 50만원 3년이면, 2255만원이라고? · 무신사 한정판 거래 '솔드아웃', 연말에 문 닫는다 · 새 가계대출 10건 중 7건, DSR 규제 밖 · 해킹 7개사로 번지자, 금융당국 '비상체제' · 미국 10년물 금리 5.36%, 24년 만에 최고",
+      "filename": "2026-10-10.html",
+      "type": "daily",
+      "key_keywords": [
+        "청년미래적금",
+        "솔드아웃 종료",
+        "DSR 예외 대출",
+        "금융권 해킹",
+        "미국 금리"
+      ],
+      "source_mode": "rewind",
+      "published_at_kst": "2026-10-10T08:06:12+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-10.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-10/"
+    },
+    {
+      "vol": "110",
+      "date": "2026-10-11",
+      "weekday": "일",
+      "emoji": "📺",
+      "title": "OTT·AI 4개면, 매달 9만원이라고?",
+      "subtitle": "구독료 월 9만원·월세 세액공제 최대 170만원·안 쓰는 마통이 주담대 깎는다·이번 주 미국 물가·부산불꽃축제 숙박 5배 — 오늘의 5가지",
+      "filename": "2026-10-11.html",
+      "type": "daily",
+      "key_keywords": [
+        "구독료",
+        "월세 세액공제",
+        "마이너스통장",
+        "이번 주 일정",
+        "부산불꽃축제"
+      ],
+      "published_at_kst": "2026-10-11T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-11.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-11/"
+    },
+    {
+      "vol": "111",
+      "date": "2026-10-12",
+      "weekday": "월",
+      "emoji": "🧳",
+      "title": "승인받은 연차 취소, 위약금은 누가 낼까?",
+      "subtitle": "연차 취소와 위약금·야근값 안 준 82곳·최저요금제 내려도 폰값 21.5%↑·청약 경쟁률 반토막·위고비 건강보험 추진 — 오늘의 5가지",
+      "filename": "2026-10-12.html",
+      "type": "daily",
+      "key_keywords": [
+        "연차 취소",
+        "포괄임금",
+        "통신비",
+        "청약 경쟁률",
+        "위고비"
+      ],
+      "published_at_kst": "2026-10-12T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-12.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-12/"
+    },
+    {
+      "vol": "112",
+      "date": "2026-10-13",
+      "weekday": "화",
+      "emoji": "🔁",
+      "title": "놓쳤다면, 다시 볼 만한 5가지",
+      "subtitle": "지난 호 다시 보기 — 닭값 37.7% 내렸는데, 치킨은 그대로라고? · 카톡 이용자 4명 중 3명, 원치 않는 광고 받았다 · 알아서 일하는 AI, 월 68만원짜리도 나왔다 · 새 직장 10명 중 6명, 1년 안에 떠난다 · 10월 분양 물량 쏟아지는데, 서울은 수백 가구",
+      "filename": "2026-10-13.html",
+      "type": "daily",
+      "key_keywords": [
+        "치킨값",
+        "카톡 광고",
+        "AI 에이전트",
+        "1년 내 퇴사",
+        "10월 분양"
+      ],
+      "source_mode": "rewind",
+      "published_at_kst": "2026-10-13T09:34:50+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-13.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-13/"
+    },
+    {
+      "vol": "113",
+      "date": "2026-10-14",
+      "weekday": "수",
+      "emoji": "🔁",
+      "title": "놓쳤다면, 다시 볼 만한 5가지",
+      "subtitle": "지난 호 다시 보기 — 호프집, 1년 새 1894곳 사라졌다고? · 12월 31일 기차표, 10월 31일 열린다 · 아침은 5도, 일요일 밤부터는 비 · 배달앱 수수료 15% 상한, 배달비도 넣을까 · 편의점 성장률 1.5%, 14개월 만에 최저",
+      "filename": "2026-10-14.html",
+      "type": "daily",
+      "key_keywords": [
+        "호프집",
+        "KTX 예매",
+        "연휴 날씨",
+        "배달앱 수수료",
+        "편의점 매출"
+      ],
+      "source_mode": "rewind",
+      "published_at_kst": "2026-10-14T08:06:10+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-14.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-14/"
+    },
+    {
+      "vol": "114",
+      "date": "2026-10-15",
+      "weekday": "목",
+      "emoji": "👶",
+      "title": "첫째 낳으면 1000만원, 결혼 페널티도 없앤다고?",
+      "subtitle": "국가인구전략 첫째 1000만원·은행 영업시간 30분 단축·카톡 AI가 주문까지·AI 추천 종목 15개 중 8개 하락 — 오늘의 5가지",
+      "filename": "2026-10-15.html",
+      "type": "daily",
+      "key_keywords": [
+        "국가인구전략",
+        "은행 영업시간",
+        "카카오 AI",
+        "AI 투자 앱",
+        "청년미래보금자리론"
+      ],
+      "published_at_kst": "2026-10-15T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-15.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-15/"
+    },
+    {
+      "vol": "115",
+      "date": "2026-10-16",
+      "weekday": "금",
+      "emoji": "☕",
+      "title": "커피 17잔이면, 50유로 스피커라고?",
+      "subtitle": "스타벅스 겨울 e-프리퀀시·편의점 패딩 3만9900원·호신용품 158%↑·지하철 노조·카톡 수수료 9% — 오늘의 5가지",
+      "filename": "2026-10-16.html",
+      "type": "daily",
+      "key_keywords": [
+        "스타벅스 프리퀀시",
+        "편의점 패딩",
+        "호신용품",
+        "서울 지하철",
+        "카카오 선물하기"
+      ],
+      "published_at_kst": "2026-10-16T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-16.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-16/"
+    },
+    {
+      "vol": "116",
+      "date": "2026-10-17",
+      "weekday": "토",
+      "emoji": "📉",
+      "title": "코스피 18.8% 빠질 때, 개미는 7조 샀다고?",
+      "subtitle": "코스피 급락에 개인 7조 매수·건보 환급금 221억 소멸·전세 갱신 58.9%·임금체불·한우 반값 — 오늘의 5가지",
+      "filename": "2026-10-17.html",
+      "type": "daily",
+      "key_keywords": [
+        "코스피 급락",
+        "건보 환급금",
+        "전세 갱신",
+        "5인 미만 사업장",
+        "주말 장보기"
+      ],
+      "published_at_kst": "2026-10-17T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-17.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-17/"
+    },
+    {
+      "vol": "117",
+      "date": "2026-10-18",
+      "weekday": "일",
+      "emoji": "🏦",
+      "title": "2%대에 빌린 3억, 월 29만원 더 낸다고?",
+      "subtitle": "주담대 변동금리 6% 돌파·11월 유류할증료 인상·경기 버스 파업 예고·카페 점심·아이폰 듀오 — 오늘의 5가지",
+      "filename": "2026-10-18.html",
+      "type": "daily",
+      "key_keywords": [
+        "주담대 금리",
+        "유류할증료",
+        "경기 버스 파업",
+        "점심값",
+        "아이폰 듀오"
+      ],
+      "published_at_kst": "2026-10-18T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-18.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-18/"
+    },
+    {
+      "vol": "118",
+      "date": "2026-10-19",
+      "weekday": "월",
+      "emoji": "💰",
+      "title": "4% 예금 1000만원, 1년 이자 40만원이라고?",
+      "subtitle": "4%대 예금 귀환·위스키 매출 소주 추월·12월 초진 비대면진료·취업 준비 월 58만원·사우나 검색 25배 — 오늘의 5가지",
+      "filename": "2026-10-19.html",
+      "type": "daily",
+      "key_keywords": [
+        "예금 금리",
+        "위스키",
+        "비대면진료",
+        "취업 준비 비용",
+        "사우나"
+      ],
+      "published_at_kst": "2026-10-19T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-19.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-19/"
+    },
+    {
+      "vol": "119",
+      "date": "2026-10-20",
+      "weekday": "화",
+      "emoji": "🔐",
+      "title": "할리스 회원정보 276만 건, 비밀번호까지 털렸다고?",
+      "subtitle": "할리스 회원정보 276만 건 유출·동일임금 12월 로드맵·업무시간 30% 줄인 AI의 뒷수습·캪틴큐 완판·증시 대책 예고 — 오늘의 5가지",
+      "filename": "2026-10-20.html",
+      "type": "daily",
+      "key_keywords": [
+        "개인정보 유출",
+        "동일임금",
+        "AI 업무",
+        "캪틴큐",
+        "증시 대책"
+      ],
+      "published_at_kst": "2026-10-20T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-20.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-20/"
+    },
+    {
+      "vol": "120",
+      "date": "2026-10-21",
+      "weekday": "수",
+      "emoji": "🔁",
+      "title": "놓쳤다면, 다시 볼 만한 5가지",
+      "subtitle": "지난 호 다시 보기 — 커피 17잔이면, 50유로 스피커라고? · 연봉·대출한도까지 샜다면, 이것부터 막으세요 · \"생수 주문해줘\" 한마디면, 카톡이 결제까지 · 금값 꺾이자, 은행 골드바 매달 300억 팔린다 · 11월 발권하면 뉴욕 왕복 할증료만 81만원",
+      "filename": "2026-10-21.html",
+      "type": "daily",
+      "key_keywords": [
+        "스타벅스 프리퀀시",
+        "해킹 2차 피해",
+        "카카오 AI",
+        "골드바",
+        "유류할증료"
+      ],
+      "source_mode": "rewind",
+      "published_at_kst": "2026-10-21T08:36:05+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-21.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-21/"
+    },
+    {
+      "vol": "121",
+      "date": "2026-10-22",
+      "weekday": "목",
+      "emoji": "🧾",
+      "title": "부모님 연말정산, 26세 자녀까지 공제라고?",
+      "subtitle": "자녀공제 26세로 확대 추진·AI 구독료 월 3.7만원 자비·2030 채무조정 65%↑·창고형 할인점 역대 최대·리멤버 명함 노출 — 오늘의 5가지",
+      "filename": "2026-10-22.html",
+      "type": "daily",
+      "key_keywords": [
+        "자녀공제",
+        "AI 비용",
+        "청년 빚",
+        "창고형 할인점",
+        "리멤버"
+      ],
+      "published_at_kst": "2026-10-22T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-22.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-22/"
+    },
+    {
+      "vol": "122",
+      "date": "2026-10-23",
+      "weekday": "금",
+      "emoji": "📦",
+      "title": "쿠팡 105곳 감독, 법 위반 206건이라고?",
+      "subtitle": "쿠팡 감독 위반 206건·지방세 환급 12월부터 앱으로·직장인 53% 직무 후회·일본 면세 출국 때 정산·AI 워싱 광고 기준 — 오늘의 5가지",
+      "filename": "2026-10-23.html",
+      "type": "daily",
+      "key_keywords": [
+        "쿠팡 감독",
+        "지방세 환급",
+        "직무 후회",
+        "일본 면세",
+        "AI 워싱"
+      ],
+      "published_at_kst": "2026-10-23T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-23.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-23/"
+    },
+    {
+      "vol": "123",
+      "date": "2026-10-24",
+      "weekday": "토",
+      "emoji": "🚌",
+      "title": "경기 버스 4130대, 30일 첫차부터 멈춘다고?",
+      "subtitle": "경기 버스 30일 파업 가결·기준금리 3% 동결·환율 2년 만 최저·솔리다임 상장 철회·에어비앤비 청소 요구 금지 — 오늘의 5가지",
+      "filename": "2026-10-24.html",
+      "type": "daily",
+      "key_keywords": [
+        "경기 버스 파업",
+        "기준금리",
+        "환율",
+        "SK하이닉스",
+        "에어비앤비"
+      ],
+      "published_at_kst": "2026-10-24T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-24.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-24/"
+    },
+    {
+      "vol": "124",
+      "date": "2026-10-25",
+      "weekday": "일",
+      "emoji": "✈️",
+      "title": "대한항공·아시아나, 예약번호까지 털렸다고?",
+      "subtitle": "대한항공·아시아나 예약정보 유출·휘발유 23주째 하락·금값 29% 하락·퇴직연금 501조·동전주 첫 상폐 절차 — 오늘의 5가지",
+      "filename": "2026-10-25.html",
+      "type": "daily",
+      "key_keywords": [
+        "항공사 정보 유출",
+        "기름값",
+        "금값",
+        "퇴직연금",
+        "동전주"
+      ],
+      "published_at_kst": "2026-10-25T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-25.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-25/"
+    },
+    {
+      "vol": "125",
+      "date": "2026-10-26",
+      "weekday": "월",
+      "emoji": "🔁",
+      "title": "놓쳤다면, 다시 볼 만한 5가지",
+      "subtitle": "지난 호 다시 보기 — 첫째 낳으면 1000만원, 결혼 페널티도 없앤다고? · 편의점에서 패딩 산다, 경량패딩 3만9900원 · 지방세 환급금, 12월부터 카카오페이·은행 앱으로 · 경기 버스, 30일 첫차부터 총파업 예고 · 기준금리 연 3% 동결, 11월 인상 전망은 남았다",
+      "filename": "2026-10-26.html",
+      "type": "daily",
+      "key_keywords": [
+        "국가인구전략",
+        "편의점 패딩",
+        "지방세 환급",
+        "경기 버스 파업",
+        "기준금리"
+      ],
+      "source_mode": "rewind",
+      "published_at_kst": "2026-10-26T08:36:17+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-26.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-26/"
+    },
+    {
+      "vol": "126",
+      "date": "2026-10-27",
+      "weekday": "화",
+      "emoji": "🔁",
+      "title": "놓쳤다면, 다시 볼 만한 5가지",
+      "subtitle": "지난 호 다시 보기 — 쿠팡 105곳 감독, 법 위반 206건이라고? · 1000원 호루라기 품절, 호신용품 거래액 158%↑ · 원·달러 1324원, 2년 만에 가장 낮다 · AI가 추천한 종목, 15개 중 8개는 떨어졌다 · 휘발유 23주째 내렸지만, 국제유가는 6개월 만에 최고",
+      "filename": "2026-10-27.html",
+      "type": "daily",
+      "key_keywords": [
+        "쿠팡 감독",
+        "호신용품",
+        "환율",
+        "AI 투자 앱",
+        "기름값"
+      ],
+      "source_mode": "rewind",
+      "published_at_kst": "2026-10-27T08:36:14+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-27.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-27/"
+    },
+    {
+      "vol": "127",
+      "date": "2026-10-28",
+      "weekday": "수",
+      "emoji": "🔁",
+      "title": "놓쳤다면, 다시 볼 만한 5가지",
+      "subtitle": "지난 호 다시 보기 — 경기 버스 4130대, 30일 첫차부터 멈춘다고? · 서울 지하철 노조, 다음 달 파업 찬반투표 · 직장인 53%, 돌아가면 다른 직무 고른다 · 39세 이하 첫 집, 4억 이하 비아파트면 금리 2.1%p 우대 · 금값, 1월 고점보다 29% 내려 4000달러 아래로",
+      "filename": "2026-10-28.html",
+      "type": "daily",
+      "key_keywords": [
+        "경기 버스 파업",
+        "서울 지하철",
+        "직무 후회",
+        "청년미래보금자리론",
+        "금값"
+      ],
+      "source_mode": "rewind",
+      "published_at_kst": "2026-10-28T08:36:12+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-28.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-28/"
+    },
+    {
+      "vol": "128",
+      "date": "2026-10-29",
+      "weekday": "목",
+      "emoji": "📈",
+      "title": "하이닉스 주당 2만원 배당, 기준일은 11월 30일?",
+      "subtitle": "SK하이닉스 주당 2만원 배당·출생아 26개월 연속 증가·구글·애플 과징금 637억·대신증권 정보 유출·미국 금리 동결 — 오늘의 5가지",
+      "filename": "2026-10-29.html",
+      "type": "daily",
+      "key_keywords": [
+        "SK하이닉스 배당",
+        "출생아",
+        "인앱결제",
+        "대신증권 유출",
+        "미국 금리"
+      ],
+      "published_at_kst": "2026-10-29T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-29.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-29/"
+    },
+    {
+      "vol": "129",
+      "date": "2026-10-30",
+      "weekday": "금",
+      "emoji": "🏗️",
+      "title": "서울 5km 안 새 집터, 7.67만 호는 어디라고?",
+      "subtitle": "수도권 새 집터 7.67만 호·기프티콘 유출·홈플러스 월급·사진으로 옷 찾기·담배 성분 공개 — 오늘의 5가지",
+      "filename": "2026-10-30.html",
+      "type": "daily",
+      "key_keywords": [
+        "신규택지",
+        "기프티콘 유출",
+        "홈플러스",
+        "AI 이미지 검색",
+        "담배 유해성분"
+      ],
+      "published_at_kst": "2026-10-30T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-30.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-30/"
+    },
+    {
+      "vol": "130",
+      "date": "2026-10-31",
+      "weekday": "토",
+      "emoji": "📉",
+      "title": "코스피 3.48% 급락, 사이드카 또 울렸다고?",
+      "subtitle": "코스피 3.48% 급락·장기요양보험료 월 1100원 인상·조상 땅 5만7000평·네이버 멤버십 축제·바이낸스 해킹 — 오늘의 5가지",
+      "filename": "2026-10-31.html",
+      "type": "daily",
+      "key_keywords": [
+        "코스피 급락",
+        "장기요양보험료",
+        "조상땅 찾기",
+        "네이버 멤버십",
+        "바이낸스 해킹"
+      ],
+      "published_at_kst": "2026-10-31T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-10-31.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-10-31/"
+    },
+    {
+      "vol": "131",
+      "date": "2026-11-01",
+      "weekday": "일",
+      "emoji": "🚗",
+      "title": "BYD 9개월 2만 대, 중국차가 일본차 제쳤다고?",
+      "subtitle": "BYD 국내 2만137대·인텔 28% 폭락·아이폰 듀오 화면 교체·서울마라톤 버스 우회·샘 올트먼 방한 — 오늘의 5가지",
+      "filename": "2026-11-01.html",
+      "type": "daily",
+      "key_keywords": [
+        "BYD",
+        "반도체 급락",
+        "아이폰 듀오",
+        "서울마라톤",
+        "샘 올트먼"
+      ],
+      "published_at_kst": "2026-11-01T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-01.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-01/"
+    },
+    {
+      "vol": "132",
+      "date": "2026-11-02",
+      "weekday": "월",
+      "emoji": "🧳",
+      "title": "일본 면세 74년 만에, 이제 공항에서 돌려받는다고?",
+      "subtitle": "일본 면세 공항 환급으로·10월 수출 1153억 달러·자이 아파트 정보 유출·쿠팡 로켓나우·10월부터 크리스마스 — 오늘의 5가지",
+      "filename": "2026-11-02.html",
+      "type": "daily",
+      "key_keywords": [
+        "일본 면세",
+        "수출",
+        "자이 유출",
+        "쿠팡 로켓나우",
+        "크리스마스 마케팅"
+      ],
+      "published_at_kst": "2026-11-02T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-02.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-02/"
+    },
+    {
+      "vol": "133",
+      "date": "2026-11-03",
+      "weekday": "화",
+      "emoji": "💸",
+      "title": "주식 판 돈 다음 날 입금, 2028년부터라고?",
+      "subtitle": "주식 결제 T+1 로드맵·G마켓 유출 1만원 보상·국내 코인 거래소 긴급 점검·메타 광고 26%↑·일본 Z세대 '한본어' — 오늘의 5가지",
+      "filename": "2026-11-03.html",
+      "type": "daily",
+      "key_keywords": [
+        "T+1 결제",
+        "G마켓 보상",
+        "가상자산 점검",
+        "메타 AI 광고",
+        "한본어"
+      ],
+      "published_at_kst": "2026-11-03T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-03.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-03/"
+    },
+    {
+      "vol": "134",
+      "date": "2026-11-04",
+      "weekday": "수",
+      "emoji": "📦",
+      "title": "쿠팡, 석 달에 14조 팔고도 적자라고?",
+      "subtitle": "H의 장부 #1 쿠팡 3분기·국민연금 '급여 역전'·옥외광고 역대 최대·맥 카톡에도 광고·일본 미용실 'K헤어' — 오늘의 5가지",
+      "filename": "2026-11-04.html",
+      "type": "daily",
+      "key_keywords": [
+        "쿠팡 실적",
+        "국민연금",
+        "옥외광고",
+        "카톡 광고",
+        "K헤어"
+      ],
+      "published_at_kst": "2026-11-04T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-04.html",
+      "card_count": 8,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-04/"
+    },
+    {
+      "vol": "135",
+      "date": "2026-11-05",
+      "weekday": "목",
+      "emoji": "💼",
+      "title": "일 안 하는 사람 중 '곧 일할래' 19.9%라고?",
+      "subtitle": "1년 안에 일할 생각 19.9%·민주당 압승에 다우 3.03%↑·수면장애 진료 24.7%↑·갤럭시 버즈 청력 검사·홍콩 주가연계증권(ELS) 과징금 — 오늘의 5가지",
+      "filename": "2026-11-05.html",
+      "type": "daily",
+      "key_keywords": [
+        "고용",
+        "미국 증시",
+        "수면장애",
+        "갤럭시 버즈",
+        "홍콩 ELS"
+      ],
+      "published_at_kst": "2026-11-05T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-05.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-05/"
+    },
+    {
+      "vol": "136",
+      "date": "2026-11-06",
+      "weekday": "금",
+      "emoji": "📉",
+      "title": "선거 랠리 하루 만에, 나스닥 5.5% 폭락이라고?",
+      "subtitle": "AI 규제 공포에 나스닥 5.5%↓·코인 세금 2029년으로·스타벅스 굿즈 9잔·빅아치 2주 100만 개·Z세대 1순위 직무 — 오늘의 5가지",
+      "filename": "2026-11-06.html",
+      "type": "daily",
+      "key_keywords": [
+        "증시 급락",
+        "가상자산 과세",
+        "스타벅스",
+        "맥도날드",
+        "Z세대 취업"
+      ],
+      "published_at_kst": "2026-11-06T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-06.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-06/"
+    },
+    {
+      "vol": "137",
+      "date": "2026-11-07",
+      "weekday": "토",
+      "emoji": "🧊",
+      "title": "코스피 이틀 새 11% 급락, 빚투 반대매매 막는다고?",
+      "subtitle": "담보비율 140% 의무 3개월 면제·나스닥 1.09% 반등·진에어 분기 최대 매출·테슬라 수입차 점유율 29.5%·엔비디아 네이버 3대 주주 — 오늘의 5가지",
+      "filename": "2026-11-07.html",
+      "type": "daily",
+      "key_keywords": [
+        "반대매매",
+        "미국 증시",
+        "진에어",
+        "테슬라",
+        "엔비디아 네이버"
+      ],
+      "published_at_kst": "2026-11-07T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-07.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-07/"
+    },
+    {
+      "vol": "138",
+      "date": "2026-11-08",
+      "weekday": "일",
+      "emoji": "🧾",
+      "title": "빚투 반대매매 유예, 9일부터 증권사마다 다르다고?",
+      "subtitle": "반대매매 유예 증권사별 기준·미래에셋증권 계좌번호 유출·쓱데이 오늘 끝·호아킨 피닉스의 AI 안경·기름값 25주째 하락 — 오늘의 5가지",
+      "filename": "2026-11-08.html",
+      "type": "daily",
+      "key_keywords": [
+        "반대매매",
+        "해킹",
+        "연말 쇼핑",
+        "AI 글래스",
+        "기름값"
+      ],
+      "published_at_kst": "2026-11-08T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-08.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-08/"
+    },
+    {
+      "vol": "139",
+      "date": "2026-11-09",
+      "weekday": "월",
+      "emoji": "🍦",
+      "title": "저당 아이스크림 53.7%↑, 맛있는 건강이 대세라고?",
+      "subtitle": "저당 아이스크림·단백질 음료 소비 급증·서울 아파트 경매 낙찰률 21.8%·오늘부터 술병 앞면에 음주운전 경고·닥터나우 불법 광고 확정·메타 AI 약관 보류 — 오늘의 5가지",
+      "filename": "2026-11-09.html",
+      "type": "daily",
+      "key_keywords": [
+        "헬시 플레저",
+        "아파트 경매",
+        "술병 경고",
+        "닥터나우",
+        "메타 약관"
+      ],
+      "published_at_kst": "2026-11-09T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-09.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-09/"
+    },
+    {
+      "vol": "140",
+      "date": "2026-11-10",
+      "weekday": "화",
+      "emoji": "🔁",
+      "title": "놓쳤다면, 다시 볼 만한 5가지",
+      "subtitle": "지난 호 다시 보기 — 일본 면세 74년 만에, 이제 공항에서 돌려받는다고? · 코인 세금 2029년으로, 네 번째 미룬다 · G마켓 정보 유출, 피해 없어도 스마일캐시 1만원 · 수면장애 진료, 2021년보다 24.7% 늘었다 · 미래에셋증권 해킹, 고객 3천800여 명 계좌번호 유출",
+      "filename": "2026-11-10.html",
+      "type": "daily",
+      "key_keywords": [
+        "일본 면세",
+        "코인 과세",
+        "G마켓 보상",
+        "수면장애",
+        "해킹"
+      ],
+      "source_mode": "rewind",
+      "published_at_kst": "2026-11-10T10:28:48+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-10.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-10/"
+    },
+    {
+      "vol": "141",
+      "date": "2026-11-12",
+      "weekday": "목",
+      "emoji": "🧳",
+      "title": "해외서 산 비만치료제, 3개월치 들고 온다고?",
+      "subtitle": "해외 처방약 3개월치 반입·이마트 분기 매출 첫 5조·클로드 기업 계정 유출 조사·증권사 숨은 이용료·유류세 인하 연장 — 오늘의 5가지",
+      "filename": "2026-11-12.html",
+      "type": "daily",
+      "key_keywords": [
+        "의약품 반입",
+        "이마트 실적",
+        "클로드 유출",
+        "증권사 수수료",
+        "유류세"
+      ],
+      "published_at_kst": "2026-11-12T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-12.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-12/"
+    },
+    {
+      "vol": "142",
+      "date": "2026-11-13",
+      "weekday": "금",
+      "emoji": "📦",
+      "title": "네이버, 배송에 1조 쏟는다고?",
+      "subtitle": "네이버 물류 1조·구글 지도 반출 확정·AI 안경 시험 대응·치킨 '이름 베끼기'·'사지 마' 스카프 품절 — 오늘의 5가지",
+      "filename": "2026-11-13.html",
+      "type": "daily",
+      "key_keywords": [
+        "네이버 물류",
+        "구글 지도",
+        "AI 안경",
+        "치킨 미투",
+        "남대문 스카프"
+      ],
+      "published_at_kst": "2026-11-13T08:30:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-13.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-13/"
+    },
+    {
+      "vol": "143",
+      "date": "2026-11-14",
+      "weekday": "토",
+      "emoji": "📉",
+      "title": "젠슨 황 사임에, 코스피 5300 아래로?",
+      "subtitle": "젠슨 황 사임과 코스피·세종 첫 맥도날드 오픈런·AI가 부른 노래 멜론 1위·쏘카 '타던 차 팔고 구독'·토스증권 수수료 3배 — 오늘의 5가지",
+      "filename": "2026-11-14.html",
+      "type": "daily",
+      "key_keywords": [
+        "젠슨 황",
+        "세종 맥도날드",
+        "AI 노래",
+        "쏘카 쏘픽",
+        "토스증권"
+      ],
+      "published_at_kst": "2026-11-14T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-14.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-14/"
+    },
+    {
+      "vol": "144",
+      "date": "2026-11-15",
+      "weekday": "일",
+      "emoji": "☂️",
+      "title": "노란우산 192만명, 내 정보도 새 나갔나?",
+      "subtitle": "노란우산 유출 정황·테슬라 사이버캡·극장 관객 올해 최저·에스에프씨 청약·MS 36시간 장애 — 오늘의 5가지",
+      "filename": "2026-11-15.html",
+      "type": "daily",
+      "key_keywords": [
+        "노란우산",
+        "사이버캡",
+        "영화관 관객",
+        "공모주 청약",
+        "MS365 장애"
+      ],
+      "published_at_kst": "2026-11-15T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-15.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-15/"
+    },
+    {
+      "vol": "145",
+      "date": "2026-11-16",
+      "weekday": "월",
+      "emoji": "🏦",
+      "title": "은행 문, 내년엔 9시30분에 연다고?",
+      "subtitle": "은행 개점 30분 늦춤·코인원 유출·AI 홈쇼핑·AI 가짜 의사 광고 금지·청년 비정규직 46% — 오늘의 5가지",
+      "filename": "2026-11-16.html",
+      "type": "daily",
+      "key_keywords": [
+        "은행 영업시간",
+        "코인원 유출",
+        "AI 홈쇼핑",
+        "AI 가짜 의사",
+        "청년 비정규직"
+      ],
+      "published_at_kst": "2026-11-16T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-16.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-16/"
+    },
+    {
+      "vol": "146",
+      "date": "2026-11-17",
+      "weekday": "화",
+      "emoji": "📱",
+      "title": "카뱅 체크카드로, 애플페이 된다고?",
+      "subtitle": "카카오뱅크 애플페이·AI 커닝 유통 차단·크리스마스 한정판·상사보다 AI·코스피 1만 전망 — 오늘의 5가지",
+      "filename": "2026-11-17.html",
+      "type": "daily",
+      "key_keywords": [
+        "애플페이",
+        "AI 커닝",
+        "크리스마스 마케팅",
+        "AI 질문",
+        "코스피 전망"
+      ],
+      "published_at_kst": "2026-11-17T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-17.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-17/"
+    },
+    {
+      "vol": "147",
+      "date": "2026-11-18",
+      "weekday": "수",
+      "emoji": "💻",
+      "title": "젠슨 황 없는 엔비디아, 매출 2배 됐다고?",
+      "subtitle": "엔비디아 3분기 실적·직장인 AI 활용·이마트 5000원 화장품·무신사 유럽 진출·은행 연체율 — 오늘의 5가지",
+      "filename": "2026-11-18.html",
+      "type": "daily",
+      "key_keywords": [
+        "엔비디아 실적",
+        "AI 업무",
+        "초저가 뷰티",
+        "무신사 유럽",
+        "은행 연체율"
+      ],
+      "published_at_kst": "2026-11-18T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-18.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-18/"
+    },
+    {
+      "vol": "148",
+      "date": "2026-11-19",
+      "weekday": "목",
+      "emoji": "🤖",
+      "title": "클로드 만든 앤트로픽, 공모가 더 올렸다고?",
+      "subtitle": "앤트로픽 상장·가계빚·수능 연필 품절·비혼 동거·직구 건강식품 — 오늘의 5가지",
+      "filename": "2026-11-19.html",
+      "type": "daily",
+      "key_keywords": [
+        "앤트로픽 상장",
+        "가계빚",
+        "수능 연필",
+        "비혼 동거",
+        "직구 건강식품"
+      ],
+      "published_at_kst": "2026-11-19T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-19.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-19/"
+    },
+    {
+      "vol": "149",
+      "date": "2026-11-20",
+      "weekday": "금",
+      "emoji": "🩺",
+      "title": "안 찾은 실손보험금 1조, 내 몫도 있을까?",
+      "subtitle": "실손보험금 찾기·앤트로픽 상장 첫날·이마트 두 줄 김밥·워킹맘 고용률·수능 국어 푼 AI — 오늘의 5가지",
+      "filename": "2026-11-20.html",
+      "type": "daily",
+      "key_keywords": [
+        "실손보험",
+        "앤트로픽 상장",
+        "두 줄 김밥",
+        "워킹맘",
+        "수능 AI"
+      ],
+      "published_at_kst": "2026-11-20T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-20.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-20/"
+    },
+    {
+      "vol": "150",
+      "date": "2026-11-21",
+      "weekday": "토",
+      "emoji": "📉",
+      "title": "개인은 1.6조 샀는데, 코스피는 5% 빠졌다",
+      "subtitle": "코스피 5% 급락·롯데리아×무신사 버거·컬리 개인정보 유출·독감 입원 1.5배·전자정부 세계 1위 — 오늘의 5가지",
+      "filename": "2026-11-21.html",
+      "type": "daily",
+      "key_keywords": [
+        "코스피 급락",
+        "무진장 버거",
+        "컬리 유출",
+        "독감",
+        "전자정부"
+      ],
+      "published_at_kst": "2026-11-21T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-21.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-21/"
+    },
+    {
+      "vol": "151",
+      "date": "2026-11-22",
+      "weekday": "일",
+      "emoji": "🪙",
+      "title": "112만원에 산 금 한 돈, 지금 팔면 58만원",
+      "subtitle": "금값 37% 하락·GTA 6 첫날 5조원·중국 하늘길 1731만명·손정의 SK하이닉스 보도·tvN 채널 송출 갈등 — 오늘의 5가지",
+      "filename": "2026-11-22.html",
+      "type": "daily",
+      "key_keywords": [
+        "금값",
+        "GTA 6",
+        "중국 여행",
+        "손정의",
+        "tvN 채널"
+      ],
+      "published_at_kst": "2026-11-22T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-22.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-22/"
+    },
+    {
+      "vol": "152",
+      "date": "2026-11-23",
+      "weekday": "월",
+      "emoji": "📉",
+      "title": "내 주식 계좌, 오늘 열어도 될까?",
+      "subtitle": "18년 만의 증안펀드 준비·한전 152만명 유출·토스·카카오페이 주민증 확인·AI가 푼 리만 가설·중국산 테슬라 — 오늘의 5가지",
+      "filename": "2026-11-23.html",
+      "type": "daily",
+      "key_keywords": [
+        "증안펀드",
+        "한전 유출",
+        "주민증 확인",
+        "리만 가설",
+        "중국산 테슬라"
+      ],
+      "published_at_kst": "2026-11-23T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-23.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-23/"
+    },
+    {
+      "vol": "153",
+      "date": "2026-11-24",
+      "weekday": "화",
+      "emoji": "📈",
+      "title": "물러난 지 11일, 돌아오자 주가 31%",
+      "subtitle": "젠슨 황 복귀에 엔비디아 31%·60만원 크리스마스 케이크·네이버 배송에 1조원·삼성증권 8241명 유출·최태원 9440억원 — 오늘의 5가지",
+      "filename": "2026-11-24.html",
+      "type": "daily",
+      "key_keywords": [
+        "젠슨 황 복귀",
+        "크리스마스 케이크",
+        "네이버로직스",
+        "삼성증권 유출",
+        "최태원 재산분할"
+      ],
+      "published_at_kst": "2026-11-24T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-24.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-24/"
+    },
+    {
+      "vol": "154",
+      "date": "2026-11-25",
+      "weekday": "수",
+      "emoji": "🎮",
+      "title": "엔씨 흑자 만든 건, 옛날 그 리니지?",
+      "subtitle": "리니지 클래식 8개월 4278억원·홈플러스 26일 배송 중단·앤트로픽 공모가 아래로·골프 일본의 3.9배·대만 'AI 보너스' — 오늘의 5가지",
+      "filename": "2026-11-25.html",
+      "type": "daily",
+      "key_keywords": [
+        "리니지 클래식",
+        "홈플러스",
+        "앤트로픽 주가",
+        "골프 비용",
+        "대만 AI 보너스"
+      ],
+      "published_at_kst": "2026-11-25T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-25.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-25/"
+    },
+    {
+      "vol": "155",
+      "date": "2026-11-26",
+      "weekday": "목",
+      "emoji": "🛒",
+      "title": "홈플러스 장보기, 오늘이 마지막?",
+      "subtitle": "홈플러스 27일 전 점포 휴업·가계대출 금리 5.02%·구독 해지 46.7% '어려워'·핫트랙스 음반 판매 끝·클로드 결제액 챗GPT 1.5배 — 오늘의 5가지",
+      "filename": "2026-11-26.html",
+      "type": "daily",
+      "key_keywords": [
+        "홈플러스 휴업",
+        "대출금리",
+        "구독 해지",
+        "핫트랙스",
+        "클로드 결제액"
+      ],
+      "published_at_kst": "2026-11-26T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-26.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-26/"
+    },
+    {
+      "vol": "156",
+      "date": "2026-11-27",
+      "weekday": "금",
+      "emoji": "🏦",
+      "title": "경기 좋다며, 금리는 또 올렸다",
+      "subtitle": "기준금리 3.25%로 인상·스타벅스 200곳 새 단장·가계 쓸 돈 13분기 만에 감소·정부 AI 'KTX 예매'·머스크도 줄 선 메모리 — 오늘의 5가지",
+      "filename": "2026-11-27.html",
+      "type": "daily",
+      "key_keywords": [
+        "기준금리 인상",
+        "스타벅스 리뉴얼",
+        "처분가능소득",
+        "모두의 AI",
+        "메모리 품귀"
+      ],
+      "published_at_kst": "2026-11-27T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-27.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-27/"
+    },
+    {
+      "vol": "157",
+      "date": "2026-11-28",
+      "weekday": "토",
+      "emoji": "💸",
+      "title": "100주에 39만원, 그래도 못 웃었다",
+      "subtitle": "삼성전자 역대 최대 30조 배당·정년 65세 초안·대마도 '스시자로' 원정·맹장 수술비 인하·블프 직구 맞불 — 오늘의 5가지",
+      "filename": "2026-11-28.html",
+      "type": "daily",
+      "key_keywords": [
+        "삼성전자 배당",
+        "정년 65세",
+        "스시자로",
+        "수술비 인하",
+        "블프 직구"
+      ],
+      "published_at_kst": "2026-11-28T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-28.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-28/"
+    },
+    {
+      "vol": "158",
+      "date": "2026-11-29",
+      "weekday": "일",
+      "emoji": "📮",
+      "title": "우체국 등기 받은 날, 내 주소도 샜을까?",
+      "subtitle": "인터넷우체국 해킹 11만 명 유출·AI 비서 '피클' 돌풍·올해 마지막 올영세일·개미 69% 손실·야간근무 사흘 권고 — 오늘의 5가지",
+      "filename": "2026-11-29.html",
+      "type": "daily",
+      "key_keywords": [
+        "우체국 유출",
+        "피클",
+        "올영세일",
+        "개미 손실",
+        "야간근무"
+      ],
+      "published_at_kst": "2026-11-29T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-11-29.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-11-29/"
+    },
+    {
+      "vol": "159",
+      "date": "2026-12-01",
+      "weekday": "화",
+      "emoji": "🛒",
+      "title": "내 AI 비서, 쿠팡엔 못 들어간다?",
+      "subtitle": "쿠팡 AI 비서 접속 제한·유튜브×G마켓 영상 쇼핑·'친환경' 광고 지침·자발적 이직 30%·AI 노래 음방 1위 — 오늘의 5가지",
+      "filename": "2026-12-01.html",
+      "type": "daily",
+      "key_keywords": [
+        "쿠팡 AI 차단",
+        "영상 쇼핑",
+        "친환경 광고",
+        "자발적 이직",
+        "AI 음악 1위"
+      ],
+      "published_at_kst": "2026-12-01T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-01.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-01/"
+    },
+    {
+      "vol": "160",
+      "date": "2026-12-02",
+      "weekday": "수",
+      "emoji": "📱",
+      "title": "데이터 덜 쓰면, 포인트가 쌓인다",
+      "subtitle": "KT 냅냅 단일 요금제·네이버 멤버십 개편·11월 수출 역대 최대·유아차 오픈런·'모두의 AI' 15일 출시 외 — 오늘의 10가지",
+      "filename": "2026-12-02.html",
+      "type": "daily",
+      "key_keywords": [
+        "KT 냅냅",
+        "네이버 멤버십",
+        "11월 수출",
+        "고급 유아차",
+        "모두의 AI"
+      ],
+      "published_at_kst": "2026-12-02T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-02.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-02/"
+    },
+    {
+      "vol": "161",
+      "date": "2026-12-03",
+      "weekday": "목",
+      "emoji": "🍔",
+      "title": "평생 아침은 맥도날드, 버핏이 떠났다",
+      "subtitle": "버핏 별세·'무늬만 고정금리' 재산정·카톡 장보기·AI 비서 결제·11월 물가 외 — 오늘의 10가지",
+      "filename": "2026-12-03.html",
+      "type": "daily",
+      "key_keywords": [
+        "워런 버핏",
+        "고정금리 주담대",
+        "카카오톡 장보기",
+        "AI 비서 결제",
+        "11월 물가"
+      ],
+      "published_at_kst": "2026-12-03T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-03.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-03/"
+    },
+    {
+      "vol": "162",
+      "date": "2026-12-04",
+      "weekday": "금",
+      "emoji": "🔒",
+      "title": "쿠팡·네이버는 잠그고, G마켓은 열었다",
+      "subtitle": "AI 비서 장보기, 오늘부터 쿠팡은 금지 — 쇼핑몰 판이 둘로 갈렸어요",
+      "filename": "2026-12-04.html",
+      "type": "daily",
+      "key_keywords": [
+        "AI 비서 차단",
+        "비트코인 급락",
+        "구글 외부결제",
+        "엔화 예금",
+        "스팸 티셔츠"
+      ],
+      "published_at_kst": "2026-12-04T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-04.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-04/"
+    },
+    {
+      "vol": "163",
+      "date": "2026-12-05",
+      "weekday": "토",
+      "emoji": "📉",
+      "title": "오전엔 웃었는데, 오후엔 5% 급락",
+      "subtitle": "오픈AI 매출이 두 달째 제자리라는 소식에 코스피가 하루 만에 5% 빠졌어요",
+      "filename": "2026-12-05.html",
+      "type": "daily",
+      "key_keywords": [
+        "코스피 급락",
+        "SK하이닉스 공장",
+        "산업은행 해킹",
+        "크리스마스 케이크",
+        "겨울 장마"
+      ],
+      "published_at_kst": "2026-12-05T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-05.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-05/"
+    },
+    {
+      "vol": "164",
+      "date": "2026-12-06",
+      "weekday": "일",
+      "emoji": "🌙",
+      "title": "새벽 대신 점심에, 미국 주식 산다",
+      "subtitle": "미국 증시 하루 23시간 거래·삼성전자 역대 최대 인수설·11번가 유출·유튜브 광고 개방·스시자로 경고 외 — 오늘의 10가지",
+      "filename": "2026-12-06.html",
+      "type": "daily",
+      "key_keywords": [
+        "미국 주식 23시간",
+        "삼성전자 인수",
+        "11번가 유출",
+        "유튜브 광고",
+        "스시자로"
+      ],
+      "published_at_kst": "2026-12-06T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-06.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-06/"
+    },
+    {
+      "vol": "165",
+      "date": "2026-12-07",
+      "weekday": "월",
+      "emoji": "🎓",
+      "title": "AI 구독료, 내년엔 학교가 낸다",
+      "subtitle": "대학생 AI 공동구독·유튜브 AI 음악 수익 제외·AI에 줄어드는 신입 채용·20대 실질임금 외 — 오늘의 10가지",
+      "filename": "2026-12-07.html",
+      "type": "daily",
+      "key_keywords": [
+        "대학생 AI 구독",
+        "유튜브 AI 음악",
+        "신입 채용",
+        "20대 실질임금",
+        "일본 금리"
+      ],
+      "published_at_kst": "2026-12-07T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-07.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-07/"
+    },
+    {
+      "vol": "166",
+      "date": "2026-12-08",
+      "weekday": "화",
+      "emoji": "🎫",
+      "title": "비싼 표 샀는데, 무대가 안 보인다?",
+      "subtitle": "시야제한석 안내 의무화·가짜 증권사 앱 6억 피해·쿠팡이츠 배달비·서울 생애 첫 집 외 — 오늘의 10가지",
+      "filename": "2026-12-08.html",
+      "type": "daily",
+      "key_keywords": [
+        "시야제한석",
+        "가짜 증권사 앱",
+        "쿠팡이츠 배달비",
+        "생애 첫 집",
+        "연세우유 생크림빵"
+      ],
+      "published_at_kst": "2026-12-08T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-08.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-08/"
+    },
+    {
+      "vol": "167",
+      "date": "2026-12-09",
+      "weekday": "수",
+      "emoji": "🛒",
+      "title": "싸게 파는 창고형 마트, 이익은 더 컸다?",
+      "subtitle": "H의 장부 트레이더스 4조·페이코 570만 명 유출·현대카드 가맹점주 80만·물가지수에 AI 구독료 외 — 오늘의 10가지",
+      "filename": "2026-12-09.html",
+      "type": "daily",
+      "key_keywords": [
+        "트레이더스",
+        "페이코 유출",
+        "현대카드 해킹",
+        "AI 구독료 물가",
+        "삼성월렛"
+      ],
+      "published_at_kst": "2026-12-09T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-09.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-09/"
+    },
+    {
+      "vol": "168",
+      "date": "2026-12-10",
+      "weekday": "목",
+      "emoji": "💵",
+      "title": "트럼프는 내리라 했는데, 미국은 금리를 올렸다",
+      "subtitle": "미국 금리 0.25%p 인상·구글 올해의 검색어·스타벅스 광화문점 폐점·AI 번역 숨긴 출판사·알리 과징금 외 — 오늘의 10가지",
+      "filename": "2026-12-10.html",
+      "type": "daily",
+      "key_keywords": [
+        "미국 금리 인상",
+        "구글 검색어",
+        "스타벅스 광화문점",
+        "AI 번역",
+        "알리 과징금"
+      ],
+      "published_at_kst": "2026-12-10T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-10.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-10/"
+    },
+    {
+      "vol": "169",
+      "date": "2026-12-11",
+      "weekday": "금",
+      "emoji": "📦",
+      "title": "자정에 주문하면 새벽 도착, 네이버도 한다",
+      "subtitle": "네이버 서울 전역 새벽배송·틱톡샵 3월 출시·롯데온 714만 명 유출·맥도날드 치이카와 오픈런·젠슨 황 연봉 1달러 외 — 오늘의 10가지",
+      "filename": "2026-12-11.html",
+      "type": "daily",
+      "key_keywords": [
+        "네이버 새벽배송",
+        "틱톡샵",
+        "롯데온 유출",
+        "치이카와 오픈런",
+        "젠슨 황 연봉"
+      ],
+      "published_at_kst": "2026-12-11T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-11.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-11/"
+    },
+    {
+      "vol": "170",
+      "date": "2026-12-12",
+      "weekday": "토",
+      "emoji": "⛽",
+      "title": "기름값 상한, 리터당 60원 또 내렸다",
+      "subtitle": "석유 최고가격 60원 인하·독감 입원 6년 만에 최다·네이버 AI 비서 '버드'·GPT-6.3 아스트라·현대차 협력사 8.5조 외 — 오늘의 10가지",
+      "filename": "2026-12-12.html",
+      "type": "daily",
+      "key_keywords": [
+        "석유 최고가격",
+        "독감 유행",
+        "네이버 버드",
+        "GPT-6.3 아스트라",
+        "라이너AI역"
+      ],
+      "published_at_kst": "2026-12-12T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-12.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-12/"
+    },
+    {
+      "vol": "171",
+      "date": "2026-12-13",
+      "weekday": "일",
+      "emoji": "📩",
+      "title": "택배비 4천 원 냈는데, 270만 원 결제됐다",
+      "subtitle": "택배비·범칙금 사칭 스미싱 경보·메타 뮤즈 KTX 예매·모두의 AI 15일 출시·연 4% 예금·겨울 딸기 5년 만에 최저 외 — 오늘의 10가지",
+      "filename": "2026-12-13.html",
+      "type": "daily",
+      "key_keywords": [
+        "스미싱",
+        "메타 뮤즈",
+        "모두의 AI",
+        "연 4% 예금",
+        "겨울 딸기"
+      ],
+      "published_at_kst": "2026-12-13T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-13.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-13/"
+    },
+    {
+      "vol": "172",
+      "date": "2026-12-14",
+      "weekday": "월",
+      "emoji": "🔁",
+      "title": "놓쳤다면, 다시 볼 만한 5가지",
+      "subtitle": "지난 호 다시 보기: 창고형 마트, 케이크 예약, 구글플레이, 유튜브 광고, 대출 금리",
+      "filename": "2026-12-14.html",
+      "type": "daily",
+      "key_keywords": [
+        "창고형 마트",
+        "연말 소비",
+        "앱 결제",
+        "유튜브 광고",
+        "대출 금리"
+      ],
+      "source_mode": "rewind",
+      "published_at_kst": "2026-12-14T08:05:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-14.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-14/"
+    },
+    {
+      "vol": "173",
+      "date": "2026-12-15",
+      "weekday": "화",
+      "emoji": "🚄",
+      "title": "KTX 예매, 카톡은 되고 전화는 아직",
+      "subtitle": "모두의 AI로 기차표 사는 법, 신혼부부 소득, 코스닥 반등, 이케아 매장 마라톤, 아파트 택배 로봇 외 오늘의 10가지",
+      "filename": "2026-12-15.html",
+      "type": "daily",
+      "key_keywords": [
+        "모두의 AI",
+        "신혼부부 소득",
+        "코스닥",
+        "이케아 마라톤",
+        "택배 로봇"
+      ],
+      "published_at_kst": "2026-12-15T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-15.html",
+      "card_count": 0,
+      "cards_url": null
+    },
+    {
+      "vol": "174",
+      "date": "2026-12-17",
+      "weekday": "목",
+      "emoji": "🧾",
+      "title": "태권도 학원비도, 연말정산에 들어간다",
+      "subtitle": "올해 달라진 연말정산, 카톡 AI 점원, AI 비서 이용자 경쟁, 청년 취업자, 오늘 출범한 통합 대한항공 외 오늘의 10가지",
+      "filename": "2026-12-17.html",
+      "type": "daily",
+      "key_keywords": [
+        "연말정산",
+        "카카오 AI 쇼핑",
+        "AI 비서 피클",
+        "청년 고용",
+        "통합 대한항공"
+      ],
+      "published_at_kst": "2026-12-17T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-17.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-17/"
+    },
+    {
+      "vol": "175",
+      "date": "2026-12-18",
+      "weekday": "금",
+      "emoji": "🛍️",
+      "title": "다들 온라인에서 사는데, 백화점 한 곳이 4조?",
+      "subtitle": "신세계 강남점 4조, 앱러빈의 크리테오 인수 제안, 티머니모빌리티 결제내역 유출, 둠스데이 100만, 주택연금 연계 외 오늘의 10가지",
+      "filename": "2026-12-18.html",
+      "type": "daily",
+      "key_keywords": [
+        "신세계 강남점",
+        "앱러빈 크리테오",
+        "티머니모빌리티 유출",
+        "어벤져스 둠스데이",
+        "주택연금 안심신탁"
+      ],
+      "published_at_kst": "2026-12-18T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-18.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-18/"
+    },
+    {
+      "vol": "176",
+      "date": "2026-12-19",
+      "weekday": "토",
+      "emoji": "🎁",
+      "title": "선물하기 큰손, 받는 사람이 나였다",
+      "subtitle": "카톡 '나에게 선물' 4100만 개, 모두의 AI 사흘 성적, 컬리푸드페스타, 건강 방송·홈쇼핑 연계, AI 안경 안내서 외 오늘의 10가지",
+      "filename": "2026-12-19.html",
+      "type": "daily",
+      "key_keywords": [
+        "카카오톡 선물하기",
+        "모두의 AI",
+        "컬리푸드페스타",
+        "홈쇼핑 연계편성",
+        "스마트글래스"
+      ],
+      "published_at_kst": "2026-12-19T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-19.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-19/"
+    },
+    {
+      "vol": "177",
+      "date": "2026-12-20",
+      "weekday": "일",
+      "emoji": "🔁",
+      "title": "놓쳤다면, 다시 볼 만한 5가지",
+      "subtitle": "지난 호 다시 보기 — AI 구독료, 내년엔 학교가 낸다 · 공동현관 비번까지, 롯데온 714만 명 정보 샜다 · 오픈AI GPT-6.3 '아스트라', 하루 넘게 혼자 일한다 · 알리는 '눈속임 결제', 컴포즈는 '스탬프 삭제'로 과징금 · 페이코 회원 570만 명 정보 유출, 신분증 사본까지",
+      "filename": "2026-12-20.html",
+      "type": "daily",
+      "key_keywords": [
+        "대학생 AI 구독",
+        "개인정보 유출",
+        "AI 모델",
+        "쇼핑 멤버십",
+        "정보 유출"
+      ],
+      "source_mode": "rewind",
+      "published_at_kst": "2026-12-20T08:06:40+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-20.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-20/"
+    },
+    {
+      "vol": "178",
+      "date": "2026-12-21",
+      "weekday": "월",
+      "emoji": "🔁",
+      "title": "놓쳤다면, 다시 볼 만한 5가지",
+      "subtitle": "지난 호 다시 보기 — 기름값 상한, 리터당 60원 또 내렸다 · 비 오는 새벽 4시에 줄, 맥도날드 '치이카와' 품절 · AI로 일은 줄었는데, 신입 자리도 준다? · 로그인 없는 페이지로, 현대카드 가맹점주 80만 명 샜다 · 정부 무료 AI '모두의 AI', 사흘 만에 하루 63만 명이 썼다",
+      "filename": "2026-12-21.html",
+      "type": "daily",
+      "key_keywords": [
+        "석유 최고가격",
+        "캐릭터 마케팅",
+        "AI와 채용",
+        "카드 해킹",
+        "AI 서비스"
+      ],
+      "source_mode": "rewind",
+      "published_at_kst": "2026-12-21T08:06:42+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-21.html",
+      "card_count": 10,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-21/"
+    },
+    {
+      "vol": "179",
+      "date": "2026-12-23",
+      "weekday": "수",
+      "emoji": "🏪",
+      "title": "외국인 4000만 건 계산한 편의점, 얼마나 남았을까?",
+      "subtitle": "CU 영업이익 1008억·외국인 66.8%↑ · KT·LG유플러스 피클 제휴 · 카카오 하츠 29일 시범 · 이마트 설 선물 오더픽 · 오픈AI·앤트로픽 신모델",
+      "filename": "2026-12-23.html",
+      "type": "daily",
+      "key_keywords": [
+        "편의점 CU",
+        "외국인 결제",
+        "AI 에이전트 피클",
+        "카카오 하츠",
+        "이마트 오더픽"
+      ],
+      "published_at_kst": "2026-12-23T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-23.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-23/"
+    },
+    {
+      "vol": "180",
+      "date": "2026-12-24",
+      "weekday": "목",
+      "emoji": "⏰",
+      "title": "한두 시간짜리 광고 세팅, 10분도 안 걸린대요",
+      "subtitle": "마케터용 챗GPT, 심부름값 15만원 붙은 케이크, 배민에서 시키는 옷, 손님이 살린 버블티 가게",
+      "filename": "2026-12-24.html",
+      "type": "daily",
+      "key_keywords": [
+        "챗GPT 포 마케팅",
+        "성심당 딸기시루",
+        "배민 패션",
+        "아마스빈",
+        "2027 광고 전망"
+      ],
+      "published_at_kst": "2026-12-24T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-24.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-24/"
+    },
+    {
+      "vol": "181",
+      "date": "2026-12-25",
+      "weekday": "금",
+      "emoji": "👟",
+      "title": "매장 늘리던 무신사가, 강남·명동을 닫는다",
+      "subtitle": "무신사 편집숍 재편, 구글 앱 1위 네이버 버드, 옷 리뷰란의 족발 후기, 하루 59억원 판 리디",
+      "filename": "2026-12-25.html",
+      "type": "daily",
+      "key_keywords": [
+        "무신사",
+        "네이버 버드",
+        "CJ온스타일 배민",
+        "리디",
+        "SOOP 수피어"
+      ],
+      "published_at_kst": "2026-12-25T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-25.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-25/"
+    },
+    {
+      "vol": "182",
+      "date": "2026-12-26",
+      "weekday": "토",
+      "emoji": "🛍️",
+      "title": "AI 만드는 회사가, 매장 진열 담당을 뽑는다",
+      "subtitle": "오픈AI 첫 기기 채용 공고, 메타 AI 안경 판매 중단, 카드 한 장 3195만원, 결혼식 올린 AI 에이전트",
+      "filename": "2026-12-26.html",
+      "type": "daily",
+      "key_keywords": [
+        "오픈AI 채용",
+        "메타 AI 안경",
+        "크림 리포트",
+        "AI 에이전트",
+        "AI 상담원"
+      ],
+      "published_at_kst": "2026-12-26T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-26.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-26/"
+    },
+    {
+      "vol": "183",
+      "date": "2026-12-27",
+      "weekday": "일",
+      "emoji": "🍞",
+      "title": "광고 한 편 없이, 토스트 매출은 왜 뛰었을까",
+      "subtitle": "이삭토스트 알바생 영상, 백화점 설 선물 예약, 문 여는 아마존, SOOP 로봇 매니저",
+      "filename": "2026-12-27.html",
+      "type": "daily",
+      "key_keywords": [
+        "이삭토스트",
+        "설 선물 사전예약",
+        "아마존 AI 쇼핑",
+        "SOOP",
+        "가짜 뮤즈 앱"
+      ],
+      "published_at_kst": "2026-12-27T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-27.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-27/"
+    },
+    {
+      "vol": "184",
+      "date": "2026-12-28",
+      "weekday": "월",
+      "emoji": "🍱",
+      "title": "AI가 고른 도시락에, 우리 상품은 들어갈까",
+      "subtitle": "챗GPT로 찾는 CU 재고, 한파에 34% 뛴 난방가전, 쇼호스트 없는 홈쇼핑, 앱 3개로 부르는 자율주행택시",
+      "filename": "2026-12-28.html",
+      "type": "daily",
+      "key_keywords": [
+        "CU AI 쇼핑",
+        "난방가전",
+        "AI 쇼호스트",
+        "자율주행택시",
+        "해리포터 치약"
+      ],
+      "published_at_kst": "2026-12-28T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-28.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-28/"
+    },
+    {
+      "vol": "185",
+      "date": "2026-12-29",
+      "weekday": "화",
+      "emoji": "🐑",
+      "title": "스타벅스가 처음 낸 새해 케이크는 양 모양이에요",
+      "subtitle": "올리브영 가방을 받아 준 무신사, 1월에 내려가는 유류할증료, 알코올 든 '알코올 제로', 소금빵과 단팥빵",
+      "filename": "2026-12-29.html",
+      "type": "daily",
+      "key_keywords": [
+        "붉은 양의 해",
+        "무신사 뷰티",
+        "유류할증료",
+        "비알코올 광고",
+        "CJ ONE 결산"
+      ],
+      "published_at_kst": "2026-12-29T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-29.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-29/"
+    },
+    {
+      "vol": "186",
+      "date": "2026-12-30",
+      "weekday": "수",
+      "emoji": "🥕",
+      "title": "공짜로 쓰는 당근, 돈은 누가 낼까?",
+      "subtitle": "챗봇에서 샌 대화 제목, 내일 끝나는 홈페이지 보안 지원, 혼인신고 날짜, 올해 새로 깐 앱 1위",
+      "filename": "2026-12-30.html",
+      "type": "daily",
+      "key_keywords": [
+        "당근 실적",
+        "AI 챗봇 개인정보",
+        "PHP 8.2",
+        "가맹점주 단체",
+        "혼인지원금"
+      ],
+      "published_at_kst": "2026-12-30T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-30.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-30/"
+    },
+    {
+      "vol": "187",
+      "date": "2026-12-31",
+      "weekday": "목",
+      "emoji": "💍",
+      "title": "네이버랑 업비트, 결혼을 왜 막았을까?",
+      "subtitle": "외국인이 서울 빵집에 쓴 474억원, 무신사 일본 팝업 23만명, 안 닫히는 광고 시정명령, 오늘 마감하는 연금계좌",
+      "filename": "2026-12-31.html",
+      "type": "daily",
+      "key_keywords": [
+        "네이버 두나무",
+        "외국인 관광 소비",
+        "무신사 일본",
+        "카카오뱅크 AI",
+        "연금계좌"
+      ],
+      "published_at_kst": "2026-12-31T08:00:00+09:00",
+      "public_url": "https://edit-h-letter.github.io/edit-h-archive/2026-12-31.html",
+      "card_count": 9,
+      "cards_url": "https://edit-h-letter.github.io/edit-h-archive/instagram/2026-12-31/"
+    }
+  ]
+}
